@@ -222,23 +222,6 @@ namespace DVLD.People
 
             if (string.IsNullOrWhiteSpace(txtPhone.Text))
                 clsUtil.ShowError(txtPhone, true, "This field is required!");
-
-            /*
-             
-            // First: set AutoValidate property of your Form to EnableAllowFocusChange in designer 
-            TextBoxEdit Temp = ((TextBoxEdit)sender);
-            if (string.IsNullOrEmpty(Temp.Text.Trim()))
-            {
-                e.Cancel = true;
-                //errorProvider1.SetError(Temp, "This field is required!");
-            }
-            else
-            {
-                //e.Cancel = false;
-                //errorProvider1.SetError(Temp, null);
-            }
-            */
-
         }
 
         private bool ValidateFields()

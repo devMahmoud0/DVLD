@@ -31,8 +31,8 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            ReaLTaiizor.ControlRenderer controlRenderer1 = new ReaLTaiizor.ControlRenderer();
-            ReaLTaiizor.MSColorTable msColorTable1 = new ReaLTaiizor.MSColorTable();
+            ReaLTaiizor.ControlRenderer controlRenderer9 = new ReaLTaiizor.ControlRenderer();
+            ReaLTaiizor.MSColorTable msColorTable9 = new ReaLTaiizor.MSColorTable();
             this.bigLabel1 = new ReaLTaiizor.Controls.BigLabel();
             this.tableLayoutPanel3 = new System.Windows.Forms.TableLayoutPanel();
             this.btnEdit = new ReaLTaiizor.Controls.MaterialButton();
@@ -365,9 +365,9 @@
             this.sendEmailToolStripMenuItem,
             this.phoneCallToolStripMenuItem});
             this.formContextMenuStrip1.Name = "formContextMenuStrip1";
-            controlRenderer1.ColorTable = msColorTable1;
-            controlRenderer1.RoundedEdges = true;
-            this.formContextMenuStrip1.Renderer = controlRenderer1;
+            controlRenderer9.ColorTable = msColorTable9;
+            controlRenderer9.RoundedEdges = true;
+            this.formContextMenuStrip1.Renderer = controlRenderer9;
             this.formContextMenuStrip1.Size = new System.Drawing.Size(188, 160);
             // 
             // tsmiShowDetails
@@ -482,15 +482,14 @@
             // 
             // bigLabel2
             // 
-            this.bigLabel2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.bigLabel2.AutoSize = true;
             this.bigLabel2.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel2.Dock = System.Windows.Forms.DockStyle.Fill;
             this.bigLabel2.Font = new System.Drawing.Font("Segoe UI", 24.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bigLabel2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
             this.bigLabel2.Location = new System.Drawing.Point(3, 0);
             this.bigLabel2.Name = "bigLabel2";
-            this.bigLabel2.Size = new System.Drawing.Size(1346, 45);
+            this.bigLabel2.Size = new System.Drawing.Size(1346, 56);
             this.bigLabel2.TabIndex = 3;
             this.bigLabel2.Text = "Manage People";
             this.bigLabel2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -503,12 +502,12 @@
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanel1.Controls.Add(this.bigLabel2, 0, 0);
-            this.tableLayoutPanel1.Location = new System.Drawing.Point(0, 16);
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(0, 0);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 1;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(1352, 48);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(1352, 56);
             this.tableLayoutPanel1.TabIndex = 13;
             // 
             // frmListPeople

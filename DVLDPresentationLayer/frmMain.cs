@@ -81,10 +81,12 @@ namespace DVLD
             this.Close();
         }
 
-        // ------------------------ [ People Tab ] ------------------------ //
+        // ------------------------ [ Control Tab ] ------------------------ //
         
         private void tcMain_SelectedIndexChanged(object sender, EventArgs e)
         {
+            // ------------------------ [ People Tab ] ------------------------ //
+
             if (tcMain.SelectedTab == PeopleTab && PeopleTab.Controls.Count == 0)
             {
                 MaterialForm frm = new frmListPeople();
@@ -94,9 +96,21 @@ namespace DVLD
                 PeopleTab.Controls.Add(frm);
                 frm.Show();
             }
+
+            // ------------------------ [ Users Tab ] ------------------------ //
+
+            if (tcMain.SelectedTab == UsersTab && UsersTab.Controls.Count == 0)
+            {
+                MaterialForm frm = new frmManageUsers();
+                frm.TopLevel = false;
+                frm.FormBorderStyle = FormBorderStyle.None;
+                frm.Dock = DockStyle.Fill;
+                UsersTab.Controls.Add(frm);
+                frm.Show();
+            }
         }
 
-        // ------------------------ [ People Tab ] ------------------------ //
+        // ------------------------ [ Control Tab ] ------------------------ //
 
     }
 }

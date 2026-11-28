@@ -155,10 +155,10 @@ namespace DVLD.People.Controls
             frm1.ShowDialog();
         }
 
-        //public void FilterFocus()
-        //{
-        //    mtxtSearch.Focus();
-        //}
+        public void FilterFocus()
+        {
+            mtxtSearch.Focus();
+        }
 
         private void txtFilterValue_KeyPress(object sender, KeyPressEventArgs e)
         {

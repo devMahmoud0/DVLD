@@ -722,7 +722,7 @@
             this.ShowInTaskbar = false;
             this.Sizable = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Add / Edit Person Info";
+            this.Text = "Add / Update Person Info";
             this.Load += new System.EventHandler(this.frmAddUpdatePerson_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pbPersonPicture)).EndInit();
             this.ResumeLayout(false);

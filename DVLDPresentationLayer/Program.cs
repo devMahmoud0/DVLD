@@ -1,4 +1,7 @@
-﻿using System;
+﻿using DVLD.People;
+using DVLD.People.Controls;
+using DVLD.User;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -35,6 +38,7 @@ namespace DVLD
             //Application.Run(new frmMain());
 
             Application.Run(new frmMain());
+
 
             //Application.Run(new frmTest());
         }

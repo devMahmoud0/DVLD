@@ -1,4 +1,10 @@
-﻿using System;
+﻿using ReaLTaiizor.Child.Material;
+using ReaLTaiizor.Colors;
+using ReaLTaiizor.Controls;
+using ReaLTaiizor.Extension;
+using ReaLTaiizor.Forms;
+using ReaLTaiizor.Manager;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -10,11 +16,23 @@ using System.Windows.Forms;
 
 namespace DVLD.People.Controls
 {
-    public partial class frmFindPerson : Form
+    public partial class frmFindPerson : MaterialForm
     {
+
+        // Declare a delegate
+        public delegate void DataBackEventHandler(object sender, int PersonID);
+
+        // Declare an event using the delegate
+        public event DataBackEventHandler DataBack;
+
         public frmFindPerson()
         {
             InitializeComponent();
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            DataBack?.Invoke(this, ctrlPersonCardWithFilter1.PersonID);
         }
     }
 }
