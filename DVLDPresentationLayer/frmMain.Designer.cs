@@ -57,14 +57,23 @@
             this.DriversTab = new System.Windows.Forms.TabPage();
             this.UsersTab = new System.Windows.Forms.TabPage();
             this.AccountSettingsTab = new System.Windows.Forms.TabPage();
+            this.ilAccountSettingsTab = new System.Windows.Forms.ImageList(this.components);
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
-            this.metroControlBox1 = new ReaLTaiizor.Controls.MetroControlBox();
+            this.controlBox = new ReaLTaiizor.Controls.MetroControlBox();
             this.object_9c903ea1_ff20_477d_91c1_aed3109bc852 = new System.Windows.Forms.TableLayoutPanel();
             this.object_677e585d_e430_4a33_8b39_3bf3dd50f4a6 = new System.Windows.Forms.TableLayoutPanel();
+            this.miniToolStrip = new System.Windows.Forms.MenuStrip();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.parrotFlatMenuStrip1 = new ReaLTaiizor.Controls.ParrotFlatMenuStrip();
             this.pbCurrentUser = new System.Windows.Forms.PictureBox();
+            this.tsmiCurrentUserInfo = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiChangePassword = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiSignOut = new System.Windows.Forms.ToolStripMenuItem();
             this.tcMain.SuspendLayout();
             this.ApplicationsTab.SuspendLayout();
             this.menuStrip1.SuspendLayout();
+            this.AccountSettingsTab.SuspendLayout();
+            this.parrotFlatMenuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbCurrentUser)).BeginInit();
             this.SuspendLayout();
             // 
@@ -305,12 +314,21 @@
             // AccountSettingsTab
             // 
             this.AccountSettingsTab.BackColor = System.Drawing.SystemColors.Control;
+            this.AccountSettingsTab.Controls.Add(this.parrotFlatMenuStrip1);
             this.AccountSettingsTab.ImageKey = "AccountSettings.png";
             this.AccountSettingsTab.Location = new System.Drawing.Point(4, 39);
             this.AccountSettingsTab.Name = "AccountSettingsTab";
             this.AccountSettingsTab.Size = new System.Drawing.Size(1435, 755);
             this.AccountSettingsTab.TabIndex = 4;
             this.AccountSettingsTab.Text = "Account Settings";
+            // 
+            // ilAccountSettingsTab
+            // 
+            this.ilAccountSettingsTab.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("ilAccountSettingsTab.ImageStream")));
+            this.ilAccountSettingsTab.TransparentColor = System.Drawing.Color.Transparent;
+            this.ilAccountSettingsTab.Images.SetKeyName(0, "password-lock.png");
+            this.ilAccountSettingsTab.Images.SetKeyName(1, "SignOut.png");
+            this.ilAccountSettingsTab.Images.SetKeyName(2, "CurrentUserInfo.png");
             // 
             // imageList1
             // 
@@ -322,33 +340,33 @@
             this.imageList1.Images.SetKeyName(3, "AccountSettings.png");
             this.imageList1.Images.SetKeyName(4, "Users.png");
             // 
-            // metroControlBox1
+            // controlBox
             // 
-            this.metroControlBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.metroControlBox1.CloseHoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(183)))), ((int)(((byte)(40)))), ((int)(((byte)(40)))));
-            this.metroControlBox1.CloseHoverForeColor = System.Drawing.Color.White;
-            this.metroControlBox1.CloseNormalForeColor = System.Drawing.Color.Gray;
-            this.metroControlBox1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.metroControlBox1.DefaultLocation = ReaLTaiizor.Enum.Metro.LocationType.Normal;
-            this.metroControlBox1.DisabledForeColor = System.Drawing.Color.DimGray;
-            this.metroControlBox1.IsDerivedStyle = true;
-            this.metroControlBox1.Location = new System.Drawing.Point(1403, 5);
-            this.metroControlBox1.MaximizeBox = true;
-            this.metroControlBox1.MaximizeHoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(238)))), ((int)(((byte)(238)))));
-            this.metroControlBox1.MaximizeHoverForeColor = System.Drawing.Color.Gray;
-            this.metroControlBox1.MaximizeNormalForeColor = System.Drawing.Color.Gray;
-            this.metroControlBox1.MinimizeBox = true;
-            this.metroControlBox1.MinimizeHoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(238)))), ((int)(((byte)(238)))));
-            this.metroControlBox1.MinimizeHoverForeColor = System.Drawing.Color.Gray;
-            this.metroControlBox1.MinimizeNormalForeColor = System.Drawing.Color.Gray;
-            this.metroControlBox1.Name = "metroControlBox1";
-            this.metroControlBox1.Size = new System.Drawing.Size(100, 25);
-            this.metroControlBox1.Style = ReaLTaiizor.Enum.Metro.Style.Light;
-            this.metroControlBox1.StyleManager = null;
-            this.metroControlBox1.TabIndex = 2;
-            this.metroControlBox1.Text = "metroControlBox1";
-            this.metroControlBox1.ThemeAuthor = "Taiizor";
-            this.metroControlBox1.ThemeName = "MetroLight";
+            this.controlBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.controlBox.CloseHoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(183)))), ((int)(((byte)(40)))), ((int)(((byte)(40)))));
+            this.controlBox.CloseHoverForeColor = System.Drawing.Color.White;
+            this.controlBox.CloseNormalForeColor = System.Drawing.Color.Gray;
+            this.controlBox.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.controlBox.DefaultLocation = ReaLTaiizor.Enum.Metro.LocationType.Normal;
+            this.controlBox.DisabledForeColor = System.Drawing.Color.DimGray;
+            this.controlBox.IsDerivedStyle = true;
+            this.controlBox.Location = new System.Drawing.Point(1403, 8);
+            this.controlBox.MaximizeBox = true;
+            this.controlBox.MaximizeHoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(238)))), ((int)(((byte)(238)))));
+            this.controlBox.MaximizeHoverForeColor = System.Drawing.Color.Gray;
+            this.controlBox.MaximizeNormalForeColor = System.Drawing.Color.Gray;
+            this.controlBox.MinimizeBox = true;
+            this.controlBox.MinimizeHoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(238)))), ((int)(((byte)(238)))));
+            this.controlBox.MinimizeHoverForeColor = System.Drawing.Color.Gray;
+            this.controlBox.MinimizeNormalForeColor = System.Drawing.Color.Gray;
+            this.controlBox.Name = "controlBox";
+            this.controlBox.Size = new System.Drawing.Size(100, 25);
+            this.controlBox.Style = ReaLTaiizor.Enum.Metro.Style.Light;
+            this.controlBox.StyleManager = null;
+            this.controlBox.TabIndex = 2;
+            this.controlBox.Text = "metroControlBox1";
+            this.controlBox.ThemeAuthor = "Taiizor";
+            this.controlBox.ThemeName = "MetroLight";
             // 
             // object_9c903ea1_ff20_477d_91c1_aed3109bc852
             // 
@@ -388,19 +406,86 @@
             this.object_677e585d_e430_4a33_8b39_3bf3dd50f4a6.Size = new System.Drawing.Size(1345, 38);
             this.object_677e585d_e430_4a33_8b39_3bf3dd50f4a6.TabIndex = 6;
             // 
+            // miniToolStrip
+            // 
+            this.miniToolStrip.AccessibleName = "New item selection";
+            this.miniToolStrip.AccessibleRole = System.Windows.Forms.AccessibleRole.ComboBox;
+            this.miniToolStrip.AutoSize = false;
+            this.miniToolStrip.BackColor = System.Drawing.SystemColors.Control;
+            this.miniToolStrip.Dock = System.Windows.Forms.DockStyle.None;
+            this.miniToolStrip.Location = new System.Drawing.Point(656, 2);
+            this.miniToolStrip.Name = "miniToolStrip";
+            this.miniToolStrip.Size = new System.Drawing.Size(1429, 24);
+            this.miniToolStrip.TabIndex = 1;
+            // 
+            // toolStripMenuItem1
+            // 
+            this.toolStripMenuItem1.ForeColor = System.Drawing.Color.White;
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(122, 20);
+            // 
+            // parrotFlatMenuStrip1
+            // 
+            this.parrotFlatMenuStrip1.BackColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.parrotFlatMenuStrip1.HoverBackColor = System.Drawing.Color.LightGray;
+            this.parrotFlatMenuStrip1.HoverTextColor = System.Drawing.Color.Black;
+            this.parrotFlatMenuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.parrotFlatMenuStrip1.ItemBackColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsmiCurrentUserInfo,
+            this.tsmiChangePassword,
+            this.tsmiSignOut});
+            this.parrotFlatMenuStrip1.Location = new System.Drawing.Point(0, 0);
+            this.parrotFlatMenuStrip1.Name = "parrotFlatMenuStrip1";
+            this.parrotFlatMenuStrip1.SelectedBackColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.SelectedTextColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.SeparatorColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.Size = new System.Drawing.Size(1435, 32);
+            this.parrotFlatMenuStrip1.TabIndex = 4;
+            this.parrotFlatMenuStrip1.Text = "parrotFlatMenuStrip1";
+            this.parrotFlatMenuStrip1.TextColor = System.Drawing.Color.Black;
+            // 
             // pbCurrentUser
             // 
             this.pbCurrentUser.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.pbCurrentUser.BackColor = System.Drawing.Color.Transparent;
             this.pbCurrentUser.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pbCurrentUser.Image = global::DVLD.Properties.Resources.currentUser;
-            this.pbCurrentUser.Location = new System.Drawing.Point(1363, 7);
+            this.pbCurrentUser.Location = new System.Drawing.Point(1363, 8);
             this.pbCurrentUser.Name = "pbCurrentUser";
             this.pbCurrentUser.Size = new System.Drawing.Size(24, 24);
             this.pbCurrentUser.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pbCurrentUser.TabIndex = 3;
             this.pbCurrentUser.TabStop = false;
             this.pbCurrentUser.Click += new System.EventHandler(this.pbCurrentUser_Click);
+            // 
+            // tsmiCurrentUserInfo
+            // 
+            this.tsmiCurrentUserInfo.ForeColor = System.Drawing.Color.Black;
+            this.tsmiCurrentUserInfo.Image = global::DVLD.Properties.Resources.CurrentUserInfo;
+            this.tsmiCurrentUserInfo.Name = "tsmiCurrentUserInfo";
+            this.tsmiCurrentUserInfo.Size = new System.Drawing.Size(172, 28);
+            this.tsmiCurrentUserInfo.Text = "Current User Info";
+            this.tsmiCurrentUserInfo.Click += new System.EventHandler(this.tsmiCurrentUserInfo_Click);
+            // 
+            // tsmiChangePassword
+            // 
+            this.tsmiChangePassword.ForeColor = System.Drawing.Color.Black;
+            this.tsmiChangePassword.Image = global::DVLD.Properties.Resources.password_lock;
+            this.tsmiChangePassword.Name = "tsmiChangePassword";
+            this.tsmiChangePassword.Size = new System.Drawing.Size(174, 28);
+            this.tsmiChangePassword.Text = "Change Password";
+            this.tsmiChangePassword.Click += new System.EventHandler(this.tsmiChangePassword_Click);
+            // 
+            // tsmiSignOut
+            // 
+            this.tsmiSignOut.ForeColor = System.Drawing.Color.Black;
+            this.tsmiSignOut.Image = global::DVLD.Properties.Resources.SignOut;
+            this.tsmiSignOut.Name = "tsmiSignOut";
+            this.tsmiSignOut.Size = new System.Drawing.Size(109, 28);
+            this.tsmiSignOut.Text = "Sign Out";
+            this.tsmiSignOut.Click += new System.EventHandler(this.tsmiSignOut_Click);
             // 
             // frmMain
             // 
@@ -410,15 +495,17 @@
             this.ControlBox = false;
             this.Controls.Add(this.pbCurrentUser);
             this.Controls.Add(this.materialDrawer1);
-            this.Controls.Add(this.metroControlBox1);
+            this.Controls.Add(this.controlBox);
             this.Controls.Add(this.tcMain);
             this.DrawerIsOpen = true;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.MainMenuStrip = this.menuStrip1;
+            this.MainMenuStrip = this.miniToolStrip;
             this.Name = "frmMain";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Driving Vehicle License Department";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.frmMain_FormClosing);
+            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.frmMain_FormClosed);
             this.Load += new System.EventHandler(this.frmMain_Load);
             this.Shown += new System.EventHandler(this.frmMain_Shown);
             this.tcMain.ResumeLayout(false);
@@ -426,6 +513,10 @@
             this.ApplicationsTab.PerformLayout();
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
+            this.AccountSettingsTab.ResumeLayout(false);
+            this.AccountSettingsTab.PerformLayout();
+            this.parrotFlatMenuStrip1.ResumeLayout(false);
+            this.parrotFlatMenuStrip1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbCurrentUser)).EndInit();
             this.ResumeLayout(false);
 
@@ -435,8 +526,11 @@
 
         private ReaLTaiizor.Controls.MaterialDrawer materialDrawer1;
         private System.Windows.Forms.ImageList imageList1;
-        private ReaLTaiizor.Controls.MetroControlBox metroControlBox1;
+        private ReaLTaiizor.Controls.MetroControlBox controlBox;
         private System.Windows.Forms.PictureBox pbCurrentUser;
+        private System.Windows.Forms.TableLayoutPanel object_9c903ea1_ff20_477d_91c1_aed3109bc852;
+        private System.Windows.Forms.TableLayoutPanel object_677e585d_e430_4a33_8b39_3bf3dd50f4a6;
+        private System.Windows.Forms.ImageList ilAccountSettingsTab;
         private ReaLTaiizor.Controls.MaterialTabControl tcMain;
         private System.Windows.Forms.TabPage ApplicationsTab;
         private System.Windows.Forms.MenuStrip menuStrip1;
@@ -463,7 +557,11 @@
         private System.Windows.Forms.TabPage DriversTab;
         private System.Windows.Forms.TabPage UsersTab;
         private System.Windows.Forms.TabPage AccountSettingsTab;
-        private System.Windows.Forms.TableLayoutPanel object_9c903ea1_ff20_477d_91c1_aed3109bc852;
-        private System.Windows.Forms.TableLayoutPanel object_677e585d_e430_4a33_8b39_3bf3dd50f4a6;
+        private System.Windows.Forms.MenuStrip miniToolStrip;
+        private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem1;
+        private ReaLTaiizor.Controls.ParrotFlatMenuStrip parrotFlatMenuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem tsmiCurrentUserInfo;
+        private System.Windows.Forms.ToolStripMenuItem tsmiChangePassword;
+        private System.Windows.Forms.ToolStripMenuItem tsmiSignOut;
     }
 }

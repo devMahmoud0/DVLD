@@ -77,6 +77,7 @@
             this.Name = "frmUserInfo";
             this.Padding = new System.Windows.Forms.Padding(3, 24, 3, 3);
             this.ShowInTaskbar = false;
+            this.Sizable = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "User Information";
             this.ResumeLayout(false);

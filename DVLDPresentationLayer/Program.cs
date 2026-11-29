@@ -37,7 +37,7 @@ namespace DVLD
             //Application.Run(new frmLogin());
             //Application.Run(new frmMain());
 
-            Application.Run(new frmMain());
+            Application.Run(new frmLogin());
 
 
             //Application.Run(new frmTest());

@@ -1,4 +1,5 @@
-﻿using DVLD.User;
+﻿using DVLD.Global_Classes;
+using DVLD.User;
 using DVLDBusinessLayer;
 using Microsoft.VisualBasic.ApplicationServices;
 using ReaLTaiizor.Colors;
@@ -201,6 +202,12 @@ namespace DVLD.People
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
         }
 
+        private void _ChangePassword()
+        {
+            MaterialForm frm = new User.frmChangePassword((int)dgvUsers.CurrentRow.Cells[0].Value);
+            frm.ShowDialog();
+        }
+
         private void btnAddNewUser_Click(object sender, EventArgs e)
         {
             _ShowAddNewUserForm();
@@ -221,7 +228,6 @@ namespace DVLD.People
             _DeleteUser();
         }
 
-
         private void btnShowDetails_Click(object sender, EventArgs e)
         {
             _ShowUserInfoForm();
@@ -237,8 +243,6 @@ namespace DVLD.People
             _DeleteUser();
         }
 
-
-
         private void tsmiAddNewPerson_Click(object sender, EventArgs e)
         {
             _ShowAddNewUserForm();
@@ -249,6 +253,14 @@ namespace DVLD.People
             _ShowUserInfoForm();
         }
 
+        private void btnChangePassword_Click(object sender, EventArgs e)
+        {
+            _ChangePassword();
+        }
 
+        private void tsmiChangePassword_Click(object sender, EventArgs e)
+        {
+            _ChangePassword();
+        }
     }
 }

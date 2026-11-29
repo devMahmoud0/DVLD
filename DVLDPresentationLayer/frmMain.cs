@@ -1,4 +1,5 @@
 ﻿using DVLD.Controls;
+using DVLD.Global_Classes;
 using DVLD.People;
 using DVLDBusinessLayer;
 using ReaLTaiizor.Colors;
@@ -22,22 +23,24 @@ namespace DVLD
     public partial class frmMain : MaterialForm
     {
 
-        public bool IsLogout { get; private set; }
+        private bool _isSigningOut = false;
+
+        private frmLogin _frmLogin;
+
+
+        public frmMain(frmLogin frm)
+        {
+            InitializeComponent();
+            _frmLogin = frm;
+        }
 
         private BindingSource bs = new BindingSource();
         private DataTable CurrentPeopleTable => (DataTable)bs.DataSource;
-
-        public frmMain()
-        {
-            InitializeComponent();
-        }
 
         private void frmMain_Load(object sender, EventArgs e)
         {
             materialDrawer1.ShowIconsWhenHidden = true;
             materialDrawer1.Invalidate();
-
-
         }
 
         private void frmMain_Shown(object sender, EventArgs e)
@@ -77,15 +80,15 @@ namespace DVLD
 
         private void pbCurrentUser_Click(object sender, EventArgs e)
         {
-            IsLogout = true;
-            this.Close();
+
+            //
         }
 
         // ------------------------ [ Control Tab ] ------------------------ //
         
         private void tcMain_SelectedIndexChanged(object sender, EventArgs e)
         {
-            // ------------------------ [ People Tab ] ------------------------ //
+            // ------------ [ People Tab ] ------------ //
 
             if (tcMain.SelectedTab == PeopleTab && PeopleTab.Controls.Count == 0)
             {
@@ -97,7 +100,7 @@ namespace DVLD
                 frm.Show();
             }
 
-            // ------------------------ [ Users Tab ] ------------------------ //
+            // ------------ [ Users Tab ] ------------ //
 
             if (tcMain.SelectedTab == UsersTab && UsersTab.Controls.Count == 0)
             {
@@ -111,6 +114,60 @@ namespace DVLD
         }
 
         // ------------------------ [ Control Tab ] ------------------------ //
+
+
+        // ---------------- [ AccountSettings Features ] ------------------ //
+
+        private void tsmiChangePassword_Click(object sender, EventArgs e)
+        {
+            MaterialForm frm = new User.frmChangePassword(clsGlobal.CurrentUser.UserID);
+            frm.ShowDialog();
+        }
+
+        private void tsmiCurrentUserInfo_Click(object sender, EventArgs e)
+        {
+            MaterialForm frm = new User.frmUserInfo(clsGlobal.CurrentUser.UserID);
+            frm.ShowDialog();
+        }
+
+        private void frmMain_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            if (_isSigningOut || e.CloseReason != CloseReason.UserClosing)
+                return;
+
+            if (MaterialMessageBox.Show("Are you sure you want to close the program?", "Close The Program",
+                        MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
+                        UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
+            {
+                e.Cancel = true;
+                return;
+            }
+
+        }
+
+        private void frmMain_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            if (_isSigningOut)
+                _frmLogin.Show();
+            else
+                _frmLogin.Close();
+        }
+
+        private void tsmiSignOut_Click(object sender, EventArgs e)
+        {
+            if (MaterialMessageBox.Show("Are you sure you want to sign out?", "Sign Out",
+                        MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
+                        UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
+            {
+                return;
+            }
+            clsGlobal.CurrentUser = null;
+            _isSigningOut = true;
+            this.Close();
+        }
+
+        // ---------------- [ AccountSettings Features ] ------------------ //
+
 
     }
 }

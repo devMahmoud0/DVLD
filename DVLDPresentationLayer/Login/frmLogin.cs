@@ -1,5 +1,8 @@
-﻿using ReaLTaiizor.Colors;
+﻿using DVLD.Global_Classes;
+using DVLDBusinessLayer;
+using ReaLTaiizor.Colors;
 using ReaLTaiizor.Controls;
+using ReaLTaiizor.Forms;
 using ReaLTaiizor.Manager;
 using ReaLTaiizor.Util;
 using System;
@@ -17,6 +20,7 @@ namespace DVLD
 {
     public partial class frmLogin : Form
     {
+
         public frmLogin()
         {
             InitializeComponent();
@@ -43,62 +47,78 @@ namespace DVLD
             );
         }
 
-        private void materialTextBoxEdit1_Click(object sender, EventArgs e)
+        private void ClearError_Enter(object sender, EventArgs e)
         {
-            ////errorProvider1.SetError(materialTextBoxEdit1, "Name is required!");
-            //materialTextBoxEdit1.ErrorMessage = "This the Error!!";
+            Control control = (Control)sender;
+
+            if (control is ReaLTaiizor.Child.Material.MaterialBaseMaskedTextBox)
+                control = control.Parent;
+
+            if (control is MaterialMaskedTextBox masked)
+            {
+                if (masked.GetErrorState())
+                    clsUtil.ShowError(masked, false, "");
+            }
         }
 
-        private void materialMaskedTextBox1_Click(object sender, EventArgs e)
+        private void btnLogin_Click(object sender, EventArgs e)
         {
+            clsUser user = clsUser.FindByUsernameAndPassword(txtUserName.Text.Trim(), txtPassword.Text.Trim());
 
-            //materialMaskedTextBox1.SetErrorState(true);
-            //materialMaskedTextBox1.ErrorMessage = "This the Error!!";
-            ////materialMaskedTextBox1.GetErrorState();
+            if (user != null)
+            {
 
+                if (cbRememberMe.Checked)
+                {
+                    clsGlobal.RememberUsernameAndPassword(txtUserName.Text.Trim(), txtPassword.Text.Trim());
 
+                }
+                else
+                {
+                    clsGlobal.RememberUsernameAndPassword("", "");
+
+                }
+
+                //incase the user is not active
+                if (!user.IsActive)
+                {
+
+                    txtUserName.Focus();
+                    MaterialMessageBox.Show("Your accound is not Active, Contact Admin.", "Inactive Account",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                    return;
+                }
+
+                clsGlobal.CurrentUser = user;
+                this.Hide();
+                frmMain frm = new frmMain(this);
+                frm.ShowDialog();
+            }
+            else
+            {
+                txtUserName.Focus();
+                clsUtil.ShowError(txtUserName, true, "Invalid Username or Password.");
+                clsUtil.ShowError(txtPassword, true, "Invalid Username or Password.");
+            }
 
         }
 
-        private void materialMaskedTextBox1_Leave(object sender, EventArgs e)
+        private void frmLogin_Load(object sender, EventArgs e)
         {
+            string UserName = "", Password = "";
 
-            //if (materialMaskedTextBox1.Text != "Admin")
-            //{
-            //    materialMaskedTextBox1.ShowAssistiveText = true;
-            //    materialMaskedTextBox1.SetErrorState(true);
-            //    materialMaskedTextBox1.ErrorMessage = "This the Error!!";
-            //}
-            //else
-            //{
-            //    materialMaskedTextBox1.ShowAssistiveText = false;
-            //    materialMaskedTextBox1.SetErrorState(false);
-            //    materialMaskedTextBox1.ErrorMessage = "";
-
-
-            //}
-
+            if (clsGlobal.GetStoredCredential(ref UserName, ref Password))
+            {
+                txtUserName.Text = UserName;
+                txtPassword.Text = Password;
+                cbRememberMe.Checked = true;
+            }
+            else
+                cbRememberMe.Checked = false;
         }
 
-        private void materialMaskedTextBox1_TextChanged(object sender, EventArgs e)
-        {
-            //if (materialMaskedTextBox1.Text != "Admin")
-            //{
-            //    materialMaskedTextBox1.ShowAssistiveText = true;
-            //    materialMaskedTextBox1.SetErrorState(true);
-            //    materialMaskedTextBox1.ErrorMessage = "This the Error!!";
-            //}
-            //else
-            //{
-            //    materialMaskedTextBox1.ShowAssistiveText = false;
-            //    materialMaskedTextBox1.SetErrorState(false);
-            //    materialMaskedTextBox1.ErrorMessage = "";
-
-
-            //}
-        }
-
-        private void materialMaskedTextBox1_TrailingIconClick(object sender, EventArgs e)
+        private void txtPassword_TrailingIconClick(object sender, EventArgs e)
         {
             if (txtPassword.PasswordChar != '\0')
             {
@@ -112,9 +132,10 @@ namespace DVLD
             }
         }
 
-        private void materialButton1_Click(object sender, EventArgs e)
+        private void ClearErrorForAllTextBox_TextChanged(object sender, EventArgs e)
         {
-            this.DialogResult = DialogResult.OK;
+            clsUtil.ShowError(txtUserName, false, "");
+            clsUtil.ShowError(txtPassword, false, "");
         }
     }
 }

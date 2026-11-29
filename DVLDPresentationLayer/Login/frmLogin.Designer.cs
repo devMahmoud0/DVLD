@@ -32,8 +32,8 @@
             this.metroControlBox1 = new ReaLTaiizor.Controls.MetroControlBox();
             this.lblWelcome = new ReaLTaiizor.Controls.MaterialLabel();
             this.materialLabel1 = new ReaLTaiizor.Controls.MaterialLabel();
-            this.materialButton1 = new ReaLTaiizor.Controls.MaterialButton();
-            this.materialCheckBox1 = new ReaLTaiizor.Controls.MaterialCheckBox();
+            this.btnLogin = new ReaLTaiizor.Controls.MaterialButton();
+            this.cbRememberMe = new ReaLTaiizor.Controls.MaterialCheckBox();
             this.materialLabel2 = new ReaLTaiizor.Controls.MaterialLabel();
             this.materialLabel3 = new ReaLTaiizor.Controls.MaterialLabel();
             this.txtPassword = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
@@ -102,48 +102,48 @@
             this.materialLabel1.TabIndex = 5;
             this.materialLabel1.Text = "Don\'t have an account? Contact with administrator.";
             // 
-            // materialButton1
+            // btnLogin
             // 
-            this.materialButton1.AutoSize = false;
-            this.materialButton1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.materialButton1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.materialButton1.CharacterCasing = ReaLTaiizor.Controls.MaterialButton.CharacterCasingEnum.Title;
-            this.materialButton1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.materialButton1.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.materialButton1.Depth = 0;
-            this.materialButton1.DrawShadows = false;
-            this.materialButton1.HighEmphasis = true;
-            this.materialButton1.Icon = null;
-            this.materialButton1.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.materialButton1.Location = new System.Drawing.Point(568, 424);
-            this.materialButton1.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.materialButton1.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.materialButton1.Name = "materialButton1";
-            this.materialButton1.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.materialButton1.Size = new System.Drawing.Size(288, 36);
-            this.materialButton1.TabIndex = 4;
-            this.materialButton1.Text = "Login";
-            this.materialButton1.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.materialButton1.UseAccentColor = false;
-            this.materialButton1.UseVisualStyleBackColor = true;
-            this.materialButton1.Click += new System.EventHandler(this.materialButton1_Click);
+            this.btnLogin.AutoSize = false;
+            this.btnLogin.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnLogin.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.btnLogin.CharacterCasing = ReaLTaiizor.Controls.MaterialButton.CharacterCasingEnum.Title;
+            this.btnLogin.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnLogin.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnLogin.Depth = 0;
+            this.btnLogin.DrawShadows = false;
+            this.btnLogin.HighEmphasis = true;
+            this.btnLogin.Icon = null;
+            this.btnLogin.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnLogin.Location = new System.Drawing.Point(568, 424);
+            this.btnLogin.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnLogin.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnLogin.Name = "btnLogin";
+            this.btnLogin.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnLogin.Size = new System.Drawing.Size(288, 36);
+            this.btnLogin.TabIndex = 4;
+            this.btnLogin.Text = "Login";
+            this.btnLogin.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnLogin.UseAccentColor = false;
+            this.btnLogin.UseVisualStyleBackColor = true;
+            this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
             // 
-            // materialCheckBox1
+            // cbRememberMe
             // 
-            this.materialCheckBox1.AutoSize = true;
-            this.materialCheckBox1.Depth = 0;
-            this.materialCheckBox1.Location = new System.Drawing.Point(560, 368);
-            this.materialCheckBox1.Margin = new System.Windows.Forms.Padding(0);
-            this.materialCheckBox1.MouseLocation = new System.Drawing.Point(-1, -1);
-            this.materialCheckBox1.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.materialCheckBox1.Name = "materialCheckBox1";
-            this.materialCheckBox1.ReadOnly = false;
-            this.materialCheckBox1.Ripple = true;
-            this.materialCheckBox1.Size = new System.Drawing.Size(137, 37);
-            this.materialCheckBox1.TabIndex = 3;
-            this.materialCheckBox1.Text = "Remember me";
-            this.materialCheckBox1.UseAccentColor = false;
-            this.materialCheckBox1.UseVisualStyleBackColor = true;
+            this.cbRememberMe.AutoSize = true;
+            this.cbRememberMe.Depth = 0;
+            this.cbRememberMe.Location = new System.Drawing.Point(560, 368);
+            this.cbRememberMe.Margin = new System.Windows.Forms.Padding(0);
+            this.cbRememberMe.MouseLocation = new System.Drawing.Point(-1, -1);
+            this.cbRememberMe.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.cbRememberMe.Name = "cbRememberMe";
+            this.cbRememberMe.ReadOnly = false;
+            this.cbRememberMe.Ripple = true;
+            this.cbRememberMe.Size = new System.Drawing.Size(137, 37);
+            this.cbRememberMe.TabIndex = 3;
+            this.cbRememberMe.Text = "Remember me";
+            this.cbRememberMe.UseAccentColor = false;
+            this.cbRememberMe.UseVisualStyleBackColor = true;
             // 
             // materialLabel2
             // 
@@ -217,7 +217,9 @@
             this.txtPassword.UseSystemPasswordChar = false;
             this.txtPassword.UseTallSize = false;
             this.txtPassword.ValidatingType = null;
-            this.txtPassword.TrailingIconClick += new System.EventHandler(this.materialMaskedTextBox1_TrailingIconClick);
+            this.txtPassword.TrailingIconClick += new System.EventHandler(this.txtPassword_TrailingIconClick);
+            this.txtPassword.Enter += new System.EventHandler(this.ClearError_Enter);
+            this.txtPassword.TextChanged += new System.EventHandler(this.ClearErrorForAllTextBox_TextChanged);
             // 
             // txtUserName
             // 
@@ -262,6 +264,8 @@
             this.txtUserName.UseSystemPasswordChar = false;
             this.txtUserName.UseTallSize = false;
             this.txtUserName.ValidatingType = null;
+            this.txtUserName.Enter += new System.EventHandler(this.ClearError_Enter);
+            this.txtUserName.TextChanged += new System.EventHandler(this.ClearErrorForAllTextBox_TextChanged);
             // 
             // panel1
             // 
@@ -280,18 +284,18 @@
             // 
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Roboto Condensed", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.DarkGray;
             this.label2.Location = new System.Drawing.Point(8, 576);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(167, 16);
+            this.label2.Size = new System.Drawing.Size(180, 15);
             this.label2.TabIndex = 2;
             this.label2.Text = "© 2026 DVLD. All rights reserved.";
             // 
             // label1
             // 
             this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Roboto", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.White;
             this.label1.Location = new System.Drawing.Point(66, 280);
             this.label1.Name = "label1";
@@ -321,8 +325,8 @@
             this.ClientSize = new System.Drawing.Size(919, 599);
             this.Controls.Add(this.materialLabel3);
             this.Controls.Add(this.materialLabel2);
-            this.Controls.Add(this.materialCheckBox1);
-            this.Controls.Add(this.materialButton1);
+            this.Controls.Add(this.cbRememberMe);
+            this.Controls.Add(this.btnLogin);
             this.Controls.Add(this.materialLabel1);
             this.Controls.Add(this.lblWelcome);
             this.Controls.Add(this.txtPassword);
@@ -331,11 +335,13 @@
             this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.MaximizeBox = false;
             this.MinimumSize = new System.Drawing.Size(126, 50);
             this.Name = "frmLogin";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "DVLD - Login";
             this.TransparencyKey = System.Drawing.Color.Fuchsia;
+            this.Load += new System.EventHandler(this.frmLogin_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
@@ -352,8 +358,8 @@
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtPassword;
         private ReaLTaiizor.Controls.MaterialLabel lblWelcome;
         private ReaLTaiizor.Controls.MaterialLabel materialLabel1;
-        private ReaLTaiizor.Controls.MaterialButton materialButton1;
-        private ReaLTaiizor.Controls.MaterialCheckBox materialCheckBox1;
+        private ReaLTaiizor.Controls.MaterialButton btnLogin;
+        private ReaLTaiizor.Controls.MaterialCheckBox cbRememberMe;
         private ReaLTaiizor.Controls.MaterialLabel materialLabel2;
         private ReaLTaiizor.Controls.MaterialLabel materialLabel3;
         private System.Windows.Forms.PictureBox pictureBox1;
