@@ -77,31 +77,31 @@ A desktop application for managing driving license services: from registering pe
 ## 📸 Screenshots
 
 ### Login
-![Login](screenshots/login.png)
+![Login](screenshots/login.PNG)
 
 ### Main Screen
 | Collapsed sidebar | Expanded sidebar |
 |---|---|
-| ![Main](screenshots/main.png) | ![Main expanded](screenshots/main2.png) |
+| ![Main](screenshots/Main.PNG) | ![Main expanded](screenshots/Main2.PNG) |
 
 ### Manage People
-![Manage People](screenshots/managepeople.png)
+![Manage People](screenshots/ManagePeople.PNG)
 
 | Add / Update Person | Person Details |
 |---|---|
-| ![Add Person](screenshots/addupdatepersoninfo.png) | ![Person Info](screenshots/personinfo.png) |
+| ![Add Person](screenshots/AddUpdatePersonInfo.PNG) | ![Person Info](screenshots/PersonInfo.PNG) |
 
 ### Manage Users
-![Manage Users](screenshots/manageusers.png)
+![Manage Users](screenshots/ManageUsers.PNG)
 
 | Add New User | User Details | Change Password |
 |---|---|---|
-| ![Add User](screenshots/addupdateuser.png) | ![User Info](screenshots/userinfo.png) | ![Change Password](screenshots/changepassword.png) |
+| ![Add User](screenshots/AddUpdateUser.PNG) | ![User Info](screenshots/UserInfo.PNG) | ![Change Password](screenshots/ChangePassword.PNG) |
 
 ### Account Settings & User Menu
 | Account Settings | Current User Info | Change Password (current user) | User Menu |
 |---|---|---|---|
-| ![Account Settings](screenshots/accountsettings.png) | ![Current User Info](screenshots/currentuserinfo.png) | ![Current User Change Password](screenshots/currentuserchangepassword.png) | ![User Menu](screenshots/usermenu.png) |
+| ![Account Settings](screenshots/AccountSettings.PNG) | ![Current User Info](screenshots/CurrentUserInfo.PNG) | ![Current User Change Password](screenshots/CurrentUserChangePassword.PNG) | ![User Menu](screenshots/UserMenu.PNG) |
 
 ---
 
