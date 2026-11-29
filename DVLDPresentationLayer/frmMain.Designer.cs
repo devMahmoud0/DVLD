@@ -57,24 +57,31 @@
             this.DriversTab = new System.Windows.Forms.TabPage();
             this.UsersTab = new System.Windows.Forms.TabPage();
             this.AccountSettingsTab = new System.Windows.Forms.TabPage();
-            this.ilAccountSettingsTab = new System.Windows.Forms.ImageList(this.components);
+            this.parrotFlatMenuStrip1 = new ReaLTaiizor.Controls.ParrotFlatMenuStrip();
+            this.tsmiCurrentUserInfo = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiChangePassword = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiSignOut = new System.Windows.Forms.ToolStripMenuItem();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.ilAccountSettingsTab = new System.Windows.Forms.ImageList(this.components);
             this.controlBox = new ReaLTaiizor.Controls.MetroControlBox();
             this.object_9c903ea1_ff20_477d_91c1_aed3109bc852 = new System.Windows.Forms.TableLayoutPanel();
             this.object_677e585d_e430_4a33_8b39_3bf3dd50f4a6 = new System.Windows.Forms.TableLayoutPanel();
             this.miniToolStrip = new System.Windows.Forms.MenuStrip();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.parrotFlatMenuStrip1 = new ReaLTaiizor.Controls.ParrotFlatMenuStrip();
-            this.pbCurrentUser = new System.Windows.Forms.PictureBox();
-            this.tsmiCurrentUserInfo = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiChangePassword = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiSignOut = new System.Windows.Forms.ToolStripMenuItem();
+            this.pUserMenu = new ReaLTaiizor.Controls.MetroPanel();
+            this.pbLoggedInUser = new ReaLTaiizor.Controls.ParrotPictureBox();
+            this.pbPersonPicture = new ReaLTaiizor.Controls.ParrotPictureBox();
+            this.lblNameOfUser = new System.Windows.Forms.Label();
+            this.lblUserName = new System.Windows.Forms.Label();
+            this.lblAccountSettings = new System.Windows.Forms.Label();
+            this.lblSignOut = new System.Windows.Forms.Label();
+            this.panel1 = new System.Windows.Forms.Panel();
             this.tcMain.SuspendLayout();
             this.ApplicationsTab.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.AccountSettingsTab.SuspendLayout();
             this.parrotFlatMenuStrip1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbCurrentUser)).BeginInit();
+            this.pUserMenu.SuspendLayout();
             this.SuspendLayout();
             // 
             // materialDrawer1
@@ -322,13 +329,54 @@
             this.AccountSettingsTab.TabIndex = 4;
             this.AccountSettingsTab.Text = "Account Settings";
             // 
-            // ilAccountSettingsTab
+            // parrotFlatMenuStrip1
             // 
-            this.ilAccountSettingsTab.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("ilAccountSettingsTab.ImageStream")));
-            this.ilAccountSettingsTab.TransparentColor = System.Drawing.Color.Transparent;
-            this.ilAccountSettingsTab.Images.SetKeyName(0, "password-lock.png");
-            this.ilAccountSettingsTab.Images.SetKeyName(1, "SignOut.png");
-            this.ilAccountSettingsTab.Images.SetKeyName(2, "CurrentUserInfo.png");
+            this.parrotFlatMenuStrip1.BackColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.parrotFlatMenuStrip1.HoverBackColor = System.Drawing.Color.LightGray;
+            this.parrotFlatMenuStrip1.HoverTextColor = System.Drawing.Color.Black;
+            this.parrotFlatMenuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.parrotFlatMenuStrip1.ItemBackColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsmiCurrentUserInfo,
+            this.tsmiChangePassword,
+            this.tsmiSignOut});
+            this.parrotFlatMenuStrip1.Location = new System.Drawing.Point(0, 0);
+            this.parrotFlatMenuStrip1.Name = "parrotFlatMenuStrip1";
+            this.parrotFlatMenuStrip1.SelectedBackColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.SelectedTextColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.SeparatorColor = System.Drawing.SystemColors.Control;
+            this.parrotFlatMenuStrip1.Size = new System.Drawing.Size(1435, 32);
+            this.parrotFlatMenuStrip1.TabIndex = 4;
+            this.parrotFlatMenuStrip1.Text = "parrotFlatMenuStrip1";
+            this.parrotFlatMenuStrip1.TextColor = System.Drawing.Color.Black;
+            // 
+            // tsmiCurrentUserInfo
+            // 
+            this.tsmiCurrentUserInfo.ForeColor = System.Drawing.Color.Black;
+            this.tsmiCurrentUserInfo.Image = global::DVLD.Properties.Resources.CurrentUserInfo;
+            this.tsmiCurrentUserInfo.Name = "tsmiCurrentUserInfo";
+            this.tsmiCurrentUserInfo.Size = new System.Drawing.Size(172, 28);
+            this.tsmiCurrentUserInfo.Text = "Current User Info";
+            this.tsmiCurrentUserInfo.Click += new System.EventHandler(this.tsmiCurrentUserInfo_Click);
+            // 
+            // tsmiChangePassword
+            // 
+            this.tsmiChangePassword.ForeColor = System.Drawing.Color.Black;
+            this.tsmiChangePassword.Image = global::DVLD.Properties.Resources.password_lock;
+            this.tsmiChangePassword.Name = "tsmiChangePassword";
+            this.tsmiChangePassword.Size = new System.Drawing.Size(174, 28);
+            this.tsmiChangePassword.Text = "Change Password";
+            this.tsmiChangePassword.Click += new System.EventHandler(this.tsmiChangePassword_Click);
+            // 
+            // tsmiSignOut
+            // 
+            this.tsmiSignOut.ForeColor = System.Drawing.Color.Black;
+            this.tsmiSignOut.Image = global::DVLD.Properties.Resources.SignOut;
+            this.tsmiSignOut.Name = "tsmiSignOut";
+            this.tsmiSignOut.Size = new System.Drawing.Size(109, 28);
+            this.tsmiSignOut.Text = "Sign Out";
+            this.tsmiSignOut.Click += new System.EventHandler(this.tsmiSignOut_Click);
             // 
             // imageList1
             // 
@@ -340,6 +388,14 @@
             this.imageList1.Images.SetKeyName(3, "AccountSettings.png");
             this.imageList1.Images.SetKeyName(4, "Users.png");
             // 
+            // ilAccountSettingsTab
+            // 
+            this.ilAccountSettingsTab.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("ilAccountSettingsTab.ImageStream")));
+            this.ilAccountSettingsTab.TransparentColor = System.Drawing.Color.Transparent;
+            this.ilAccountSettingsTab.Images.SetKeyName(0, "password-lock.png");
+            this.ilAccountSettingsTab.Images.SetKeyName(1, "SignOut.png");
+            this.ilAccountSettingsTab.Images.SetKeyName(2, "CurrentUserInfo.png");
+            // 
             // controlBox
             // 
             this.controlBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -350,7 +406,7 @@
             this.controlBox.DefaultLocation = ReaLTaiizor.Enum.Metro.LocationType.Normal;
             this.controlBox.DisabledForeColor = System.Drawing.Color.DimGray;
             this.controlBox.IsDerivedStyle = true;
-            this.controlBox.Location = new System.Drawing.Point(1403, 8);
+            this.controlBox.Location = new System.Drawing.Point(1403, 4);
             this.controlBox.MaximizeBox = true;
             this.controlBox.MaximizeHoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(238)))), ((int)(((byte)(238)))));
             this.controlBox.MaximizeHoverForeColor = System.Drawing.Color.Gray;
@@ -424,68 +480,136 @@
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
             this.toolStripMenuItem1.Size = new System.Drawing.Size(122, 20);
             // 
-            // parrotFlatMenuStrip1
+            // pUserMenu
             // 
-            this.parrotFlatMenuStrip1.BackColor = System.Drawing.SystemColors.Control;
-            this.parrotFlatMenuStrip1.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.parrotFlatMenuStrip1.HoverBackColor = System.Drawing.Color.LightGray;
-            this.parrotFlatMenuStrip1.HoverTextColor = System.Drawing.Color.Black;
-            this.parrotFlatMenuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
-            this.parrotFlatMenuStrip1.ItemBackColor = System.Drawing.SystemColors.Control;
-            this.parrotFlatMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsmiCurrentUserInfo,
-            this.tsmiChangePassword,
-            this.tsmiSignOut});
-            this.parrotFlatMenuStrip1.Location = new System.Drawing.Point(0, 0);
-            this.parrotFlatMenuStrip1.Name = "parrotFlatMenuStrip1";
-            this.parrotFlatMenuStrip1.SelectedBackColor = System.Drawing.SystemColors.Control;
-            this.parrotFlatMenuStrip1.SelectedTextColor = System.Drawing.SystemColors.Control;
-            this.parrotFlatMenuStrip1.SeparatorColor = System.Drawing.SystemColors.Control;
-            this.parrotFlatMenuStrip1.Size = new System.Drawing.Size(1435, 32);
-            this.parrotFlatMenuStrip1.TabIndex = 4;
-            this.parrotFlatMenuStrip1.Text = "parrotFlatMenuStrip1";
-            this.parrotFlatMenuStrip1.TextColor = System.Drawing.Color.Black;
+            this.pUserMenu.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.pUserMenu.BackgroundColor = System.Drawing.Color.White;
+            this.pUserMenu.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pUserMenu.BorderThickness = 1;
+            this.pUserMenu.Controls.Add(this.panel1);
+            this.pUserMenu.Controls.Add(this.lblSignOut);
+            this.pUserMenu.Controls.Add(this.lblAccountSettings);
+            this.pUserMenu.Controls.Add(this.lblUserName);
+            this.pUserMenu.Controls.Add(this.lblNameOfUser);
+            this.pUserMenu.Controls.Add(this.pbPersonPicture);
+            this.pUserMenu.IsDerivedStyle = false;
+            this.pUserMenu.Location = new System.Drawing.Point(1080, 40);
+            this.pUserMenu.Name = "pUserMenu";
+            this.pUserMenu.Size = new System.Drawing.Size(304, 192);
+            this.pUserMenu.Style = ReaLTaiizor.Enum.Metro.Style.Custom;
+            this.pUserMenu.StyleManager = null;
+            this.pUserMenu.TabIndex = 2;
+            this.pUserMenu.ThemeAuthor = "Taiizor";
+            this.pUserMenu.ThemeName = "MetroLight";
+            this.pUserMenu.Visible = false;
             // 
-            // pbCurrentUser
+            // pbLoggedInUser
             // 
-            this.pbCurrentUser.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.pbCurrentUser.BackColor = System.Drawing.Color.Transparent;
-            this.pbCurrentUser.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pbCurrentUser.Image = global::DVLD.Properties.Resources.currentUser;
-            this.pbCurrentUser.Location = new System.Drawing.Point(1363, 8);
-            this.pbCurrentUser.Name = "pbCurrentUser";
-            this.pbCurrentUser.Size = new System.Drawing.Size(24, 24);
-            this.pbCurrentUser.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbCurrentUser.TabIndex = 3;
-            this.pbCurrentUser.TabStop = false;
-            this.pbCurrentUser.Click += new System.EventHandler(this.pbCurrentUser_Click);
+            this.pbLoggedInUser.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.pbLoggedInUser.ColorLeft = System.Drawing.Color.DodgerBlue;
+            this.pbLoggedInUser.ColorRight = System.Drawing.Color.DodgerBlue;
+            this.pbLoggedInUser.CompositingQualityType = System.Drawing.Drawing2D.CompositingQuality.HighQuality;
+            this.pbLoggedInUser.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pbLoggedInUser.FilterAlpha = 200;
+            this.pbLoggedInUser.FilterEnabled = false;
+            this.pbLoggedInUser.Image = global::DVLD.Properties.Resources.currentUser;
+            this.pbLoggedInUser.InterpolationType = System.Drawing.Drawing2D.InterpolationMode.HighQualityBilinear;
+            this.pbLoggedInUser.IsElipse = true;
+            this.pbLoggedInUser.IsParallax = false;
+            this.pbLoggedInUser.Location = new System.Drawing.Point(1360, 6);
+            this.pbLoggedInUser.Name = "pbLoggedInUser";
+            this.pbLoggedInUser.PixelOffsetType = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+            this.pbLoggedInUser.Size = new System.Drawing.Size(24, 24);
+            this.pbLoggedInUser.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+            this.pbLoggedInUser.TabIndex = 3;
+            this.pbLoggedInUser.Text = "parrotPictureBox1";
+            this.pbLoggedInUser.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
+            this.pbLoggedInUser.Click += new System.EventHandler(this.pbLoggedInUser_Click);
             // 
-            // tsmiCurrentUserInfo
+            // pbPersonPicture
             // 
-            this.tsmiCurrentUserInfo.ForeColor = System.Drawing.Color.Black;
-            this.tsmiCurrentUserInfo.Image = global::DVLD.Properties.Resources.CurrentUserInfo;
-            this.tsmiCurrentUserInfo.Name = "tsmiCurrentUserInfo";
-            this.tsmiCurrentUserInfo.Size = new System.Drawing.Size(172, 28);
-            this.tsmiCurrentUserInfo.Text = "Current User Info";
-            this.tsmiCurrentUserInfo.Click += new System.EventHandler(this.tsmiCurrentUserInfo_Click);
+            this.pbPersonPicture.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.pbPersonPicture.ColorLeft = System.Drawing.Color.DodgerBlue;
+            this.pbPersonPicture.ColorRight = System.Drawing.Color.DodgerBlue;
+            this.pbPersonPicture.CompositingQualityType = System.Drawing.Drawing2D.CompositingQuality.HighQuality;
+            this.pbPersonPicture.FilterAlpha = 200;
+            this.pbPersonPicture.FilterEnabled = false;
+            this.pbPersonPicture.Image = global::DVLD.Properties.Resources.currentUser;
+            this.pbPersonPicture.InterpolationType = System.Drawing.Drawing2D.InterpolationMode.HighQualityBilinear;
+            this.pbPersonPicture.IsElipse = true;
+            this.pbPersonPicture.IsParallax = false;
+            this.pbPersonPicture.Location = new System.Drawing.Point(16, 16);
+            this.pbPersonPicture.Name = "pbPersonPicture";
+            this.pbPersonPicture.PixelOffsetType = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+            this.pbPersonPicture.Size = new System.Drawing.Size(96, 96);
+            this.pbPersonPicture.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+            this.pbPersonPicture.TabIndex = 4;
+            this.pbPersonPicture.Text = "parrotPictureBox2";
+            this.pbPersonPicture.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
             // 
-            // tsmiChangePassword
+            // lblNameOfUser
             // 
-            this.tsmiChangePassword.ForeColor = System.Drawing.Color.Black;
-            this.tsmiChangePassword.Image = global::DVLD.Properties.Resources.password_lock;
-            this.tsmiChangePassword.Name = "tsmiChangePassword";
-            this.tsmiChangePassword.Size = new System.Drawing.Size(174, 28);
-            this.tsmiChangePassword.Text = "Change Password";
-            this.tsmiChangePassword.Click += new System.EventHandler(this.tsmiChangePassword_Click);
+            this.lblNameOfUser.AutoSize = true;
+            this.lblNameOfUser.BackColor = System.Drawing.Color.Transparent;
+            this.lblNameOfUser.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNameOfUser.ForeColor = System.Drawing.Color.Black;
+            this.lblNameOfUser.Location = new System.Drawing.Point(120, 24);
+            this.lblNameOfUser.Name = "lblNameOfUser";
+            this.lblNameOfUser.Size = new System.Drawing.Size(32, 17);
+            this.lblNameOfUser.TabIndex = 5;
+            this.lblNameOfUser.Text = "N/A";
+            this.lblNameOfUser.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // tsmiSignOut
+            // lblUserName
             // 
-            this.tsmiSignOut.ForeColor = System.Drawing.Color.Black;
-            this.tsmiSignOut.Image = global::DVLD.Properties.Resources.SignOut;
-            this.tsmiSignOut.Name = "tsmiSignOut";
-            this.tsmiSignOut.Size = new System.Drawing.Size(109, 28);
-            this.tsmiSignOut.Text = "Sign Out";
-            this.tsmiSignOut.Click += new System.EventHandler(this.tsmiSignOut_Click);
+            this.lblUserName.AutoSize = true;
+            this.lblUserName.BackColor = System.Drawing.Color.Transparent;
+            this.lblUserName.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUserName.ForeColor = System.Drawing.Color.Black;
+            this.lblUserName.Location = new System.Drawing.Point(120, 48);
+            this.lblUserName.Name = "lblUserName";
+            this.lblUserName.Size = new System.Drawing.Size(31, 17);
+            this.lblUserName.TabIndex = 6;
+            this.lblUserName.Text = "N/A";
+            this.lblUserName.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblAccountSettings
+            // 
+            this.lblAccountSettings.AutoSize = true;
+            this.lblAccountSettings.BackColor = System.Drawing.Color.Transparent;
+            this.lblAccountSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lblAccountSettings.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAccountSettings.ForeColor = System.Drawing.Color.Black;
+            this.lblAccountSettings.Location = new System.Drawing.Point(16, 128);
+            this.lblAccountSettings.Name = "lblAccountSettings";
+            this.lblAccountSettings.Size = new System.Drawing.Size(104, 17);
+            this.lblAccountSettings.TabIndex = 7;
+            this.lblAccountSettings.Text = "Account Settings";
+            this.lblAccountSettings.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblAccountSettings.Click += new System.EventHandler(this.lblAccountSettings_Click);
+            // 
+            // lblSignOut
+            // 
+            this.lblSignOut.AutoSize = true;
+            this.lblSignOut.BackColor = System.Drawing.Color.Transparent;
+            this.lblSignOut.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lblSignOut.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSignOut.ForeColor = System.Drawing.Color.Black;
+            this.lblSignOut.Location = new System.Drawing.Point(232, 128);
+            this.lblSignOut.Name = "lblSignOut";
+            this.lblSignOut.Size = new System.Drawing.Size(58, 17);
+            this.lblSignOut.TabIndex = 8;
+            this.lblSignOut.Text = "Sign Out";
+            this.lblSignOut.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblSignOut.Click += new System.EventHandler(this.lblSignOut_Click);
+            // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.panel1.Location = new System.Drawing.Point(0, 160);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(304, 32);
+            this.panel1.TabIndex = 9;
             // 
             // frmMain
             // 
@@ -493,7 +617,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1509, 797);
             this.ControlBox = false;
-            this.Controls.Add(this.pbCurrentUser);
+            this.Controls.Add(this.pbLoggedInUser);
+            this.Controls.Add(this.pUserMenu);
             this.Controls.Add(this.materialDrawer1);
             this.Controls.Add(this.controlBox);
             this.Controls.Add(this.tcMain);
@@ -517,7 +642,8 @@
             this.AccountSettingsTab.PerformLayout();
             this.parrotFlatMenuStrip1.ResumeLayout(false);
             this.parrotFlatMenuStrip1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbCurrentUser)).EndInit();
+            this.pUserMenu.ResumeLayout(false);
+            this.pUserMenu.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -527,7 +653,6 @@
         private ReaLTaiizor.Controls.MaterialDrawer materialDrawer1;
         private System.Windows.Forms.ImageList imageList1;
         private ReaLTaiizor.Controls.MetroControlBox controlBox;
-        private System.Windows.Forms.PictureBox pbCurrentUser;
         private System.Windows.Forms.TableLayoutPanel object_9c903ea1_ff20_477d_91c1_aed3109bc852;
         private System.Windows.Forms.TableLayoutPanel object_677e585d_e430_4a33_8b39_3bf3dd50f4a6;
         private System.Windows.Forms.ImageList ilAccountSettingsTab;
@@ -563,5 +688,13 @@
         private System.Windows.Forms.ToolStripMenuItem tsmiCurrentUserInfo;
         private System.Windows.Forms.ToolStripMenuItem tsmiChangePassword;
         private System.Windows.Forms.ToolStripMenuItem tsmiSignOut;
+        private ReaLTaiizor.Controls.MetroPanel pUserMenu;
+        private ReaLTaiizor.Controls.ParrotPictureBox pbLoggedInUser;
+        private ReaLTaiizor.Controls.ParrotPictureBox pbPersonPicture;
+        private System.Windows.Forms.Label lblNameOfUser;
+        private System.Windows.Forms.Label lblAccountSettings;
+        private System.Windows.Forms.Label lblUserName;
+        private System.Windows.Forms.Label lblSignOut;
+        private System.Windows.Forms.Panel panel1;
     }
 }

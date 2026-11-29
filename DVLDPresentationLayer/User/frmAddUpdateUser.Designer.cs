@@ -34,6 +34,7 @@
             this.btnPersonInfoNext = new ReaLTaiizor.Controls.MaterialButton();
             this.btnNext = new ReaLTaiizor.Controls.MaterialButton();
             this.materialButton1 = new ReaLTaiizor.Controls.MaterialButton();
+            this.ctrlPersonCardWithFilter1 = new DVLD.People.Controls.ctrlPersonCardWithFilter();
             this.tpLoginInfo = new System.Windows.Forms.TabPage();
             this.label5 = new System.Windows.Forms.Label();
             this.cbIsActive = new ReaLTaiizor.Controls.FoxCheckBox();
@@ -47,7 +48,6 @@
             this.label1 = new System.Windows.Forms.Label();
             this.btnSave = new ReaLTaiizor.Controls.MaterialButton();
             this.btnCLose = new ReaLTaiizor.Controls.MaterialButton();
-            this.ctrlPersonCardWithFilter1 = new DVLD.People.Controls.ctrlPersonCardWithFilter();
             this.tabControl1.SuspendLayout();
             this.tpPersonalInfo.SuspendLayout();
             this.tpLoginInfo.SuspendLayout();
@@ -162,6 +162,15 @@
             this.materialButton1.UseAccentColor = false;
             this.materialButton1.UseVisualStyleBackColor = true;
             // 
+            // ctrlPersonCardWithFilter1
+            // 
+            this.ctrlPersonCardWithFilter1.FilterEnabled = true;
+            this.ctrlPersonCardWithFilter1.Location = new System.Drawing.Point(8, 8);
+            this.ctrlPersonCardWithFilter1.Name = "ctrlPersonCardWithFilter1";
+            this.ctrlPersonCardWithFilter1.ShowAddPerson = true;
+            this.ctrlPersonCardWithFilter1.Size = new System.Drawing.Size(847, 376);
+            this.ctrlPersonCardWithFilter1.TabIndex = 0;
+            // 
             // tpLoginInfo
             // 
             this.tpLoginInfo.Controls.Add(this.label5);
@@ -238,7 +247,7 @@
             this.txtConfirmPassword.MaxLength = 32767;
             this.txtConfirmPassword.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
             this.txtConfirmPassword.Name = "txtConfirmPassword";
-            this.txtConfirmPassword.PasswordChar = '\0';
+            this.txtConfirmPassword.PasswordChar = '●';
             this.txtConfirmPassword.PrefixSuffixText = null;
             this.txtConfirmPassword.PromptChar = '_';
             this.txtConfirmPassword.ReadOnly = false;
@@ -257,7 +266,7 @@
             this.txtConfirmPassword.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.txtConfirmPassword.TextMaskFormat = System.Windows.Forms.MaskFormat.IncludeLiterals;
             this.txtConfirmPassword.TrailingIcon = null;
-            this.txtConfirmPassword.UseSystemPasswordChar = false;
+            this.txtConfirmPassword.UseSystemPasswordChar = true;
             this.txtConfirmPassword.UseTallSize = false;
             this.txtConfirmPassword.ValidatingType = null;
             this.txtConfirmPassword.Validating += new System.ComponentModel.CancelEventHandler(this.txtConfirmPassword_Validating);
@@ -293,7 +302,7 @@
             this.txtPassword.MaxLength = 32767;
             this.txtPassword.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
             this.txtPassword.Name = "txtPassword";
-            this.txtPassword.PasswordChar = '\0';
+            this.txtPassword.PasswordChar = '●';
             this.txtPassword.PrefixSuffixText = null;
             this.txtPassword.PromptChar = '_';
             this.txtPassword.ReadOnly = false;
@@ -312,7 +321,7 @@
             this.txtPassword.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.txtPassword.TextMaskFormat = System.Windows.Forms.MaskFormat.IncludeLiterals;
             this.txtPassword.TrailingIcon = null;
-            this.txtPassword.UseSystemPasswordChar = false;
+            this.txtPassword.UseSystemPasswordChar = true;
             this.txtPassword.UseTallSize = false;
             this.txtPassword.ValidatingType = null;
             // 
@@ -455,15 +464,6 @@
             this.btnCLose.UseAccentColor = false;
             this.btnCLose.UseVisualStyleBackColor = true;
             this.btnCLose.Click += new System.EventHandler(this.btnCLose_Click);
-            // 
-            // ctrlPersonCardWithFilter1
-            // 
-            this.ctrlPersonCardWithFilter1.FilterEnabled = true;
-            this.ctrlPersonCardWithFilter1.Location = new System.Drawing.Point(8, 8);
-            this.ctrlPersonCardWithFilter1.Name = "ctrlPersonCardWithFilter1";
-            this.ctrlPersonCardWithFilter1.ShowAddPerson = true;
-            this.ctrlPersonCardWithFilter1.Size = new System.Drawing.Size(847, 376);
-            this.ctrlPersonCardWithFilter1.TabIndex = 0;
             // 
             // frmAddUpdateUser
             // 

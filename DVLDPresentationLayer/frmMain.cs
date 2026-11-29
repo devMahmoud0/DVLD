@@ -41,6 +41,29 @@ namespace DVLD
         {
             materialDrawer1.ShowIconsWhenHidden = true;
             materialDrawer1.Invalidate();
+
+            // ------------ [User Menu / Avatar Dropdown] ------------
+            if (clsGlobal.CurrentUser.PersonInfo.ImagePath != "")
+            {
+                try
+                {
+                    Bitmap newImage;
+                    using (var fs = new FileStream(clsGlobal.CurrentUser.PersonInfo.ImagePath, FileMode.Open, FileAccess.Read, FileShare.Read))
+                    using (var temp = Image.FromStream(fs))
+                    {
+                        newImage = new Bitmap(temp);
+                        pbLoggedInUser.Image = newImage;
+                        pbPersonPicture.Image = newImage;
+                    }
+                }
+                catch (Exception ex) when (ex is OutOfMemoryException || ex is ArgumentException || ex is IOException || ex is UnauthorizedAccessException)
+                {
+                }
+            }
+
+            lblNameOfUser.Text = $"{clsGlobal.CurrentUser.PersonInfo.FirstName} {clsGlobal.CurrentUser.PersonInfo.SecondName}";
+            lblUserName.Text = clsGlobal.CurrentUser.UserName;
+            // ------------ [User Menu / Avatar Dropdown] ------------
         }
 
         private void frmMain_Shown(object sender, EventArgs e)
@@ -76,12 +99,6 @@ namespace DVLD
                 Color.FromArgb(255, 255, 255),
                 Color.White
             );
-        }
-
-        private void pbCurrentUser_Click(object sender, EventArgs e)
-        {
-
-            //
         }
 
         // ------------------------ [ Control Tab ] ------------------------ //
@@ -153,7 +170,7 @@ namespace DVLD
                 _frmLogin.Close();
         }
 
-        private void tsmiSignOut_Click(object sender, EventArgs e)
+        private void _SignOut()
         {
             if (MaterialMessageBox.Show("Are you sure you want to sign out?", "Sign Out",
                         MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
@@ -166,8 +183,34 @@ namespace DVLD
             this.Close();
         }
 
+        private void tsmiSignOut_Click(object sender, EventArgs e)
+        {
+            _SignOut();
+        }
+
         // ---------------- [ AccountSettings Features ] ------------------ //
 
+        // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //
+
+        private void pbLoggedInUser_Click(object sender, EventArgs e)
+        {
+            if (pUserMenu.Visible)
+                pUserMenu.Visible = false;
+            else
+                pUserMenu.Visible = true;
+        }
+
+        private void lblAccountSettings_Click(object sender, EventArgs e)
+        {
+            tcMain.SelectedTab = AccountSettingsTab;
+        }
+
+        private void lblSignOut_Click(object sender, EventArgs e)
+        {
+            _SignOut();
+        }
+
+        // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //
 
     }
 }
