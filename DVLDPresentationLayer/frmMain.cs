@@ -1,4 +1,5 @@
-﻿using DVLD.Controls;
+﻿using DVLD.Applications.Application_Types;
+using DVLD.Controls;
 using DVLD.Global_Classes;
 using DVLD.People;
 using DVLDBusinessLayer;
@@ -102,7 +103,17 @@ namespace DVLD
         }
 
         // ------------------------ [ Control Tab ] ------------------------ //
-        
+
+        // ---------- [Applications Tab] ---------- //
+        // ManageApplicationTypes
+        private void tsmiManageApplicationTypes_Click(object sender, EventArgs e)
+        {
+            frmApplicationTypesList frm = new frmApplicationTypesList();
+            frm.ShowDialog();
+        }
+        // ---------- [Applications Tab] ---------- //
+
+        // ------- [People And Users Tab] ------- //
         private void tcMain_SelectedIndexChanged(object sender, EventArgs e)
         {
             // ------------ [ People Tab ] ------------ //
@@ -129,12 +140,9 @@ namespace DVLD
                 frm.Show();
             }
         }
+        // ------- [People And Users Tab] ------- //
 
-        // ------------------------ [ Control Tab ] ------------------------ //
-
-
-        // ---------------- [ AccountSettings Features ] ------------------ //
-
+        // ------- [Account Settings Tab] ------- //
         private void tsmiChangePassword_Click(object sender, EventArgs e)
         {
             MaterialForm frm = new User.frmChangePassword(clsGlobal.CurrentUser.UserID);
@@ -187,8 +195,10 @@ namespace DVLD
         {
             _SignOut();
         }
+        // ------- [Account Settings Tab] ------- //
 
-        // ---------------- [ AccountSettings Features ] ------------------ //
+        // ------------------------ [ Control Tab ] ------------------------ //
+
 
         // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //
 

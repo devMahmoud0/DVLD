@@ -31,8 +31,8 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            ReaLTaiizor.ControlRenderer controlRenderer9 = new ReaLTaiizor.ControlRenderer();
-            ReaLTaiizor.MSColorTable msColorTable9 = new ReaLTaiizor.MSColorTable();
+            ReaLTaiizor.ControlRenderer controlRenderer1 = new ReaLTaiizor.ControlRenderer();
+            ReaLTaiizor.MSColorTable msColorTable1 = new ReaLTaiizor.MSColorTable();
             this.bigLabel1 = new ReaLTaiizor.Controls.BigLabel();
             this.tableLayoutPanel3 = new System.Windows.Forms.TableLayoutPanel();
             this.btnEdit = new ReaLTaiizor.Controls.MaterialButton();
@@ -365,9 +365,9 @@
             this.sendEmailToolStripMenuItem,
             this.phoneCallToolStripMenuItem});
             this.formContextMenuStrip1.Name = "formContextMenuStrip1";
-            controlRenderer9.ColorTable = msColorTable9;
-            controlRenderer9.RoundedEdges = true;
-            this.formContextMenuStrip1.Renderer = controlRenderer9;
+            controlRenderer1.ColorTable = msColorTable1;
+            controlRenderer1.RoundedEdges = true;
+            this.formContextMenuStrip1.Renderer = controlRenderer1;
             this.formContextMenuStrip1.Size = new System.Drawing.Size(188, 160);
             // 
             // tsmiShowDetails

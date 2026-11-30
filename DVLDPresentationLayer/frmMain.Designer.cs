@@ -69,13 +69,13 @@
             this.miniToolStrip = new System.Windows.Forms.MenuStrip();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.pUserMenu = new ReaLTaiizor.Controls.MetroPanel();
-            this.pbLoggedInUser = new ReaLTaiizor.Controls.ParrotPictureBox();
-            this.pbPersonPicture = new ReaLTaiizor.Controls.ParrotPictureBox();
-            this.lblNameOfUser = new System.Windows.Forms.Label();
-            this.lblUserName = new System.Windows.Forms.Label();
-            this.lblAccountSettings = new System.Windows.Forms.Label();
-            this.lblSignOut = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.lblSignOut = new System.Windows.Forms.Label();
+            this.lblAccountSettings = new System.Windows.Forms.Label();
+            this.lblUserName = new System.Windows.Forms.Label();
+            this.lblNameOfUser = new System.Windows.Forms.Label();
+            this.pbPersonPicture = new ReaLTaiizor.Controls.ParrotPictureBox();
+            this.pbLoggedInUser = new ReaLTaiizor.Controls.ParrotPictureBox();
             this.tcMain.SuspendLayout();
             this.ApplicationsTab.SuspendLayout();
             this.menuStrip1.SuspendLayout();
@@ -280,6 +280,7 @@
             this.tsmiManageApplicationTypes.Name = "tsmiManageApplicationTypes";
             this.tsmiManageApplicationTypes.Size = new System.Drawing.Size(158, 20);
             this.tsmiManageApplicationTypes.Text = "Manage Application Types";
+            this.tsmiManageApplicationTypes.Click += new System.EventHandler(this.tsmiManageApplicationTypes_Click);
             // 
             // tsmiManageTestTypes
             // 
@@ -503,28 +504,69 @@
             this.pUserMenu.ThemeName = "MetroLight";
             this.pUserMenu.Visible = false;
             // 
-            // pbLoggedInUser
+            // panel1
             // 
-            this.pbLoggedInUser.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.pbLoggedInUser.ColorLeft = System.Drawing.Color.DodgerBlue;
-            this.pbLoggedInUser.ColorRight = System.Drawing.Color.DodgerBlue;
-            this.pbLoggedInUser.CompositingQualityType = System.Drawing.Drawing2D.CompositingQuality.HighQuality;
-            this.pbLoggedInUser.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pbLoggedInUser.FilterAlpha = 200;
-            this.pbLoggedInUser.FilterEnabled = false;
-            this.pbLoggedInUser.Image = global::DVLD.Properties.Resources.currentUser;
-            this.pbLoggedInUser.InterpolationType = System.Drawing.Drawing2D.InterpolationMode.HighQualityBilinear;
-            this.pbLoggedInUser.IsElipse = true;
-            this.pbLoggedInUser.IsParallax = false;
-            this.pbLoggedInUser.Location = new System.Drawing.Point(1360, 6);
-            this.pbLoggedInUser.Name = "pbLoggedInUser";
-            this.pbLoggedInUser.PixelOffsetType = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
-            this.pbLoggedInUser.Size = new System.Drawing.Size(24, 24);
-            this.pbLoggedInUser.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
-            this.pbLoggedInUser.TabIndex = 3;
-            this.pbLoggedInUser.Text = "parrotPictureBox1";
-            this.pbLoggedInUser.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
-            this.pbLoggedInUser.Click += new System.EventHandler(this.pbLoggedInUser_Click);
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.panel1.Location = new System.Drawing.Point(0, 160);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(304, 32);
+            this.panel1.TabIndex = 9;
+            // 
+            // lblSignOut
+            // 
+            this.lblSignOut.AutoSize = true;
+            this.lblSignOut.BackColor = System.Drawing.Color.Transparent;
+            this.lblSignOut.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lblSignOut.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSignOut.ForeColor = System.Drawing.Color.Black;
+            this.lblSignOut.Location = new System.Drawing.Point(232, 128);
+            this.lblSignOut.Name = "lblSignOut";
+            this.lblSignOut.Size = new System.Drawing.Size(58, 17);
+            this.lblSignOut.TabIndex = 8;
+            this.lblSignOut.Text = "Sign Out";
+            this.lblSignOut.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblSignOut.Click += new System.EventHandler(this.lblSignOut_Click);
+            // 
+            // lblAccountSettings
+            // 
+            this.lblAccountSettings.AutoSize = true;
+            this.lblAccountSettings.BackColor = System.Drawing.Color.Transparent;
+            this.lblAccountSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lblAccountSettings.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAccountSettings.ForeColor = System.Drawing.Color.Black;
+            this.lblAccountSettings.Location = new System.Drawing.Point(16, 128);
+            this.lblAccountSettings.Name = "lblAccountSettings";
+            this.lblAccountSettings.Size = new System.Drawing.Size(104, 17);
+            this.lblAccountSettings.TabIndex = 7;
+            this.lblAccountSettings.Text = "Account Settings";
+            this.lblAccountSettings.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblAccountSettings.Click += new System.EventHandler(this.lblAccountSettings_Click);
+            // 
+            // lblUserName
+            // 
+            this.lblUserName.AutoSize = true;
+            this.lblUserName.BackColor = System.Drawing.Color.Transparent;
+            this.lblUserName.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUserName.ForeColor = System.Drawing.Color.Black;
+            this.lblUserName.Location = new System.Drawing.Point(120, 48);
+            this.lblUserName.Name = "lblUserName";
+            this.lblUserName.Size = new System.Drawing.Size(31, 17);
+            this.lblUserName.TabIndex = 6;
+            this.lblUserName.Text = "N/A";
+            this.lblUserName.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblNameOfUser
+            // 
+            this.lblNameOfUser.AutoSize = true;
+            this.lblNameOfUser.BackColor = System.Drawing.Color.Transparent;
+            this.lblNameOfUser.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNameOfUser.ForeColor = System.Drawing.Color.Black;
+            this.lblNameOfUser.Location = new System.Drawing.Point(120, 24);
+            this.lblNameOfUser.Name = "lblNameOfUser";
+            this.lblNameOfUser.Size = new System.Drawing.Size(32, 17);
+            this.lblNameOfUser.TabIndex = 5;
+            this.lblNameOfUser.Text = "N/A";
+            this.lblNameOfUser.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pbPersonPicture
             // 
@@ -547,69 +589,28 @@
             this.pbPersonPicture.Text = "parrotPictureBox2";
             this.pbPersonPicture.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
             // 
-            // lblNameOfUser
+            // pbLoggedInUser
             // 
-            this.lblNameOfUser.AutoSize = true;
-            this.lblNameOfUser.BackColor = System.Drawing.Color.Transparent;
-            this.lblNameOfUser.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNameOfUser.ForeColor = System.Drawing.Color.Black;
-            this.lblNameOfUser.Location = new System.Drawing.Point(120, 24);
-            this.lblNameOfUser.Name = "lblNameOfUser";
-            this.lblNameOfUser.Size = new System.Drawing.Size(32, 17);
-            this.lblNameOfUser.TabIndex = 5;
-            this.lblNameOfUser.Text = "N/A";
-            this.lblNameOfUser.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblUserName
-            // 
-            this.lblUserName.AutoSize = true;
-            this.lblUserName.BackColor = System.Drawing.Color.Transparent;
-            this.lblUserName.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUserName.ForeColor = System.Drawing.Color.Black;
-            this.lblUserName.Location = new System.Drawing.Point(120, 48);
-            this.lblUserName.Name = "lblUserName";
-            this.lblUserName.Size = new System.Drawing.Size(31, 17);
-            this.lblUserName.TabIndex = 6;
-            this.lblUserName.Text = "N/A";
-            this.lblUserName.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblAccountSettings
-            // 
-            this.lblAccountSettings.AutoSize = true;
-            this.lblAccountSettings.BackColor = System.Drawing.Color.Transparent;
-            this.lblAccountSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lblAccountSettings.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAccountSettings.ForeColor = System.Drawing.Color.Black;
-            this.lblAccountSettings.Location = new System.Drawing.Point(16, 128);
-            this.lblAccountSettings.Name = "lblAccountSettings";
-            this.lblAccountSettings.Size = new System.Drawing.Size(104, 17);
-            this.lblAccountSettings.TabIndex = 7;
-            this.lblAccountSettings.Text = "Account Settings";
-            this.lblAccountSettings.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblAccountSettings.Click += new System.EventHandler(this.lblAccountSettings_Click);
-            // 
-            // lblSignOut
-            // 
-            this.lblSignOut.AutoSize = true;
-            this.lblSignOut.BackColor = System.Drawing.Color.Transparent;
-            this.lblSignOut.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lblSignOut.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblSignOut.ForeColor = System.Drawing.Color.Black;
-            this.lblSignOut.Location = new System.Drawing.Point(232, 128);
-            this.lblSignOut.Name = "lblSignOut";
-            this.lblSignOut.Size = new System.Drawing.Size(58, 17);
-            this.lblSignOut.TabIndex = 8;
-            this.lblSignOut.Text = "Sign Out";
-            this.lblSignOut.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblSignOut.Click += new System.EventHandler(this.lblSignOut_Click);
-            // 
-            // panel1
-            // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.panel1.Location = new System.Drawing.Point(0, 160);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(304, 32);
-            this.panel1.TabIndex = 9;
+            this.pbLoggedInUser.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.pbLoggedInUser.ColorLeft = System.Drawing.Color.DodgerBlue;
+            this.pbLoggedInUser.ColorRight = System.Drawing.Color.DodgerBlue;
+            this.pbLoggedInUser.CompositingQualityType = System.Drawing.Drawing2D.CompositingQuality.HighQuality;
+            this.pbLoggedInUser.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pbLoggedInUser.FilterAlpha = 200;
+            this.pbLoggedInUser.FilterEnabled = false;
+            this.pbLoggedInUser.Image = global::DVLD.Properties.Resources.currentUser;
+            this.pbLoggedInUser.InterpolationType = System.Drawing.Drawing2D.InterpolationMode.HighQualityBilinear;
+            this.pbLoggedInUser.IsElipse = true;
+            this.pbLoggedInUser.IsParallax = false;
+            this.pbLoggedInUser.Location = new System.Drawing.Point(1360, 6);
+            this.pbLoggedInUser.Name = "pbLoggedInUser";
+            this.pbLoggedInUser.PixelOffsetType = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+            this.pbLoggedInUser.Size = new System.Drawing.Size(24, 24);
+            this.pbLoggedInUser.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+            this.pbLoggedInUser.TabIndex = 3;
+            this.pbLoggedInUser.Text = "parrotPictureBox1";
+            this.pbLoggedInUser.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
+            this.pbLoggedInUser.Click += new System.EventHandler(this.pbLoggedInUser_Click);
             // 
             // frmMain
             // 

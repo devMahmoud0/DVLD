@@ -28,7 +28,8 @@ A desktop application for managing driving license services: from registering pe
 | Users Management | List, filter, add, edit, delete, view details, change password | ✅ Done |
 | Account Settings | Current user info, change password, sign out | ✅ Done |
 | User Menu (Avatar Dropdown) | Quick access to account settings and sign out | ✅ Done |
-| Applications | Driving license services, manage applications, application types, test types, detain licenses | 🚧 Menu UI only (screens not built yet) |
+| Application Types | View the list of application types and update a type's title and fees | ✅ Done |
+| Applications (other screens) | Driving license services, manage applications, test types, detain licenses | 🚧 Menu UI only (screens not built yet) |
 | Drivers | Manage drivers and their license history | ⬜ Not started |
 | Test Appointments | Schedule and retake tests | ⬜ Not started |
 | Licenses | Issue, renew, replace (lost/damaged), international license | ⬜ Not started |
@@ -40,7 +41,14 @@ A desktop application for managing driving license services: from registering pe
 
 ## 📈 Progress
 
-### Latest Update – 2026-11-29
+### Latest Update – 2026-11-30
+
+**Completed:**
+- **Manage Application Types**
+  - View the list of application types (ID, title, fees) with a record counter.
+  - **Update Application Type:** edit the title and fees of the selected type.
+
+### Previous Update – 2026-11-29
 
 **Completed:**
 - **Login screen** for system users, with a "Remember me" option.
@@ -63,13 +71,14 @@ A desktop application for managing driving license services: from registering pe
 - **User Menu (Avatar Dropdown):** clicking the current user's picture (top-right) shows a small card with the user's image, name, and username, plus shortcuts to **Account Settings** and **Sign Out**.
 
 **In progress / next:**
-- Applications section screens (Driving License Services, Manage Applications, Application Types, Test Types, Detain Licenses).
+- Remaining Applications section screens (Driving License Services, Manage Applications, Test Types, Detain Licenses).
 - Drivers section.
 
 ### Changelog
 
 | Date | Update |
 |------|--------|
+| 2026-11-30 | Added Manage Application Types and Update Application Type |
 | 2026-11-29 | Added Login, Main screen, Manage People, Manage Users, Account Settings, and User Menu |
 
 ---
@@ -103,6 +112,11 @@ A desktop application for managing driving license services: from registering pe
 |---|---|---|---|
 | ![Account Settings](screenshots/AccountSettings.PNG) | ![Current User Info](screenshots/CurrentUserInfo.PNG) | ![Current User Change Password](screenshots/CurrentUserChangePassword.PNG) | ![User Menu](screenshots/UserMenu.PNG) |
 
+### Application Types
+| Application Types List | Update Application Type |
+|---|---|
+| ![Manage Application Types](screenshots/ManageApplicationTypes.PNG) | ![Update Application Type](screenshots/UpdateApplicationType.PNG) |
+
 ---
 
 ## 📁 Project Structure
@@ -130,7 +144,7 @@ DVLD/
 ### Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<devMahmoud0>/DVLD.git
+   git clone https://github.com/devMahmoud0/DVLD.git
    ```
 2. Restore the database from the `Database` folder (script or `.bak`).
 3. Update the connection string in the Data Access layer.
@@ -145,7 +159,9 @@ DVLD/
 - [x] People management
 - [x] Users management
 - [x] Account settings
-- [ ] Applications (types, test types, license services)
+- [x] Application types
+- [ ] Test types
+- [ ] Applications (license services)
 - [ ] Drivers
 - [ ] Tests and appointments
 - [ ] Licenses (issue, renew, replace, detain/release)
@@ -155,7 +171,7 @@ DVLD/
 
 ## 👤 Author
 
-**Mahmoud Abdelhady** – [GitHub](https://github.com/<devMahmoud0>)
+**Mahmoud Abdelhady** – [GitHub](https://github.com/devMahmoud0)
 
 ---
 
