@@ -304,7 +304,16 @@
     <None Include="Resources\save.png" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\ChangePassword.png" />
     <Content Include="Resources\currentUser.png" />
+    <None Include="Resources\dTestTypes.png" />
+    <None Include="Resources\dAppTypes.png" />
+    <None Include="Resources\dUsers.png" />
+    <None Include="Resources\dLicenses.png" />
+    <None Include="Resources\dDrivers.png" />
+    <None Include="Resources\dDetained.png" />
+    <None Include="Resources\dApplications.png" />
+    <None Include="Resources\dPeople.png" />
     <None Include="Resources\SignOut.png" />
     <None Include="Resources\nextArrow.png" />
     <None Include="Resources\password-lock.png" />
