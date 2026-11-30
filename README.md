@@ -29,7 +29,8 @@ A desktop application for managing driving license services: from registering pe
 | Account Settings | Current user info, change password, sign out | ✅ Done |
 | User Menu (Avatar Dropdown) | Quick access to account settings and sign out | ✅ Done |
 | Application Types | View the list of application types and update a type's title and fees | ✅ Done |
-| Applications (other screens) | Driving license services, manage applications, test types, detain licenses | 🚧 Menu UI only (screens not built yet) |
+| Test Types | View the list of test types and update a type's title, description, and fees | ✅ Done |
+| Applications (other screens) | Driving license services, manage applications, detain licenses | 🚧 Menu UI only (screens not built yet) |
 | Drivers | Manage drivers and their license history | ⬜ Not started |
 | Test Appointments | Schedule and retake tests | ⬜ Not started |
 | Licenses | Issue, renew, replace (lost/damaged), international license | ⬜ Not started |
@@ -47,6 +48,9 @@ A desktop application for managing driving license services: from registering pe
 - **Manage Application Types**
   - View the list of application types (ID, title, fees) with a record counter.
   - **Update Application Type:** edit the title and fees of the selected type.
+- **Manage Test Types**
+  - View the list of test types (ID, title, description, fees) with a record counter.
+  - **Update Test Type:** edit the title, description, and fees of the selected type.
 
 ### Previous Update – 2026-11-29
 
@@ -71,14 +75,14 @@ A desktop application for managing driving license services: from registering pe
 - **User Menu (Avatar Dropdown):** clicking the current user's picture (top-right) shows a small card with the user's image, name, and username, plus shortcuts to **Account Settings** and **Sign Out**.
 
 **In progress / next:**
-- Remaining Applications section screens (Driving License Services, Manage Applications, Test Types, Detain Licenses).
+- Remaining Applications section screens (Driving License Services, Manage Applications, Detain Licenses).
 - Drivers section.
 
 ### Changelog
 
 | Date | Update |
 |------|--------|
-| 2026-11-30 | Added Manage Application Types and Update Application Type |
+| 2026-11-30 | Added Manage Application Types, Update Application Type, Manage Test Types, and Update Test Type |
 | 2026-11-29 | Added Login, Main screen, Manage People, Manage Users, Account Settings, and User Menu |
 
 ---
@@ -116,6 +120,11 @@ A desktop application for managing driving license services: from registering pe
 | Application Types List | Update Application Type |
 |---|---|
 | ![Manage Application Types](screenshots/ManageApplicationTypes.PNG) | ![Update Application Type](screenshots/UpdateApplicationType.PNG) |
+
+### Test Types
+| Test Types List | Update Test Type |
+|---|---|
+| ![Manage Test Types](screenshots/ManageTestTypes.PNG) | ![Update Test Type](screenshots/UpdateTestType.PNG) |
 
 ---
 
@@ -160,7 +169,7 @@ DVLD/
 - [x] Users management
 - [x] Account settings
 - [x] Application types
-- [ ] Test types
+- [x] Test types
 - [ ] Applications (license services)
 - [ ] Drivers
 - [ ] Tests and appointments

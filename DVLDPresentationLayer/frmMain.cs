@@ -2,6 +2,8 @@
 using DVLD.Controls;
 using DVLD.Global_Classes;
 using DVLD.People;
+using DVLD.Tests;
+using DVLD.Tests.Test_Types;
 using DVLDBusinessLayer;
 using ReaLTaiizor.Colors;
 using ReaLTaiizor.Controls;
@@ -109,6 +111,12 @@ namespace DVLD
         private void tsmiManageApplicationTypes_Click(object sender, EventArgs e)
         {
             frmApplicationTypesList frm = new frmApplicationTypesList();
+            frm.ShowDialog();
+        }
+        // ManageTestTypes
+        private void tsmiManageTestTypes_Click(object sender, EventArgs e)
+        {
+            frmTestTypesList frm = new frmTestTypesList();
             frm.ShowDialog();
         }
         // ---------- [Applications Tab] ---------- //

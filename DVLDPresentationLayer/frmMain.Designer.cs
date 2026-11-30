@@ -287,6 +287,7 @@
             this.tsmiManageTestTypes.Name = "tsmiManageTestTypes";
             this.tsmiManageTestTypes.Size = new System.Drawing.Size(117, 20);
             this.tsmiManageTestTypes.Text = "Manage Test Types";
+            this.tsmiManageTestTypes.Click += new System.EventHandler(this.tsmiManageTestTypes_Click);
             // 
             // PeopleTab
             // 

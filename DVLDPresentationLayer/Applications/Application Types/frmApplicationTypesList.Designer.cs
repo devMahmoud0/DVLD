@@ -34,16 +34,16 @@
             ReaLTaiizor.ControlRenderer controlRenderer1 = new ReaLTaiizor.ControlRenderer();
             ReaLTaiizor.MSColorTable msColorTable1 = new ReaLTaiizor.MSColorTable();
             this.dgvAllApplicationTypes = new ReaLTaiizor.Controls.PoisonDataGridView();
+            this.cmsManageApplicationTypes = new ReaLTaiizor.Controls.FormContextMenuStrip();
+            this.tsmiEdit = new System.Windows.Forms.ToolStripMenuItem();
             this.bigLabel2 = new ReaLTaiizor.Controls.BigLabel();
             this.tableLayoutPanel4 = new System.Windows.Forms.TableLayoutPanel();
             this.lblNumberOfRecords = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.btnClose = new ReaLTaiizor.Controls.MaterialButton();
-            this.cmsManageApplicationTypes = new ReaLTaiizor.Controls.FormContextMenuStrip();
-            this.tsmiEdit = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllApplicationTypes)).BeginInit();
-            this.tableLayoutPanel4.SuspendLayout();
             this.cmsManageApplicationTypes.SuspendLayout();
+            this.tableLayoutPanel4.SuspendLayout();
             this.SuspendLayout();
             // 
             // dgvAllApplicationTypes
@@ -96,6 +96,26 @@
             this.dgvAllApplicationTypes.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvAllApplicationTypes.Size = new System.Drawing.Size(768, 296);
             this.dgvAllApplicationTypes.TabIndex = 10;
+            // 
+            // cmsManageApplicationTypes
+            // 
+            this.cmsManageApplicationTypes.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.cmsManageApplicationTypes.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsmiEdit});
+            this.cmsManageApplicationTypes.Name = "formContextMenuStrip1";
+            controlRenderer1.ColorTable = msColorTable1;
+            controlRenderer1.RoundedEdges = true;
+            this.cmsManageApplicationTypes.Renderer = controlRenderer1;
+            this.cmsManageApplicationTypes.Size = new System.Drawing.Size(105, 28);
+            // 
+            // tsmiEdit
+            // 
+            this.tsmiEdit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiEdit.Image = global::DVLD.Properties.Resources.edit;
+            this.tsmiEdit.Name = "tsmiEdit";
+            this.tsmiEdit.Size = new System.Drawing.Size(104, 24);
+            this.tsmiEdit.Text = "Edit";
+            this.tsmiEdit.Click += new System.EventHandler(this.tsmiEdit_Click);
             // 
             // bigLabel2
             // 
@@ -184,26 +204,6 @@
             this.btnClose.UseVisualStyleBackColor = true;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
-            // cmsManageApplicationTypes
-            // 
-            this.cmsManageApplicationTypes.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.cmsManageApplicationTypes.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsmiEdit});
-            this.cmsManageApplicationTypes.Name = "formContextMenuStrip1";
-            controlRenderer1.ColorTable = msColorTable1;
-            controlRenderer1.RoundedEdges = true;
-            this.cmsManageApplicationTypes.Renderer = controlRenderer1;
-            this.cmsManageApplicationTypes.Size = new System.Drawing.Size(105, 28);
-            // 
-            // tsmiEdit
-            // 
-            this.tsmiEdit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiEdit.Image = global::DVLD.Properties.Resources.edit;
-            this.tsmiEdit.Name = "tsmiEdit";
-            this.tsmiEdit.Size = new System.Drawing.Size(104, 24);
-            this.tsmiEdit.Text = "Edit";
-            this.tsmiEdit.Click += new System.EventHandler(this.tsmiEdit_Click);
-            // 
             // frmApplicationTypesList
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -224,8 +224,8 @@
             this.Text = "Application Types List";
             this.Load += new System.EventHandler(this.frmManageApplicationTypes_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllApplicationTypes)).EndInit();
-            this.tableLayoutPanel4.ResumeLayout(false);
             this.cmsManageApplicationTypes.ResumeLayout(false);
+            this.tableLayoutPanel4.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
