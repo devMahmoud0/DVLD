@@ -35,31 +35,31 @@
             ReaLTaiizor.MSColorTable msColorTable1 = new ReaLTaiizor.MSColorTable();
             this.bigLabel1 = new ReaLTaiizor.Controls.BigLabel();
             this.tableLayoutPanel3 = new System.Windows.Forms.TableLayoutPanel();
-            this.btnChangePassword = new ReaLTaiizor.Controls.MaterialButton();
             this.label1 = new System.Windows.Forms.Label();
             this.mtxtSearch = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
             this.cbFilterBy = new ReaLTaiizor.Controls.MaterialComboBox();
-            this.btnDelete = new ReaLTaiizor.Controls.MaterialButton();
-            this.btnEdit = new ReaLTaiizor.Controls.MaterialButton();
-            this.btnShowDetails = new ReaLTaiizor.Controls.MaterialButton();
-            this.btnAddNewUser = new ReaLTaiizor.Controls.MaterialButton();
             this.dgvUsers = new ReaLTaiizor.Controls.PoisonDataGridView();
             this.cmsUsers = new ReaLTaiizor.Controls.FormContextMenuStrip();
-            this.tsmiShowDetails = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator4 = new System.Windows.Forms.ToolStripSeparator();
-            this.tsmiAddNewUser = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiEdit = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiDelete = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiChangePassword = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
-            this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.phoneCallToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tableLayoutPanel4 = new System.Windows.Forms.TableLayoutPanel();
             this.lblNumberOfRecords = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.bigLabel2 = new ReaLTaiizor.Controls.BigLabel();
             this.cbIsActive = new ReaLTaiizor.Controls.MaterialComboBox();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
+            this.btnChangePassword = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnDelete = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnEdit = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnShowDetails = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnAddNewUser = new ReaLTaiizor.Controls.MaterialButton();
+            this.tsmiShowDetails = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiAddNewUser = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiEdit = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiDelete = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiChangePassword = new System.Windows.Forms.ToolStripMenuItem();
+            this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.phoneCallToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tableLayoutPanel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).BeginInit();
             this.cmsUsers.SuspendLayout();
@@ -114,29 +114,6 @@
             this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 54F));
             this.tableLayoutPanel3.Size = new System.Drawing.Size(1352, 54);
             this.tableLayoutPanel3.TabIndex = 11;
-            // 
-            // btnChangePassword
-            // 
-            this.btnChangePassword.AutoSize = false;
-            this.btnChangePassword.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnChangePassword.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnChangePassword.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnChangePassword.Depth = 0;
-            this.btnChangePassword.HighEmphasis = true;
-            this.btnChangePassword.Icon = global::DVLD.Properties.Resources.password_lock;
-            this.btnChangePassword.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnChangePassword.Location = new System.Drawing.Point(997, 6);
-            this.btnChangePassword.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnChangePassword.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnChangePassword.Name = "btnChangePassword";
-            this.btnChangePassword.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnChangePassword.Size = new System.Drawing.Size(143, 36);
-            this.btnChangePassword.TabIndex = 16;
-            this.btnChangePassword.Text = "Change Password";
-            this.btnChangePassword.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnChangePassword.UseAccentColor = false;
-            this.btnChangePassword.UseVisualStyleBackColor = true;
-            this.btnChangePassword.Click += new System.EventHandler(this.btnChangePassword_Click);
             // 
             // label1
             // 
@@ -227,99 +204,6 @@
             this.cbFilterBy.UseTallSize = false;
             this.cbFilterBy.SelectedIndexChanged += new System.EventHandler(this.cbFilterBy_SelectedIndexChanged);
             // 
-            // btnDelete
-            // 
-            this.btnDelete.AutoSize = false;
-            this.btnDelete.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnDelete.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDelete.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnDelete.Depth = 0;
-            this.btnDelete.HighEmphasis = true;
-            this.btnDelete.Icon = global::DVLD.Properties.Resources.trash;
-            this.btnDelete.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnDelete.Location = new System.Drawing.Point(1246, 6);
-            this.btnDelete.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnDelete.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnDelete.Name = "btnDelete";
-            this.btnDelete.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnDelete.Size = new System.Drawing.Size(100, 36);
-            this.btnDelete.TabIndex = 7;
-            this.btnDelete.Text = "Delete";
-            this.btnDelete.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnDelete.UseAccentColor = false;
-            this.btnDelete.UseVisualStyleBackColor = true;
-            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
-            // 
-            // btnEdit
-            // 
-            this.btnEdit.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnEdit.AutoSize = false;
-            this.btnEdit.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnEdit.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEdit.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnEdit.Depth = 0;
-            this.btnEdit.HighEmphasis = true;
-            this.btnEdit.Icon = global::DVLD.Properties.Resources.edit;
-            this.btnEdit.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnEdit.Location = new System.Drawing.Point(1150, 6);
-            this.btnEdit.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnEdit.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnEdit.Name = "btnEdit";
-            this.btnEdit.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnEdit.Size = new System.Drawing.Size(88, 36);
-            this.btnEdit.TabIndex = 8;
-            this.btnEdit.Text = "Edit";
-            this.btnEdit.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnEdit.UseAccentColor = false;
-            this.btnEdit.UseVisualStyleBackColor = true;
-            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
-            // 
-            // btnShowDetails
-            // 
-            this.btnShowDetails.AutoSize = false;
-            this.btnShowDetails.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnShowDetails.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnShowDetails.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnShowDetails.Depth = 0;
-            this.btnShowDetails.HighEmphasis = true;
-            this.btnShowDetails.Icon = global::DVLD.Properties.Resources.ShowDetails;
-            this.btnShowDetails.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnShowDetails.Location = new System.Drawing.Point(833, 6);
-            this.btnShowDetails.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnShowDetails.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnShowDetails.Name = "btnShowDetails";
-            this.btnShowDetails.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnShowDetails.Size = new System.Drawing.Size(156, 36);
-            this.btnShowDetails.TabIndex = 9;
-            this.btnShowDetails.Text = "Show Details";
-            this.btnShowDetails.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnShowDetails.UseAccentColor = false;
-            this.btnShowDetails.UseVisualStyleBackColor = true;
-            this.btnShowDetails.Click += new System.EventHandler(this.btnShowDetails_Click);
-            // 
-            // btnAddNewUser
-            // 
-            this.btnAddNewUser.AutoSize = false;
-            this.btnAddNewUser.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnAddNewUser.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAddNewUser.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnAddNewUser.Depth = 0;
-            this.btnAddNewUser.HighEmphasis = true;
-            this.btnAddNewUser.Icon = global::DVLD.Properties.Resources.add_person;
-            this.btnAddNewUser.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnAddNewUser.Location = new System.Drawing.Point(670, 6);
-            this.btnAddNewUser.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnAddNewUser.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnAddNewUser.Name = "btnAddNewUser";
-            this.btnAddNewUser.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnAddNewUser.Size = new System.Drawing.Size(155, 36);
-            this.btnAddNewUser.TabIndex = 10;
-            this.btnAddNewUser.Text = "Add New User";
-            this.btnAddNewUser.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnAddNewUser.UseAccentColor = false;
-            this.btnAddNewUser.UseVisualStyleBackColor = true;
-            this.btnAddNewUser.Click += new System.EventHandler(this.btnAddNewUser_Click);
-            // 
             // dgvUsers
             // 
             this.dgvUsers.AllowUserToAddRows = false;
@@ -388,79 +272,17 @@
             controlRenderer1.ColorTable = msColorTable1;
             controlRenderer1.RoundedEdges = true;
             this.cmsUsers.Renderer = controlRenderer1;
-            this.cmsUsers.Size = new System.Drawing.Size(194, 206);
-            // 
-            // tsmiShowDetails
-            // 
-            this.tsmiShowDetails.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.tsmiShowDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiShowDetails.Image = global::DVLD.Properties.Resources.ShowDetails;
-            this.tsmiShowDetails.Name = "tsmiShowDetails";
-            this.tsmiShowDetails.Size = new System.Drawing.Size(193, 24);
-            this.tsmiShowDetails.Text = "Show Details";
-            this.tsmiShowDetails.Click += new System.EventHandler(this.tsmiShowDetails_Click);
+            this.cmsUsers.Size = new System.Drawing.Size(194, 184);
             // 
             // toolStripSeparator4
             // 
             this.toolStripSeparator4.Name = "toolStripSeparator4";
             this.toolStripSeparator4.Size = new System.Drawing.Size(190, 6);
             // 
-            // tsmiAddNewUser
-            // 
-            this.tsmiAddNewUser.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiAddNewUser.Image = global::DVLD.Properties.Resources.add_person;
-            this.tsmiAddNewUser.Name = "tsmiAddNewUser";
-            this.tsmiAddNewUser.Size = new System.Drawing.Size(193, 24);
-            this.tsmiAddNewUser.Text = "Add New User";
-            this.tsmiAddNewUser.Click += new System.EventHandler(this.btnAddNewUser_Click);
-            // 
-            // tsmiEdit
-            // 
-            this.tsmiEdit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiEdit.Image = global::DVLD.Properties.Resources.edit;
-            this.tsmiEdit.Name = "tsmiEdit";
-            this.tsmiEdit.Size = new System.Drawing.Size(193, 24);
-            this.tsmiEdit.Text = "Edit";
-            this.tsmiEdit.Click += new System.EventHandler(this.tsmiEdit_Click);
-            // 
-            // tsmiDelete
-            // 
-            this.tsmiDelete.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiDelete.Image = global::DVLD.Properties.Resources.trash;
-            this.tsmiDelete.Name = "tsmiDelete";
-            this.tsmiDelete.Size = new System.Drawing.Size(193, 24);
-            this.tsmiDelete.Text = "Delete";
-            this.tsmiDelete.Click += new System.EventHandler(this.tsmiDelete_Click);
-            // 
-            // tsmiChangePassword
-            // 
-            this.tsmiChangePassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiChangePassword.Image = global::DVLD.Properties.Resources.password_lock;
-            this.tsmiChangePassword.Name = "tsmiChangePassword";
-            this.tsmiChangePassword.Size = new System.Drawing.Size(193, 24);
-            this.tsmiChangePassword.Text = "Change Password";
-            this.tsmiChangePassword.Click += new System.EventHandler(this.tsmiChangePassword_Click);
-            // 
             // toolStripSeparator3
             // 
             this.toolStripSeparator3.Name = "toolStripSeparator3";
             this.toolStripSeparator3.Size = new System.Drawing.Size(190, 6);
-            // 
-            // sendEmailToolStripMenuItem
-            // 
-            this.sendEmailToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.sendEmailToolStripMenuItem.Image = global::DVLD.Properties.Resources.email;
-            this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
-            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(193, 24);
-            this.sendEmailToolStripMenuItem.Text = "Send Email";
-            // 
-            // phoneCallToolStripMenuItem
-            // 
-            this.phoneCallToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.phoneCallToolStripMenuItem.Image = global::DVLD.Properties.Resources.phone_call;
-            this.phoneCallToolStripMenuItem.Name = "phoneCallToolStripMenuItem";
-            this.phoneCallToolStripMenuItem.Size = new System.Drawing.Size(193, 24);
-            this.phoneCallToolStripMenuItem.Text = "Phone Call";
             // 
             // tableLayoutPanel4
             // 
@@ -568,6 +390,184 @@
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanel1.Size = new System.Drawing.Size(1352, 56);
             this.tableLayoutPanel1.TabIndex = 17;
+            // 
+            // btnChangePassword
+            // 
+            this.btnChangePassword.AutoSize = false;
+            this.btnChangePassword.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnChangePassword.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnChangePassword.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnChangePassword.Depth = 0;
+            this.btnChangePassword.HighEmphasis = true;
+            this.btnChangePassword.Icon = global::DVLD.Properties.Resources.password_lock;
+            this.btnChangePassword.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnChangePassword.Location = new System.Drawing.Point(997, 6);
+            this.btnChangePassword.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnChangePassword.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnChangePassword.Name = "btnChangePassword";
+            this.btnChangePassword.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnChangePassword.Size = new System.Drawing.Size(143, 36);
+            this.btnChangePassword.TabIndex = 16;
+            this.btnChangePassword.Text = "Change Password";
+            this.btnChangePassword.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnChangePassword.UseAccentColor = false;
+            this.btnChangePassword.UseVisualStyleBackColor = true;
+            this.btnChangePassword.Click += new System.EventHandler(this.btnChangePassword_Click);
+            // 
+            // btnDelete
+            // 
+            this.btnDelete.AutoSize = false;
+            this.btnDelete.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnDelete.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDelete.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnDelete.Depth = 0;
+            this.btnDelete.HighEmphasis = true;
+            this.btnDelete.Icon = global::DVLD.Properties.Resources.trash;
+            this.btnDelete.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnDelete.Location = new System.Drawing.Point(1246, 6);
+            this.btnDelete.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnDelete.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnDelete.Name = "btnDelete";
+            this.btnDelete.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnDelete.Size = new System.Drawing.Size(100, 36);
+            this.btnDelete.TabIndex = 7;
+            this.btnDelete.Text = "Delete";
+            this.btnDelete.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnDelete.UseAccentColor = false;
+            this.btnDelete.UseVisualStyleBackColor = true;
+            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
+            // 
+            // btnEdit
+            // 
+            this.btnEdit.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnEdit.AutoSize = false;
+            this.btnEdit.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnEdit.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEdit.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnEdit.Depth = 0;
+            this.btnEdit.HighEmphasis = true;
+            this.btnEdit.Icon = global::DVLD.Properties.Resources.edit;
+            this.btnEdit.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnEdit.Location = new System.Drawing.Point(1150, 6);
+            this.btnEdit.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnEdit.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnEdit.Name = "btnEdit";
+            this.btnEdit.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnEdit.Size = new System.Drawing.Size(88, 36);
+            this.btnEdit.TabIndex = 8;
+            this.btnEdit.Text = "Edit";
+            this.btnEdit.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnEdit.UseAccentColor = false;
+            this.btnEdit.UseVisualStyleBackColor = true;
+            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
+            // 
+            // btnShowDetails
+            // 
+            this.btnShowDetails.AutoSize = false;
+            this.btnShowDetails.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnShowDetails.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnShowDetails.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnShowDetails.Depth = 0;
+            this.btnShowDetails.HighEmphasis = true;
+            this.btnShowDetails.Icon = global::DVLD.Properties.Resources.ShowDetails;
+            this.btnShowDetails.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnShowDetails.Location = new System.Drawing.Point(833, 6);
+            this.btnShowDetails.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnShowDetails.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnShowDetails.Name = "btnShowDetails";
+            this.btnShowDetails.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnShowDetails.Size = new System.Drawing.Size(156, 36);
+            this.btnShowDetails.TabIndex = 9;
+            this.btnShowDetails.Text = "Show Details";
+            this.btnShowDetails.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnShowDetails.UseAccentColor = false;
+            this.btnShowDetails.UseVisualStyleBackColor = true;
+            this.btnShowDetails.Click += new System.EventHandler(this.btnShowDetails_Click);
+            // 
+            // btnAddNewUser
+            // 
+            this.btnAddNewUser.AutoSize = false;
+            this.btnAddNewUser.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnAddNewUser.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAddNewUser.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnAddNewUser.Depth = 0;
+            this.btnAddNewUser.HighEmphasis = true;
+            this.btnAddNewUser.Icon = global::DVLD.Properties.Resources.add_person;
+            this.btnAddNewUser.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnAddNewUser.Location = new System.Drawing.Point(670, 6);
+            this.btnAddNewUser.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnAddNewUser.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnAddNewUser.Name = "btnAddNewUser";
+            this.btnAddNewUser.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnAddNewUser.Size = new System.Drawing.Size(155, 36);
+            this.btnAddNewUser.TabIndex = 10;
+            this.btnAddNewUser.Text = "Add New User";
+            this.btnAddNewUser.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnAddNewUser.UseAccentColor = false;
+            this.btnAddNewUser.UseVisualStyleBackColor = true;
+            this.btnAddNewUser.Click += new System.EventHandler(this.btnAddNewUser_Click);
+            // 
+            // tsmiShowDetails
+            // 
+            this.tsmiShowDetails.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.tsmiShowDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiShowDetails.Image = global::DVLD.Properties.Resources.ShowDetails;
+            this.tsmiShowDetails.Name = "tsmiShowDetails";
+            this.tsmiShowDetails.Size = new System.Drawing.Size(193, 24);
+            this.tsmiShowDetails.Text = "Show Details";
+            this.tsmiShowDetails.Click += new System.EventHandler(this.tsmiShowDetails_Click);
+            // 
+            // tsmiAddNewUser
+            // 
+            this.tsmiAddNewUser.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiAddNewUser.Image = global::DVLD.Properties.Resources.add_person;
+            this.tsmiAddNewUser.Name = "tsmiAddNewUser";
+            this.tsmiAddNewUser.Size = new System.Drawing.Size(193, 24);
+            this.tsmiAddNewUser.Text = "Add New User";
+            this.tsmiAddNewUser.Click += new System.EventHandler(this.btnAddNewUser_Click);
+            // 
+            // tsmiEdit
+            // 
+            this.tsmiEdit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiEdit.Image = global::DVLD.Properties.Resources.edit;
+            this.tsmiEdit.Name = "tsmiEdit";
+            this.tsmiEdit.Size = new System.Drawing.Size(193, 24);
+            this.tsmiEdit.Text = "Edit";
+            this.tsmiEdit.Click += new System.EventHandler(this.tsmiEdit_Click);
+            // 
+            // tsmiDelete
+            // 
+            this.tsmiDelete.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiDelete.Image = global::DVLD.Properties.Resources.trash;
+            this.tsmiDelete.Name = "tsmiDelete";
+            this.tsmiDelete.Size = new System.Drawing.Size(193, 24);
+            this.tsmiDelete.Text = "Delete";
+            this.tsmiDelete.Click += new System.EventHandler(this.tsmiDelete_Click);
+            // 
+            // tsmiChangePassword
+            // 
+            this.tsmiChangePassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiChangePassword.Image = global::DVLD.Properties.Resources.password_lock;
+            this.tsmiChangePassword.Name = "tsmiChangePassword";
+            this.tsmiChangePassword.Size = new System.Drawing.Size(193, 24);
+            this.tsmiChangePassword.Text = "Change Password";
+            this.tsmiChangePassword.Click += new System.EventHandler(this.tsmiChangePassword_Click);
+            // 
+            // sendEmailToolStripMenuItem
+            // 
+            this.sendEmailToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.sendEmailToolStripMenuItem.Image = global::DVLD.Properties.Resources.email;
+            this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
+            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(193, 24);
+            this.sendEmailToolStripMenuItem.Text = "Send Email";
+            // 
+            // phoneCallToolStripMenuItem
+            // 
+            this.phoneCallToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.phoneCallToolStripMenuItem.Image = global::DVLD.Properties.Resources.phone_call;
+            this.phoneCallToolStripMenuItem.Name = "phoneCallToolStripMenuItem";
+            this.phoneCallToolStripMenuItem.Size = new System.Drawing.Size(193, 24);
+            this.phoneCallToolStripMenuItem.Text = "Phone Call";
             // 
             // frmManageUsers
             // 

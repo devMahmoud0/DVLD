@@ -78,6 +78,12 @@
     <Compile Include="Applications\Local Driving License\frmAddUpdateLocalDrivingLicenseApplication.Designer.cs">
       <DependentUpon>frmAddUpdateLocalDrivingLicenseApplication.cs</DependentUpon>
     </Compile>
+    <Compile Include="Applications\Local Driving License\frmLocalDrivingLicesnseApplicationsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\frmLocalDrivingLicesnseApplicationsList.Designer.cs">
+      <DependentUpon>frmLocalDrivingLicesnseApplicationsList.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmTest.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -188,6 +194,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Applications\Local Driving License\frmAddUpdateLocalDrivingLicenseApplication.resx">
       <DependentUpon>frmAddUpdateLocalDrivingLicenseApplication.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\Local Driving License\frmLocalDrivingLicesnseApplicationsList.resx">
+      <DependentUpon>frmLocalDrivingLicesnseApplicationsList.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmTest.resx">
       <DependentUpon>frmTest.cs</DependentUpon>
@@ -314,6 +323,10 @@
     <None Include="Resources\save.png" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\HistoryData.png" />
+    <None Include="Resources\IssueDrivingLicense.png" />
+    <None Include="Resources\drivers-license.png" />
+    <None Include="Resources\schedule.png" />
     <None Include="Resources\ChangePassword.png" />
     <Content Include="Resources\currentUser.png" />
     <None Include="Resources\dTestTypes.png" />
