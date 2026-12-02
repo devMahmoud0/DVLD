@@ -1,4 +1,5 @@
 ﻿using DVLD.Applications.Application_Types;
+using DVLD.Applications;
 using DVLD.Controls;
 using DVLD.Global_Classes;
 using DVLD.People;
@@ -20,6 +21,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using DVLD.Applications.Local_Driving_License;
 
 namespace DVLD
 {
@@ -226,6 +228,12 @@ namespace DVLD
         private void lblSignOut_Click(object sender, EventArgs e)
         {
             _SignOut();
+        }
+
+        private void tsmiNewLocalLicense_Click(object sender, EventArgs e)
+        {
+            MaterialForm frm = new frmAddUpdateLocalDrivingLicenseApplication();
+            frm.ShowDialog();
         }
 
         // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //

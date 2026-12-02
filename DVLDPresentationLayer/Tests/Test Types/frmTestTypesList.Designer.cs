@@ -35,11 +35,11 @@
             ReaLTaiizor.MSColorTable msColorTable2 = new ReaLTaiizor.MSColorTable();
             this.dgvAllTestTypes = new ReaLTaiizor.Controls.PoisonDataGridView();
             this.cmsManageTestTypes = new ReaLTaiizor.Controls.FormContextMenuStrip();
+            this.tsmiEdit = new System.Windows.Forms.ToolStripMenuItem();
             this.tableLayoutPanel4 = new System.Windows.Forms.TableLayoutPanel();
             this.lblNumberOfRecords = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.bigLabel2 = new ReaLTaiizor.Controls.BigLabel();
-            this.tsmiEdit = new System.Windows.Forms.ToolStripMenuItem();
             this.btnClose = new ReaLTaiizor.Controls.MaterialButton();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllTestTypes)).BeginInit();
             this.cmsManageTestTypes.SuspendLayout();
@@ -108,6 +108,15 @@
             this.cmsManageTestTypes.Renderer = controlRenderer2;
             this.cmsManageTestTypes.Size = new System.Drawing.Size(105, 28);
             // 
+            // tsmiEdit
+            // 
+            this.tsmiEdit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiEdit.Image = global::DVLD.Properties.Resources.edit;
+            this.tsmiEdit.Name = "tsmiEdit";
+            this.tsmiEdit.Size = new System.Drawing.Size(104, 24);
+            this.tsmiEdit.Text = "Edit";
+            this.tsmiEdit.Click += new System.EventHandler(this.tsmiEdit_Click);
+            // 
             // tableLayoutPanel4
             // 
             this.tableLayoutPanel4.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
@@ -171,15 +180,6 @@
             this.bigLabel2.Text = "Manage Test Types";
             this.bigLabel2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // tsmiEdit
-            // 
-            this.tsmiEdit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiEdit.Image = global::DVLD.Properties.Resources.edit;
-            this.tsmiEdit.Name = "tsmiEdit";
-            this.tsmiEdit.Size = new System.Drawing.Size(180, 24);
-            this.tsmiEdit.Text = "Edit";
-            this.tsmiEdit.Click += new System.EventHandler(this.tsmiEdit_Click);
-            // 
             // btnClose
             // 
             this.btnClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -208,10 +208,10 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(912, 483);
+            this.Controls.Add(this.btnClose);
             this.Controls.Add(this.dgvAllTestTypes);
             this.Controls.Add(this.tableLayoutPanel4);
             this.Controls.Add(this.bigLabel2);
-            this.Controls.Add(this.btnClose);
             this.FormStyle = ReaLTaiizor.Enum.Material.FormStyles.ActionBar_None;
             this.MaximizeBox = false;
             this.MinimizeBox = false;

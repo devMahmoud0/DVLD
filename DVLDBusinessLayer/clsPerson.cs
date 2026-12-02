@@ -23,6 +23,13 @@ namespace DVLDBusinessLayer
         public string SecondName { get; set; }
         public string ThirdName { get; set; }
         public string LastName { get; set; }
+
+        public string FullName
+        {
+            get { return FirstName + " " + SecondName + " " + ThirdName + " " + LastName; }
+
+        }
+
         public sbyte Gender { get; set; }
         public string Email { get; set; }
         public string Phone { get; set; }
@@ -182,10 +189,6 @@ namespace DVLDBusinessLayer
             return clsPeopleDataAccess.IsPersonExists(NationalNo);
         }
 
-        public string FullName()
-        {
-            return ($"{FirstName} {SecondName} {ThirdName} {LastName}");
-        }
     }
 }
 

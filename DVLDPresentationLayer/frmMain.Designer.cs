@@ -34,56 +34,9 @@
             this.tcMain = new ReaLTaiizor.Controls.MaterialTabControl();
             this.ApplicationsTab = new System.Windows.Forms.TabPage();
             this.parrotFlatMenuStrip2 = new ReaLTaiizor.Controls.ParrotFlatMenuStrip();
-            this.lostBorderPanel9 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label16 = new System.Windows.Forms.Label();
-            this.lostBorderPanel10 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label15 = new System.Windows.Forms.Label();
-            this.lostBorderPanel8 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label14 = new System.Windows.Forms.Label();
-            this.lostBorderPanel7 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label13 = new System.Windows.Forms.Label();
-            this.lostBorderPanel4 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.lostBorderPanel5 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
-            this.lostBorderPanel6 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label11 = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            this.lostBorderPanel3 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.lostBorderPanel2 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.lostBorderPanel1 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.PeopleTab = new System.Windows.Forms.TabPage();
-            this.DriversTab = new System.Windows.Forms.TabPage();
-            this.UsersTab = new System.Windows.Forms.TabPage();
-            this.AccountSettingsTab = new System.Windows.Forms.TabPage();
-            this.parrotFlatMenuStrip1 = new ReaLTaiizor.Controls.ParrotFlatMenuStrip();
-            this.tsmiSignOut = new System.Windows.Forms.ToolStripMenuItem();
-            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
-            this.ilAccountSettingsTab = new System.Windows.Forms.ImageList(this.components);
-            this.controlBox = new ReaLTaiizor.Controls.MetroControlBox();
-            this.object_9c903ea1_ff20_477d_91c1_aed3109bc852 = new System.Windows.Forms.TableLayoutPanel();
-            this.object_677e585d_e430_4a33_8b39_3bf3dd50f4a6 = new System.Windows.Forms.TableLayoutPanel();
-            this.miniToolStrip = new System.Windows.Forms.MenuStrip();
-            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.pUserMenu = new ReaLTaiizor.Controls.MetroPanel();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.lblSignOut = new System.Windows.Forms.Label();
-            this.lblAccountSettings = new System.Windows.Forms.Label();
-            this.lblUserName = new System.Windows.Forms.Label();
-            this.lblNameOfUser = new System.Windows.Forms.Label();
-            this.pbLoggedInUser = new ReaLTaiizor.Controls.ParrotPictureBox();
-            this.pbPersonPicture = new ReaLTaiizor.Controls.ParrotPictureBox();
             this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
             this.newDrivingLicenceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.localLicenseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiNewLocalLicense = new System.Windows.Forms.ToolStripMenuItem();
             this.internationalLicenseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.renewDrivingLicenceToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
@@ -100,14 +53,61 @@
             this.releaseDetainedLicenseToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.manageApplicationTypesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.manageTestTypesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.lostBorderPanel9 = new ReaLTaiizor.Controls.LostBorderPanel();
+            this.label16 = new System.Windows.Forms.Label();
+            this.lostBorderPanel10 = new ReaLTaiizor.Controls.LostBorderPanel();
+            this.label15 = new System.Windows.Forms.Label();
+            this.lostBorderPanel8 = new ReaLTaiizor.Controls.LostBorderPanel();
+            this.label14 = new System.Windows.Forms.Label();
+            this.lostBorderPanel7 = new ReaLTaiizor.Controls.LostBorderPanel();
+            this.label13 = new System.Windows.Forms.Label();
+            this.lostBorderPanel4 = new ReaLTaiizor.Controls.LostBorderPanel();
             this.pictureBox5 = new System.Windows.Forms.PictureBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.lostBorderPanel5 = new ReaLTaiizor.Controls.LostBorderPanel();
             this.pictureBox6 = new System.Windows.Forms.PictureBox();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
+            this.lostBorderPanel6 = new ReaLTaiizor.Controls.LostBorderPanel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.label11 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.lostBorderPanel3 = new ReaLTaiizor.Controls.LostBorderPanel();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.lostBorderPanel2 = new ReaLTaiizor.Controls.LostBorderPanel();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.lostBorderPanel1 = new ReaLTaiizor.Controls.LostBorderPanel();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.PeopleTab = new System.Windows.Forms.TabPage();
+            this.DriversTab = new System.Windows.Forms.TabPage();
+            this.UsersTab = new System.Windows.Forms.TabPage();
+            this.AccountSettingsTab = new System.Windows.Forms.TabPage();
+            this.parrotFlatMenuStrip1 = new ReaLTaiizor.Controls.ParrotFlatMenuStrip();
             this.tsmiCurrentUserInfo = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiChangePassword = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiSignOut = new System.Windows.Forms.ToolStripMenuItem();
+            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.ilAccountSettingsTab = new System.Windows.Forms.ImageList(this.components);
+            this.controlBox = new ReaLTaiizor.Controls.MetroControlBox();
+            this.object_9c903ea1_ff20_477d_91c1_aed3109bc852 = new System.Windows.Forms.TableLayoutPanel();
+            this.object_677e585d_e430_4a33_8b39_3bf3dd50f4a6 = new System.Windows.Forms.TableLayoutPanel();
+            this.miniToolStrip = new System.Windows.Forms.MenuStrip();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.pUserMenu = new ReaLTaiizor.Controls.MetroPanel();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.lblSignOut = new System.Windows.Forms.Label();
+            this.lblAccountSettings = new System.Windows.Forms.Label();
+            this.lblUserName = new System.Windows.Forms.Label();
+            this.lblNameOfUser = new System.Windows.Forms.Label();
+            this.pbPersonPicture = new ReaLTaiizor.Controls.ParrotPictureBox();
+            this.pbLoggedInUser = new ReaLTaiizor.Controls.ParrotPictureBox();
             this.tcMain.SuspendLayout();
             this.ApplicationsTab.SuspendLayout();
             this.parrotFlatMenuStrip2.SuspendLayout();
@@ -116,20 +116,20 @@
             this.lostBorderPanel8.SuspendLayout();
             this.lostBorderPanel7.SuspendLayout();
             this.lostBorderPanel4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
             this.lostBorderPanel5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             this.lostBorderPanel6.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.lostBorderPanel3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
             this.lostBorderPanel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             this.lostBorderPanel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.AccountSettingsTab.SuspendLayout();
             this.parrotFlatMenuStrip1.SuspendLayout();
             this.pUserMenu.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // materialDrawer1
@@ -226,6 +226,161 @@
             this.parrotFlatMenuStrip2.TabIndex = 29;
             this.parrotFlatMenuStrip2.Text = "parrotFlatMenuStrip2";
             this.parrotFlatMenuStrip2.TextColor = System.Drawing.Color.Black;
+            // 
+            // toolStripMenuItem2
+            // 
+            this.toolStripMenuItem2.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.newDrivingLicenceToolStripMenuItem,
+            this.renewDrivingLicenceToolStripMenuItem1,
+            this.toolStripSeparator3,
+            this.replacementForLostOrDamagedLicenseToolStripMenuItem1,
+            this.toolStripSeparator4,
+            this.releaseDetainedDrivingLicenseToolStripMenuItem1,
+            this.retakeTestToolStripMenuItem1});
+            this.toolStripMenuItem2.ForeColor = System.Drawing.Color.Black;
+            this.toolStripMenuItem2.Image = global::DVLD.Properties.Resources.dDrivers;
+            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(260, 85);
+            this.toolStripMenuItem2.Text = "Driving License Services";
+            // 
+            // newDrivingLicenceToolStripMenuItem
+            // 
+            this.newDrivingLicenceToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsmiNewLocalLicense,
+            this.internationalLicenseToolStripMenuItem});
+            this.newDrivingLicenceToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.newDrivingLicenceToolStripMenuItem.Name = "newDrivingLicenceToolStripMenuItem";
+            this.newDrivingLicenceToolStripMenuItem.Size = new System.Drawing.Size(417, 30);
+            this.newDrivingLicenceToolStripMenuItem.Text = "New Driving Licence";
+            // 
+            // tsmiNewLocalLicense
+            // 
+            this.tsmiNewLocalLicense.ForeColor = System.Drawing.Color.Black;
+            this.tsmiNewLocalLicense.Name = "tsmiNewLocalLicense";
+            this.tsmiNewLocalLicense.Size = new System.Drawing.Size(244, 30);
+            this.tsmiNewLocalLicense.Text = "Local License";
+            this.tsmiNewLocalLicense.Click += new System.EventHandler(this.tsmiNewLocalLicense_Click);
+            // 
+            // internationalLicenseToolStripMenuItem
+            // 
+            this.internationalLicenseToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.internationalLicenseToolStripMenuItem.Name = "internationalLicenseToolStripMenuItem";
+            this.internationalLicenseToolStripMenuItem.Size = new System.Drawing.Size(244, 30);
+            this.internationalLicenseToolStripMenuItem.Text = "International License";
+            // 
+            // renewDrivingLicenceToolStripMenuItem1
+            // 
+            this.renewDrivingLicenceToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
+            this.renewDrivingLicenceToolStripMenuItem1.Name = "renewDrivingLicenceToolStripMenuItem1";
+            this.renewDrivingLicenceToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
+            this.renewDrivingLicenceToolStripMenuItem1.Text = "Renew Driving Licence";
+            // 
+            // toolStripSeparator3
+            // 
+            this.toolStripSeparator3.Name = "toolStripSeparator3";
+            this.toolStripSeparator3.Size = new System.Drawing.Size(414, 6);
+            // 
+            // replacementForLostOrDamagedLicenseToolStripMenuItem1
+            // 
+            this.replacementForLostOrDamagedLicenseToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
+            this.replacementForLostOrDamagedLicenseToolStripMenuItem1.Name = "replacementForLostOrDamagedLicenseToolStripMenuItem1";
+            this.replacementForLostOrDamagedLicenseToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
+            this.replacementForLostOrDamagedLicenseToolStripMenuItem1.Text = "Replacement for Lost or Damaged License";
+            // 
+            // toolStripSeparator4
+            // 
+            this.toolStripSeparator4.Name = "toolStripSeparator4";
+            this.toolStripSeparator4.Size = new System.Drawing.Size(414, 6);
+            // 
+            // releaseDetainedDrivingLicenseToolStripMenuItem1
+            // 
+            this.releaseDetainedDrivingLicenseToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
+            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Name = "releaseDetainedDrivingLicenseToolStripMenuItem1";
+            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
+            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Text = "Release Detained Driving License";
+            // 
+            // retakeTestToolStripMenuItem1
+            // 
+            this.retakeTestToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
+            this.retakeTestToolStripMenuItem1.Name = "retakeTestToolStripMenuItem1";
+            this.retakeTestToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
+            this.retakeTestToolStripMenuItem1.Text = "Retake Test";
+            // 
+            // toolStripMenuItem3
+            // 
+            this.toolStripMenuItem3.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.localDrivingLicenseApplicationsToolStripMenuItem1,
+            this.internationalLicenseApplicationsToolStripMenuItem1});
+            this.toolStripMenuItem3.ForeColor = System.Drawing.Color.Black;
+            this.toolStripMenuItem3.Image = global::DVLD.Properties.Resources.dApplications;
+            this.toolStripMenuItem3.Name = "toolStripMenuItem3";
+            this.toolStripMenuItem3.Size = new System.Drawing.Size(241, 85);
+            this.toolStripMenuItem3.Text = "Manage Applications";
+            // 
+            // localDrivingLicenseApplicationsToolStripMenuItem1
+            // 
+            this.localDrivingLicenseApplicationsToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
+            this.localDrivingLicenseApplicationsToolStripMenuItem1.Name = "localDrivingLicenseApplicationsToolStripMenuItem1";
+            this.localDrivingLicenseApplicationsToolStripMenuItem1.Size = new System.Drawing.Size(350, 30);
+            this.localDrivingLicenseApplicationsToolStripMenuItem1.Text = "Local Driving License Applications";
+            // 
+            // internationalLicenseApplicationsToolStripMenuItem1
+            // 
+            this.internationalLicenseApplicationsToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
+            this.internationalLicenseApplicationsToolStripMenuItem1.Name = "internationalLicenseApplicationsToolStripMenuItem1";
+            this.internationalLicenseApplicationsToolStripMenuItem1.Size = new System.Drawing.Size(350, 30);
+            this.internationalLicenseApplicationsToolStripMenuItem1.Text = "International License Applications";
+            // 
+            // toolStripMenuItem4
+            // 
+            this.toolStripMenuItem4.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.manageDetainedLicensesToolStripMenuItem,
+            this.detainLicenseToolStripMenuItem,
+            this.releaseDetainedLicenseToolStripMenuItem1});
+            this.toolStripMenuItem4.ForeColor = System.Drawing.Color.Black;
+            this.toolStripMenuItem4.Image = global::DVLD.Properties.Resources.dDetained;
+            this.toolStripMenuItem4.Name = "toolStripMenuItem4";
+            this.toolStripMenuItem4.Size = new System.Drawing.Size(194, 85);
+            this.toolStripMenuItem4.Text = "Detain Licenses";
+            // 
+            // manageDetainedLicensesToolStripMenuItem
+            // 
+            this.manageDetainedLicensesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.manageDetainedLicensesToolStripMenuItem.Name = "manageDetainedLicensesToolStripMenuItem";
+            this.manageDetainedLicensesToolStripMenuItem.Size = new System.Drawing.Size(293, 30);
+            this.manageDetainedLicensesToolStripMenuItem.Text = "Manage Detained Licenses";
+            // 
+            // detainLicenseToolStripMenuItem
+            // 
+            this.detainLicenseToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.detainLicenseToolStripMenuItem.Name = "detainLicenseToolStripMenuItem";
+            this.detainLicenseToolStripMenuItem.Size = new System.Drawing.Size(293, 30);
+            this.detainLicenseToolStripMenuItem.Text = "Detain License";
+            // 
+            // releaseDetainedLicenseToolStripMenuItem1
+            // 
+            this.releaseDetainedLicenseToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
+            this.releaseDetainedLicenseToolStripMenuItem1.Name = "releaseDetainedLicenseToolStripMenuItem1";
+            this.releaseDetainedLicenseToolStripMenuItem1.Size = new System.Drawing.Size(293, 30);
+            this.releaseDetainedLicenseToolStripMenuItem1.Text = "Release Detained License";
+            // 
+            // manageApplicationTypesToolStripMenuItem
+            // 
+            this.manageApplicationTypesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.manageApplicationTypesToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("manageApplicationTypesToolStripMenuItem.Image")));
+            this.manageApplicationTypesToolStripMenuItem.Name = "manageApplicationTypesToolStripMenuItem";
+            this.manageApplicationTypesToolStripMenuItem.Size = new System.Drawing.Size(283, 85);
+            this.manageApplicationTypesToolStripMenuItem.Text = "Manage Application Types";
+            this.manageApplicationTypesToolStripMenuItem.Click += new System.EventHandler(this.tsmiManageApplicationTypes_Click);
+            // 
+            // manageTestTypesToolStripMenuItem
+            // 
+            this.manageTestTypesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.manageTestTypesToolStripMenuItem.Image = global::DVLD.Properties.Resources.dTestTypes;
+            this.manageTestTypesToolStripMenuItem.Name = "manageTestTypesToolStripMenuItem";
+            this.manageTestTypesToolStripMenuItem.Size = new System.Drawing.Size(223, 85);
+            this.manageTestTypesToolStripMenuItem.Text = "Manage Test Types";
+            this.manageTestTypesToolStripMenuItem.Click += new System.EventHandler(this.tsmiManageTestTypes_Click);
             // 
             // lostBorderPanel9
             // 
@@ -347,6 +502,20 @@
             this.lostBorderPanel4.Size = new System.Drawing.Size(280, 72);
             this.lostBorderPanel4.TabIndex = 26;
             // 
+            // pictureBox5
+            // 
+            this.pictureBox5.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox5.BackColor = System.Drawing.Color.White;
+            this.pictureBox5.Image = global::DVLD.Properties.Resources.dDetained;
+            this.pictureBox5.Location = new System.Drawing.Point(16, 16);
+            this.pictureBox5.Name = "pictureBox5";
+            this.pictureBox5.Size = new System.Drawing.Size(40, 42);
+            this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox5.TabIndex = 15;
+            this.pictureBox5.TabStop = false;
+            // 
             // label7
             // 
             this.label7.AutoSize = true;
@@ -384,6 +553,20 @@
             this.lostBorderPanel5.ShowText = true;
             this.lostBorderPanel5.Size = new System.Drawing.Size(280, 72);
             this.lostBorderPanel5.TabIndex = 24;
+            // 
+            // pictureBox6
+            // 
+            this.pictureBox6.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox6.BackColor = System.Drawing.Color.White;
+            this.pictureBox6.Image = global::DVLD.Properties.Resources.dLicenses;
+            this.pictureBox6.Location = new System.Drawing.Point(16, 16);
+            this.pictureBox6.Name = "pictureBox6";
+            this.pictureBox6.Size = new System.Drawing.Size(40, 42);
+            this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox6.TabIndex = 16;
+            this.pictureBox6.TabStop = false;
             // 
             // label9
             // 
@@ -423,6 +606,20 @@
             this.lostBorderPanel6.Size = new System.Drawing.Size(280, 72);
             this.lostBorderPanel6.TabIndex = 22;
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox1.BackColor = System.Drawing.Color.White;
+            this.pictureBox1.Image = global::DVLD.Properties.Resources.dDrivers;
+            this.pictureBox1.Location = new System.Drawing.Point(16, 16);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(40, 42);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 12;
+            this.pictureBox1.TabStop = false;
+            // 
             // label11
             // 
             this.label11.AutoSize = true;
@@ -460,6 +657,20 @@
             this.lostBorderPanel3.ShowText = true;
             this.lostBorderPanel3.Size = new System.Drawing.Size(280, 72);
             this.lostBorderPanel3.TabIndex = 21;
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox4.BackColor = System.Drawing.Color.White;
+            this.pictureBox4.Image = global::DVLD.Properties.Resources.dApplications;
+            this.pictureBox4.Location = new System.Drawing.Point(16, 16);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(40, 42);
+            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox4.TabIndex = 14;
+            this.pictureBox4.TabStop = false;
             // 
             // label5
             // 
@@ -499,6 +710,20 @@
             this.lostBorderPanel2.Size = new System.Drawing.Size(280, 72);
             this.lostBorderPanel2.TabIndex = 20;
             // 
+            // pictureBox3
+            // 
+            this.pictureBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox3.BackColor = System.Drawing.Color.White;
+            this.pictureBox3.Image = global::DVLD.Properties.Resources.dUsers;
+            this.pictureBox3.Location = new System.Drawing.Point(16, 16);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(40, 42);
+            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox3.TabIndex = 13;
+            this.pictureBox3.TabStop = false;
+            // 
             // label3
             // 
             this.label3.AutoSize = true;
@@ -536,6 +761,20 @@
             this.lostBorderPanel1.ShowText = true;
             this.lostBorderPanel1.Size = new System.Drawing.Size(280, 72);
             this.lostBorderPanel1.TabIndex = 19;
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox2.BackColor = System.Drawing.Color.White;
+            this.pictureBox2.Image = global::DVLD.Properties.Resources.dPeople;
+            this.pictureBox2.Location = new System.Drawing.Point(16, 16);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(40, 42);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox2.TabIndex = 0;
+            this.pictureBox2.TabStop = false;
             // 
             // label2
             // 
@@ -624,6 +863,24 @@
             this.parrotFlatMenuStrip1.TabIndex = 4;
             this.parrotFlatMenuStrip1.Text = "parrotFlatMenuStrip1";
             this.parrotFlatMenuStrip1.TextColor = System.Drawing.Color.Black;
+            // 
+            // tsmiCurrentUserInfo
+            // 
+            this.tsmiCurrentUserInfo.ForeColor = System.Drawing.Color.Black;
+            this.tsmiCurrentUserInfo.Image = global::DVLD.Properties.Resources.CurrentUserInfo;
+            this.tsmiCurrentUserInfo.Name = "tsmiCurrentUserInfo";
+            this.tsmiCurrentUserInfo.Size = new System.Drawing.Size(198, 85);
+            this.tsmiCurrentUserInfo.Text = "Current User Info";
+            this.tsmiCurrentUserInfo.Click += new System.EventHandler(this.tsmiCurrentUserInfo_Click);
+            // 
+            // tsmiChangePassword
+            // 
+            this.tsmiChangePassword.ForeColor = System.Drawing.Color.Black;
+            this.tsmiChangePassword.Image = global::DVLD.Properties.Resources.ChangePassword;
+            this.tsmiChangePassword.Name = "tsmiChangePassword";
+            this.tsmiChangePassword.Size = new System.Drawing.Size(200, 85);
+            this.tsmiChangePassword.Text = "Change Password";
+            this.tsmiChangePassword.Click += new System.EventHandler(this.tsmiChangePassword_Click);
             // 
             // tsmiSignOut
             // 
@@ -823,6 +1080,27 @@
             this.lblNameOfUser.Text = "N/A";
             this.lblNameOfUser.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
+            // pbPersonPicture
+            // 
+            this.pbPersonPicture.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.pbPersonPicture.ColorLeft = System.Drawing.Color.DodgerBlue;
+            this.pbPersonPicture.ColorRight = System.Drawing.Color.DodgerBlue;
+            this.pbPersonPicture.CompositingQualityType = System.Drawing.Drawing2D.CompositingQuality.HighQuality;
+            this.pbPersonPicture.FilterAlpha = 200;
+            this.pbPersonPicture.FilterEnabled = false;
+            this.pbPersonPicture.Image = global::DVLD.Properties.Resources.currentUser;
+            this.pbPersonPicture.InterpolationType = System.Drawing.Drawing2D.InterpolationMode.HighQualityBilinear;
+            this.pbPersonPicture.IsElipse = true;
+            this.pbPersonPicture.IsParallax = false;
+            this.pbPersonPicture.Location = new System.Drawing.Point(16, 16);
+            this.pbPersonPicture.Name = "pbPersonPicture";
+            this.pbPersonPicture.PixelOffsetType = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+            this.pbPersonPicture.Size = new System.Drawing.Size(96, 96);
+            this.pbPersonPicture.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+            this.pbPersonPicture.TabIndex = 4;
+            this.pbPersonPicture.Text = "parrotPictureBox2";
+            this.pbPersonPicture.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
+            // 
             // pbLoggedInUser
             // 
             this.pbLoggedInUser.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -845,283 +1123,6 @@
             this.pbLoggedInUser.Text = "parrotPictureBox1";
             this.pbLoggedInUser.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
             this.pbLoggedInUser.Click += new System.EventHandler(this.pbLoggedInUser_Click);
-            // 
-            // pbPersonPicture
-            // 
-            this.pbPersonPicture.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.pbPersonPicture.ColorLeft = System.Drawing.Color.DodgerBlue;
-            this.pbPersonPicture.ColorRight = System.Drawing.Color.DodgerBlue;
-            this.pbPersonPicture.CompositingQualityType = System.Drawing.Drawing2D.CompositingQuality.HighQuality;
-            this.pbPersonPicture.FilterAlpha = 200;
-            this.pbPersonPicture.FilterEnabled = false;
-            this.pbPersonPicture.Image = global::DVLD.Properties.Resources.currentUser;
-            this.pbPersonPicture.InterpolationType = System.Drawing.Drawing2D.InterpolationMode.HighQualityBilinear;
-            this.pbPersonPicture.IsElipse = true;
-            this.pbPersonPicture.IsParallax = false;
-            this.pbPersonPicture.Location = new System.Drawing.Point(16, 16);
-            this.pbPersonPicture.Name = "pbPersonPicture";
-            this.pbPersonPicture.PixelOffsetType = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
-            this.pbPersonPicture.Size = new System.Drawing.Size(96, 96);
-            this.pbPersonPicture.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
-            this.pbPersonPicture.TabIndex = 4;
-            this.pbPersonPicture.Text = "parrotPictureBox2";
-            this.pbPersonPicture.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
-            // 
-            // toolStripMenuItem2
-            // 
-            this.toolStripMenuItem2.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.newDrivingLicenceToolStripMenuItem,
-            this.renewDrivingLicenceToolStripMenuItem1,
-            this.toolStripSeparator3,
-            this.replacementForLostOrDamagedLicenseToolStripMenuItem1,
-            this.toolStripSeparator4,
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1,
-            this.retakeTestToolStripMenuItem1});
-            this.toolStripMenuItem2.ForeColor = System.Drawing.Color.Black;
-            this.toolStripMenuItem2.Image = global::DVLD.Properties.Resources.dDrivers;
-            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(260, 85);
-            this.toolStripMenuItem2.Text = "Driving License Services";
-            // 
-            // newDrivingLicenceToolStripMenuItem
-            // 
-            this.newDrivingLicenceToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.localLicenseToolStripMenuItem,
-            this.internationalLicenseToolStripMenuItem});
-            this.newDrivingLicenceToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.newDrivingLicenceToolStripMenuItem.Name = "newDrivingLicenceToolStripMenuItem";
-            this.newDrivingLicenceToolStripMenuItem.Size = new System.Drawing.Size(417, 30);
-            this.newDrivingLicenceToolStripMenuItem.Text = "New Driving Licence";
-            // 
-            // localLicenseToolStripMenuItem
-            // 
-            this.localLicenseToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.localLicenseToolStripMenuItem.Name = "localLicenseToolStripMenuItem";
-            this.localLicenseToolStripMenuItem.Size = new System.Drawing.Size(244, 30);
-            this.localLicenseToolStripMenuItem.Text = "Local License";
-            // 
-            // internationalLicenseToolStripMenuItem
-            // 
-            this.internationalLicenseToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.internationalLicenseToolStripMenuItem.Name = "internationalLicenseToolStripMenuItem";
-            this.internationalLicenseToolStripMenuItem.Size = new System.Drawing.Size(244, 30);
-            this.internationalLicenseToolStripMenuItem.Text = "International License";
-            // 
-            // renewDrivingLicenceToolStripMenuItem1
-            // 
-            this.renewDrivingLicenceToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.renewDrivingLicenceToolStripMenuItem1.Name = "renewDrivingLicenceToolStripMenuItem1";
-            this.renewDrivingLicenceToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
-            this.renewDrivingLicenceToolStripMenuItem1.Text = "Renew Driving Licence";
-            // 
-            // toolStripSeparator3
-            // 
-            this.toolStripSeparator3.Name = "toolStripSeparator3";
-            this.toolStripSeparator3.Size = new System.Drawing.Size(414, 6);
-            // 
-            // replacementForLostOrDamagedLicenseToolStripMenuItem1
-            // 
-            this.replacementForLostOrDamagedLicenseToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.replacementForLostOrDamagedLicenseToolStripMenuItem1.Name = "replacementForLostOrDamagedLicenseToolStripMenuItem1";
-            this.replacementForLostOrDamagedLicenseToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
-            this.replacementForLostOrDamagedLicenseToolStripMenuItem1.Text = "Replacement for Lost or Damaged License";
-            // 
-            // toolStripSeparator4
-            // 
-            this.toolStripSeparator4.Name = "toolStripSeparator4";
-            this.toolStripSeparator4.Size = new System.Drawing.Size(414, 6);
-            // 
-            // releaseDetainedDrivingLicenseToolStripMenuItem1
-            // 
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Name = "releaseDetainedDrivingLicenseToolStripMenuItem1";
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Text = "Release Detained Driving License";
-            // 
-            // retakeTestToolStripMenuItem1
-            // 
-            this.retakeTestToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.retakeTestToolStripMenuItem1.Name = "retakeTestToolStripMenuItem1";
-            this.retakeTestToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
-            this.retakeTestToolStripMenuItem1.Text = "Retake Test";
-            // 
-            // toolStripMenuItem3
-            // 
-            this.toolStripMenuItem3.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.localDrivingLicenseApplicationsToolStripMenuItem1,
-            this.internationalLicenseApplicationsToolStripMenuItem1});
-            this.toolStripMenuItem3.ForeColor = System.Drawing.Color.Black;
-            this.toolStripMenuItem3.Image = global::DVLD.Properties.Resources.dApplications;
-            this.toolStripMenuItem3.Name = "toolStripMenuItem3";
-            this.toolStripMenuItem3.Size = new System.Drawing.Size(241, 85);
-            this.toolStripMenuItem3.Text = "Manage Applications";
-            // 
-            // localDrivingLicenseApplicationsToolStripMenuItem1
-            // 
-            this.localDrivingLicenseApplicationsToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.localDrivingLicenseApplicationsToolStripMenuItem1.Name = "localDrivingLicenseApplicationsToolStripMenuItem1";
-            this.localDrivingLicenseApplicationsToolStripMenuItem1.Size = new System.Drawing.Size(350, 30);
-            this.localDrivingLicenseApplicationsToolStripMenuItem1.Text = "Local Driving License Applications";
-            // 
-            // internationalLicenseApplicationsToolStripMenuItem1
-            // 
-            this.internationalLicenseApplicationsToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.internationalLicenseApplicationsToolStripMenuItem1.Name = "internationalLicenseApplicationsToolStripMenuItem1";
-            this.internationalLicenseApplicationsToolStripMenuItem1.Size = new System.Drawing.Size(350, 30);
-            this.internationalLicenseApplicationsToolStripMenuItem1.Text = "International License Applications";
-            // 
-            // toolStripMenuItem4
-            // 
-            this.toolStripMenuItem4.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.manageDetainedLicensesToolStripMenuItem,
-            this.detainLicenseToolStripMenuItem,
-            this.releaseDetainedLicenseToolStripMenuItem1});
-            this.toolStripMenuItem4.ForeColor = System.Drawing.Color.Black;
-            this.toolStripMenuItem4.Image = global::DVLD.Properties.Resources.dDetained;
-            this.toolStripMenuItem4.Name = "toolStripMenuItem4";
-            this.toolStripMenuItem4.Size = new System.Drawing.Size(194, 85);
-            this.toolStripMenuItem4.Text = "Detain Licenses";
-            // 
-            // manageDetainedLicensesToolStripMenuItem
-            // 
-            this.manageDetainedLicensesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.manageDetainedLicensesToolStripMenuItem.Name = "manageDetainedLicensesToolStripMenuItem";
-            this.manageDetainedLicensesToolStripMenuItem.Size = new System.Drawing.Size(293, 30);
-            this.manageDetainedLicensesToolStripMenuItem.Text = "Manage Detained Licenses";
-            // 
-            // detainLicenseToolStripMenuItem
-            // 
-            this.detainLicenseToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.detainLicenseToolStripMenuItem.Name = "detainLicenseToolStripMenuItem";
-            this.detainLicenseToolStripMenuItem.Size = new System.Drawing.Size(293, 30);
-            this.detainLicenseToolStripMenuItem.Text = "Detain License";
-            // 
-            // releaseDetainedLicenseToolStripMenuItem1
-            // 
-            this.releaseDetainedLicenseToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.releaseDetainedLicenseToolStripMenuItem1.Name = "releaseDetainedLicenseToolStripMenuItem1";
-            this.releaseDetainedLicenseToolStripMenuItem1.Size = new System.Drawing.Size(293, 30);
-            this.releaseDetainedLicenseToolStripMenuItem1.Text = "Release Detained License";
-            // 
-            // manageApplicationTypesToolStripMenuItem
-            // 
-            this.manageApplicationTypesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.manageApplicationTypesToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("manageApplicationTypesToolStripMenuItem.Image")));
-            this.manageApplicationTypesToolStripMenuItem.Name = "manageApplicationTypesToolStripMenuItem";
-            this.manageApplicationTypesToolStripMenuItem.Size = new System.Drawing.Size(283, 85);
-            this.manageApplicationTypesToolStripMenuItem.Text = "Manage Application Types";
-            this.manageApplicationTypesToolStripMenuItem.Click += new System.EventHandler(this.tsmiManageApplicationTypes_Click);
-            // 
-            // manageTestTypesToolStripMenuItem
-            // 
-            this.manageTestTypesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.manageTestTypesToolStripMenuItem.Image = global::DVLD.Properties.Resources.dTestTypes;
-            this.manageTestTypesToolStripMenuItem.Name = "manageTestTypesToolStripMenuItem";
-            this.manageTestTypesToolStripMenuItem.Size = new System.Drawing.Size(223, 85);
-            this.manageTestTypesToolStripMenuItem.Text = "Manage Test Types";
-            this.manageTestTypesToolStripMenuItem.Click += new System.EventHandler(this.tsmiManageTestTypes_Click);
-            // 
-            // pictureBox5
-            // 
-            this.pictureBox5.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pictureBox5.BackColor = System.Drawing.Color.White;
-            this.pictureBox5.Image = global::DVLD.Properties.Resources.dDetained;
-            this.pictureBox5.Location = new System.Drawing.Point(16, 16);
-            this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(40, 42);
-            this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox5.TabIndex = 15;
-            this.pictureBox5.TabStop = false;
-            // 
-            // pictureBox6
-            // 
-            this.pictureBox6.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pictureBox6.BackColor = System.Drawing.Color.White;
-            this.pictureBox6.Image = global::DVLD.Properties.Resources.dLicenses;
-            this.pictureBox6.Location = new System.Drawing.Point(16, 16);
-            this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(40, 42);
-            this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox6.TabIndex = 16;
-            this.pictureBox6.TabStop = false;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pictureBox1.BackColor = System.Drawing.Color.White;
-            this.pictureBox1.Image = global::DVLD.Properties.Resources.dDrivers;
-            this.pictureBox1.Location = new System.Drawing.Point(16, 16);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(40, 42);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 12;
-            this.pictureBox1.TabStop = false;
-            // 
-            // pictureBox4
-            // 
-            this.pictureBox4.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pictureBox4.BackColor = System.Drawing.Color.White;
-            this.pictureBox4.Image = global::DVLD.Properties.Resources.dApplications;
-            this.pictureBox4.Location = new System.Drawing.Point(16, 16);
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(40, 42);
-            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox4.TabIndex = 14;
-            this.pictureBox4.TabStop = false;
-            // 
-            // pictureBox3
-            // 
-            this.pictureBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pictureBox3.BackColor = System.Drawing.Color.White;
-            this.pictureBox3.Image = global::DVLD.Properties.Resources.dUsers;
-            this.pictureBox3.Location = new System.Drawing.Point(16, 16);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(40, 42);
-            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox3.TabIndex = 13;
-            this.pictureBox3.TabStop = false;
-            // 
-            // pictureBox2
-            // 
-            this.pictureBox2.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pictureBox2.BackColor = System.Drawing.Color.White;
-            this.pictureBox2.Image = global::DVLD.Properties.Resources.dPeople;
-            this.pictureBox2.Location = new System.Drawing.Point(16, 16);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(40, 42);
-            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox2.TabIndex = 0;
-            this.pictureBox2.TabStop = false;
-            // 
-            // tsmiCurrentUserInfo
-            // 
-            this.tsmiCurrentUserInfo.ForeColor = System.Drawing.Color.Black;
-            this.tsmiCurrentUserInfo.Image = global::DVLD.Properties.Resources.CurrentUserInfo;
-            this.tsmiCurrentUserInfo.Name = "tsmiCurrentUserInfo";
-            this.tsmiCurrentUserInfo.Size = new System.Drawing.Size(198, 85);
-            this.tsmiCurrentUserInfo.Text = "Current User Info";
-            this.tsmiCurrentUserInfo.Click += new System.EventHandler(this.tsmiCurrentUserInfo_Click);
-            // 
-            // tsmiChangePassword
-            // 
-            this.tsmiChangePassword.ForeColor = System.Drawing.Color.Black;
-            this.tsmiChangePassword.Image = global::DVLD.Properties.Resources.ChangePassword;
-            this.tsmiChangePassword.Name = "tsmiChangePassword";
-            this.tsmiChangePassword.Size = new System.Drawing.Size(200, 85);
-            this.tsmiChangePassword.Text = "Change Password";
-            this.tsmiChangePassword.Click += new System.EventHandler(this.tsmiChangePassword_Click);
             // 
             // frmMain
             // 
@@ -1159,27 +1160,27 @@
             this.lostBorderPanel7.PerformLayout();
             this.lostBorderPanel4.ResumeLayout(false);
             this.lostBorderPanel4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
             this.lostBorderPanel5.ResumeLayout(false);
             this.lostBorderPanel5.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
             this.lostBorderPanel6.ResumeLayout(false);
             this.lostBorderPanel6.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.lostBorderPanel3.ResumeLayout(false);
             this.lostBorderPanel3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
             this.lostBorderPanel2.ResumeLayout(false);
             this.lostBorderPanel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
             this.lostBorderPanel1.ResumeLayout(false);
             this.lostBorderPanel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.AccountSettingsTab.ResumeLayout(false);
             this.parrotFlatMenuStrip1.ResumeLayout(false);
             this.parrotFlatMenuStrip1.PerformLayout();
             this.pUserMenu.ResumeLayout(false);
             this.pUserMenu.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -1239,7 +1240,7 @@
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem3;
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem4;
         private System.Windows.Forms.ToolStripMenuItem newDrivingLicenceToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem localLicenseToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem tsmiNewLocalLicense;
         private System.Windows.Forms.ToolStripMenuItem internationalLicenseToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem renewDrivingLicenceToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem manageApplicationTypesToolStripMenuItem;
