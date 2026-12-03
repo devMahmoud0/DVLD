@@ -323,6 +323,7 @@
             this.localDrivingLicenseApplicationsToolStripMenuItem1.Name = "localDrivingLicenseApplicationsToolStripMenuItem1";
             this.localDrivingLicenseApplicationsToolStripMenuItem1.Size = new System.Drawing.Size(350, 30);
             this.localDrivingLicenseApplicationsToolStripMenuItem1.Text = "Local Driving License Applications";
+            this.localDrivingLicenseApplicationsToolStripMenuItem1.Click += new System.EventHandler(this.tsmiManageLDLApplications_Click);
             // 
             // internationalLicenseApplicationsToolStripMenuItem1
             // 

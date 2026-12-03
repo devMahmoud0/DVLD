@@ -236,6 +236,12 @@ namespace DVLD
             frm.ShowDialog();
         }
 
+        private void tsmiManageLDLApplications_Click(object sender, EventArgs e)
+        {
+            MaterialForm frm = new frmLocalDrivingLicesnseApplicationsList();
+            frm.ShowDialog();
+        }
+
         // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //
 
     }
