@@ -28,43 +28,44 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle13 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle14 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle15 = new System.Windows.Forms.DataGridViewCellStyle();
-            ReaLTaiizor.ControlRenderer controlRenderer5 = new ReaLTaiizor.ControlRenderer();
-            ReaLTaiizor.MSColorTable msColorTable5 = new ReaLTaiizor.MSColorTable();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            ReaLTaiizor.ControlRenderer controlRenderer1 = new ReaLTaiizor.ControlRenderer();
+            ReaLTaiizor.MSColorTable msColorTable1 = new ReaLTaiizor.MSColorTable();
             this.tableLayoutPanel3 = new System.Windows.Forms.TableLayoutPanel();
-            this.btnCancelApplication = new ReaLTaiizor.Controls.MaterialButton();
             this.label1 = new System.Windows.Forms.Label();
             this.mtxtSearch = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
             this.cbFilterBy = new ReaLTaiizor.Controls.MaterialComboBox();
-            this.btnDeleteApplication = new ReaLTaiizor.Controls.MaterialButton();
-            this.btnEditApplication = new ReaLTaiizor.Controls.MaterialButton();
-            this.btnShowApplicationDetails = new ReaLTaiizor.Controls.MaterialButton();
-            this.btnAddNewApplication = new ReaLTaiizor.Controls.MaterialButton();
             this.dgvLDLApplications = new ReaLTaiizor.Controls.PoisonDataGridView();
             this.tableLayoutPanel4 = new System.Windows.Forms.TableLayoutPanel();
             this.lblNumberOfRecords = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.bigLabel1 = new ReaLTaiizor.Controls.BigLabel();
             this.cmsLDLApplications = new ReaLTaiizor.Controls.FormContextMenuStrip();
-            this.tsmiShowApplicationDetails = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator4 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripSeparator6 = new System.Windows.Forms.ToolStripSeparator();
+            this.btnCancelApplication = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnDeleteApplication = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnEditApplication = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnShowApplicationDetails = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnAddNewApplication = new ReaLTaiizor.Controls.MaterialButton();
+            this.tsmiShowApplicationDetails = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiEditApplication = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiDeleteApplication = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.tsmiCancelApplication = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
             this.tsmiScheduleTests = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiScheduleVisionTest = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiScheduleWrittenTest = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiScheduleStreetTest = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
             this.tsmiIssueDrivingLicenseFirstTime = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
             this.tsmiShowLicense = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator6 = new System.Windows.Forms.ToolStripSeparator();
             this.tsmiShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiAddNewApplication = new System.Windows.Forms.ToolStripMenuItem();
             this.tableLayoutPanel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvLDLApplications)).BeginInit();
             this.tableLayoutPanel4.SuspendLayout();
@@ -103,28 +104,6 @@
             this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 54F));
             this.tableLayoutPanel3.Size = new System.Drawing.Size(1352, 54);
             this.tableLayoutPanel3.TabIndex = 19;
-            // 
-            // btnCancelApplication
-            // 
-            this.btnCancelApplication.AutoSize = false;
-            this.btnCancelApplication.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnCancelApplication.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnCancelApplication.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnCancelApplication.Depth = 0;
-            this.btnCancelApplication.HighEmphasis = true;
-            this.btnCancelApplication.Icon = global::DVLD.Properties.Resources.password_lock;
-            this.btnCancelApplication.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnCancelApplication.Location = new System.Drawing.Point(997, 6);
-            this.btnCancelApplication.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnCancelApplication.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnCancelApplication.Name = "btnCancelApplication";
-            this.btnCancelApplication.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnCancelApplication.Size = new System.Drawing.Size(143, 36);
-            this.btnCancelApplication.TabIndex = 16;
-            this.btnCancelApplication.Text = "Cancel App.";
-            this.btnCancelApplication.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnCancelApplication.UseAccentColor = false;
-            this.btnCancelApplication.UseVisualStyleBackColor = true;
             // 
             // label1
             // 
@@ -214,95 +193,6 @@
             this.cbFilterBy.UseTallSize = false;
             this.cbFilterBy.SelectedIndexChanged += new System.EventHandler(this.cbFilterBy_SelectedIndexChanged);
             // 
-            // btnDeleteApplication
-            // 
-            this.btnDeleteApplication.AutoSize = false;
-            this.btnDeleteApplication.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnDeleteApplication.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDeleteApplication.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnDeleteApplication.Depth = 0;
-            this.btnDeleteApplication.HighEmphasis = true;
-            this.btnDeleteApplication.Icon = global::DVLD.Properties.Resources.trash;
-            this.btnDeleteApplication.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnDeleteApplication.Location = new System.Drawing.Point(1246, 6);
-            this.btnDeleteApplication.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnDeleteApplication.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnDeleteApplication.Name = "btnDeleteApplication";
-            this.btnDeleteApplication.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnDeleteApplication.Size = new System.Drawing.Size(100, 36);
-            this.btnDeleteApplication.TabIndex = 7;
-            this.btnDeleteApplication.Text = "Delete";
-            this.btnDeleteApplication.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnDeleteApplication.UseAccentColor = false;
-            this.btnDeleteApplication.UseVisualStyleBackColor = true;
-            // 
-            // btnEditApplication
-            // 
-            this.btnEditApplication.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnEditApplication.AutoSize = false;
-            this.btnEditApplication.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnEditApplication.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEditApplication.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnEditApplication.Depth = 0;
-            this.btnEditApplication.HighEmphasis = true;
-            this.btnEditApplication.Icon = global::DVLD.Properties.Resources.edit;
-            this.btnEditApplication.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnEditApplication.Location = new System.Drawing.Point(1150, 6);
-            this.btnEditApplication.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnEditApplication.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnEditApplication.Name = "btnEditApplication";
-            this.btnEditApplication.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnEditApplication.Size = new System.Drawing.Size(88, 36);
-            this.btnEditApplication.TabIndex = 8;
-            this.btnEditApplication.Text = "Edit";
-            this.btnEditApplication.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnEditApplication.UseAccentColor = false;
-            this.btnEditApplication.UseVisualStyleBackColor = true;
-            // 
-            // btnShowApplicationDetails
-            // 
-            this.btnShowApplicationDetails.AutoSize = false;
-            this.btnShowApplicationDetails.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnShowApplicationDetails.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnShowApplicationDetails.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnShowApplicationDetails.Depth = 0;
-            this.btnShowApplicationDetails.HighEmphasis = true;
-            this.btnShowApplicationDetails.Icon = global::DVLD.Properties.Resources.ShowDetails;
-            this.btnShowApplicationDetails.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnShowApplicationDetails.Location = new System.Drawing.Point(808, 6);
-            this.btnShowApplicationDetails.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnShowApplicationDetails.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnShowApplicationDetails.Name = "btnShowApplicationDetails";
-            this.btnShowApplicationDetails.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnShowApplicationDetails.Size = new System.Drawing.Size(181, 36);
-            this.btnShowApplicationDetails.TabIndex = 9;
-            this.btnShowApplicationDetails.Text = "Show App. Details";
-            this.btnShowApplicationDetails.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnShowApplicationDetails.UseAccentColor = false;
-            this.btnShowApplicationDetails.UseVisualStyleBackColor = true;
-            // 
-            // btnAddNewApplication
-            // 
-            this.btnAddNewApplication.AutoSize = false;
-            this.btnAddNewApplication.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnAddNewApplication.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAddNewApplication.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnAddNewApplication.Depth = 0;
-            this.btnAddNewApplication.HighEmphasis = true;
-            this.btnAddNewApplication.Icon = global::DVLD.Properties.Resources.add_person;
-            this.btnAddNewApplication.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnAddNewApplication.Location = new System.Drawing.Point(644, 6);
-            this.btnAddNewApplication.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnAddNewApplication.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnAddNewApplication.Name = "btnAddNewApplication";
-            this.btnAddNewApplication.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnAddNewApplication.Size = new System.Drawing.Size(155, 36);
-            this.btnAddNewApplication.TabIndex = 10;
-            this.btnAddNewApplication.Text = "Add New Application";
-            this.btnAddNewApplication.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnAddNewApplication.UseAccentColor = false;
-            this.btnAddNewApplication.UseVisualStyleBackColor = true;
-            // 
             // dgvLDLApplications
             // 
             this.dgvLDLApplications.AllowUserToAddRows = false;
@@ -314,23 +204,24 @@
             this.dgvLDLApplications.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvLDLApplications.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.Raised;
             this.dgvLDLApplications.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle13.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle13.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            dataGridViewCellStyle13.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle13.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle13.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            dataGridViewCellStyle13.SelectionForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle13.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvLDLApplications.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle13;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvLDLApplications.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvLDLApplications.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle14.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle14.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle14.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle14.SelectionBackColor = System.Drawing.Color.Silver;
-            dataGridViewCellStyle14.SelectionForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle14.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvLDLApplications.DefaultCellStyle = dataGridViewCellStyle14;
+            this.dgvLDLApplications.ContextMenuStrip = this.cmsLDLApplications;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.Silver;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvLDLApplications.DefaultCellStyle = dataGridViewCellStyle2;
             this.dgvLDLApplications.EnableHeadersVisualStyles = false;
             this.dgvLDLApplications.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.dgvLDLApplications.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
@@ -339,14 +230,14 @@
             this.dgvLDLApplications.Name = "dgvLDLApplications";
             this.dgvLDLApplications.ReadOnly = true;
             this.dgvLDLApplications.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle15.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle15.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            dataGridViewCellStyle15.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle15.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle15.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            dataGridViewCellStyle15.SelectionForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle15.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvLDLApplications.RowHeadersDefaultCellStyle = dataGridViewCellStyle15;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvLDLApplications.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
             this.dgvLDLApplications.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.dgvLDLApplications.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvLDLApplications.Size = new System.Drawing.Size(1352, 340);
@@ -420,6 +311,7 @@
             this.cmsLDLApplications.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsmiShowApplicationDetails,
             this.toolStripSeparator4,
+            this.tsmiAddNewApplication,
             this.tsmiEditApplication,
             this.tsmiDeleteApplication,
             this.toolStripSeparator1,
@@ -433,10 +325,156 @@
             this.toolStripSeparator6,
             this.tsmiShowPersonLicenseHistory});
             this.cmsLDLApplications.Name = "formContextMenuStrip1";
-            controlRenderer5.ColorTable = msColorTable5;
-            controlRenderer5.RoundedEdges = true;
-            this.cmsLDLApplications.Renderer = controlRenderer5;
-            this.cmsLDLApplications.Size = new System.Drawing.Size(293, 232);
+            controlRenderer1.ColorTable = msColorTable1;
+            controlRenderer1.RoundedEdges = true;
+            this.cmsLDLApplications.Renderer = controlRenderer1;
+            this.cmsLDLApplications.Size = new System.Drawing.Size(293, 278);
+            // 
+            // toolStripSeparator4
+            // 
+            this.toolStripSeparator4.Name = "toolStripSeparator4";
+            this.toolStripSeparator4.Size = new System.Drawing.Size(289, 6);
+            // 
+            // toolStripSeparator1
+            // 
+            this.toolStripSeparator1.Name = "toolStripSeparator1";
+            this.toolStripSeparator1.Size = new System.Drawing.Size(289, 6);
+            // 
+            // toolStripSeparator2
+            // 
+            this.toolStripSeparator2.Name = "toolStripSeparator2";
+            this.toolStripSeparator2.Size = new System.Drawing.Size(289, 6);
+            // 
+            // toolStripSeparator3
+            // 
+            this.toolStripSeparator3.Name = "toolStripSeparator3";
+            this.toolStripSeparator3.Size = new System.Drawing.Size(289, 6);
+            // 
+            // toolStripSeparator5
+            // 
+            this.toolStripSeparator5.Name = "toolStripSeparator5";
+            this.toolStripSeparator5.Size = new System.Drawing.Size(289, 6);
+            // 
+            // toolStripSeparator6
+            // 
+            this.toolStripSeparator6.Name = "toolStripSeparator6";
+            this.toolStripSeparator6.Size = new System.Drawing.Size(289, 6);
+            // 
+            // btnCancelApplication
+            // 
+            this.btnCancelApplication.AutoSize = false;
+            this.btnCancelApplication.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnCancelApplication.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnCancelApplication.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnCancelApplication.Depth = 0;
+            this.btnCancelApplication.HighEmphasis = true;
+            this.btnCancelApplication.Icon = global::DVLD.Properties.Resources.password_lock;
+            this.btnCancelApplication.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnCancelApplication.Location = new System.Drawing.Point(997, 6);
+            this.btnCancelApplication.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnCancelApplication.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnCancelApplication.Name = "btnCancelApplication";
+            this.btnCancelApplication.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnCancelApplication.Size = new System.Drawing.Size(143, 36);
+            this.btnCancelApplication.TabIndex = 16;
+            this.btnCancelApplication.Text = "Cancel App.";
+            this.btnCancelApplication.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnCancelApplication.UseAccentColor = false;
+            this.btnCancelApplication.UseVisualStyleBackColor = true;
+            this.btnCancelApplication.Click += new System.EventHandler(this.btnCancelApplication_Click);
+            // 
+            // btnDeleteApplication
+            // 
+            this.btnDeleteApplication.AutoSize = false;
+            this.btnDeleteApplication.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnDeleteApplication.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDeleteApplication.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnDeleteApplication.Depth = 0;
+            this.btnDeleteApplication.HighEmphasis = true;
+            this.btnDeleteApplication.Icon = global::DVLD.Properties.Resources.trash;
+            this.btnDeleteApplication.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnDeleteApplication.Location = new System.Drawing.Point(1246, 6);
+            this.btnDeleteApplication.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnDeleteApplication.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnDeleteApplication.Name = "btnDeleteApplication";
+            this.btnDeleteApplication.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnDeleteApplication.Size = new System.Drawing.Size(100, 36);
+            this.btnDeleteApplication.TabIndex = 7;
+            this.btnDeleteApplication.Text = "Delete";
+            this.btnDeleteApplication.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnDeleteApplication.UseAccentColor = false;
+            this.btnDeleteApplication.UseVisualStyleBackColor = true;
+            this.btnDeleteApplication.Click += new System.EventHandler(this.btnDeleteApplication_Click);
+            // 
+            // btnEditApplication
+            // 
+            this.btnEditApplication.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnEditApplication.AutoSize = false;
+            this.btnEditApplication.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnEditApplication.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEditApplication.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnEditApplication.Depth = 0;
+            this.btnEditApplication.HighEmphasis = true;
+            this.btnEditApplication.Icon = global::DVLD.Properties.Resources.edit;
+            this.btnEditApplication.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnEditApplication.Location = new System.Drawing.Point(1150, 6);
+            this.btnEditApplication.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnEditApplication.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnEditApplication.Name = "btnEditApplication";
+            this.btnEditApplication.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnEditApplication.Size = new System.Drawing.Size(88, 36);
+            this.btnEditApplication.TabIndex = 8;
+            this.btnEditApplication.Text = "Edit";
+            this.btnEditApplication.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnEditApplication.UseAccentColor = false;
+            this.btnEditApplication.UseVisualStyleBackColor = true;
+            this.btnEditApplication.Click += new System.EventHandler(this.btnEditApplication_Click);
+            // 
+            // btnShowApplicationDetails
+            // 
+            this.btnShowApplicationDetails.AutoSize = false;
+            this.btnShowApplicationDetails.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnShowApplicationDetails.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnShowApplicationDetails.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnShowApplicationDetails.Depth = 0;
+            this.btnShowApplicationDetails.HighEmphasis = true;
+            this.btnShowApplicationDetails.Icon = global::DVLD.Properties.Resources.ShowDetails;
+            this.btnShowApplicationDetails.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnShowApplicationDetails.Location = new System.Drawing.Point(808, 6);
+            this.btnShowApplicationDetails.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnShowApplicationDetails.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnShowApplicationDetails.Name = "btnShowApplicationDetails";
+            this.btnShowApplicationDetails.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnShowApplicationDetails.Size = new System.Drawing.Size(181, 36);
+            this.btnShowApplicationDetails.TabIndex = 9;
+            this.btnShowApplicationDetails.Text = "Show App. Details";
+            this.btnShowApplicationDetails.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnShowApplicationDetails.UseAccentColor = false;
+            this.btnShowApplicationDetails.UseVisualStyleBackColor = true;
+            this.btnShowApplicationDetails.Click += new System.EventHandler(this.btnShowApplicationDetails_Click);
+            // 
+            // btnAddNewApplication
+            // 
+            this.btnAddNewApplication.AutoSize = false;
+            this.btnAddNewApplication.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnAddNewApplication.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAddNewApplication.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnAddNewApplication.Depth = 0;
+            this.btnAddNewApplication.HighEmphasis = true;
+            this.btnAddNewApplication.Icon = global::DVLD.Properties.Resources.AddApplication;
+            this.btnAddNewApplication.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnAddNewApplication.Location = new System.Drawing.Point(644, 6);
+            this.btnAddNewApplication.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnAddNewApplication.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnAddNewApplication.Name = "btnAddNewApplication";
+            this.btnAddNewApplication.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnAddNewApplication.Size = new System.Drawing.Size(155, 36);
+            this.btnAddNewApplication.TabIndex = 10;
+            this.btnAddNewApplication.Text = "Add New Application";
+            this.btnAddNewApplication.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnAddNewApplication.UseAccentColor = false;
+            this.btnAddNewApplication.UseVisualStyleBackColor = true;
+            this.btnAddNewApplication.Click += new System.EventHandler(this.btnAddNewApplication_Click);
             // 
             // tsmiShowApplicationDetails
             // 
@@ -446,11 +484,7 @@
             this.tsmiShowApplicationDetails.Name = "tsmiShowApplicationDetails";
             this.tsmiShowApplicationDetails.Size = new System.Drawing.Size(292, 24);
             this.tsmiShowApplicationDetails.Text = "&Show Application Details";
-            // 
-            // toolStripSeparator4
-            // 
-            this.toolStripSeparator4.Name = "toolStripSeparator4";
-            this.toolStripSeparator4.Size = new System.Drawing.Size(289, 6);
+            this.tsmiShowApplicationDetails.Click += new System.EventHandler(this.tsmiShowApplicationDetails_Click);
             // 
             // tsmiEditApplication
             // 
@@ -459,6 +493,7 @@
             this.tsmiEditApplication.Name = "tsmiEditApplication";
             this.tsmiEditApplication.Size = new System.Drawing.Size(292, 24);
             this.tsmiEditApplication.Text = "&Edit Application";
+            this.tsmiEditApplication.Click += new System.EventHandler(this.tsmiEditApplication_Click);
             // 
             // tsmiDeleteApplication
             // 
@@ -467,11 +502,7 @@
             this.tsmiDeleteApplication.Name = "tsmiDeleteApplication";
             this.tsmiDeleteApplication.Size = new System.Drawing.Size(292, 24);
             this.tsmiDeleteApplication.Text = "&Delete Application";
-            // 
-            // toolStripSeparator1
-            // 
-            this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(289, 6);
+            this.tsmiDeleteApplication.Click += new System.EventHandler(this.tsmiDeleteApplication_Click);
             // 
             // tsmiCancelApplication
             // 
@@ -480,11 +511,7 @@
             this.tsmiCancelApplication.Name = "tsmiCancelApplication";
             this.tsmiCancelApplication.Size = new System.Drawing.Size(292, 24);
             this.tsmiCancelApplication.Text = "&Cancel Application";
-            // 
-            // toolStripSeparator2
-            // 
-            this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(289, 6);
+            this.tsmiCancelApplication.Click += new System.EventHandler(this.tsmiCancelApplication_Click);
             // 
             // tsmiScheduleTests
             // 
@@ -519,11 +546,6 @@
             this.tsmiScheduleStreetTest.Size = new System.Drawing.Size(221, 24);
             this.tsmiScheduleStreetTest.Text = "Schedule &Street Test";
             // 
-            // toolStripSeparator3
-            // 
-            this.toolStripSeparator3.Name = "toolStripSeparator3";
-            this.toolStripSeparator3.Size = new System.Drawing.Size(289, 6);
-            // 
             // tsmiIssueDrivingLicenseFirstTime
             // 
             this.tsmiIssueDrivingLicenseFirstTime.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
@@ -531,11 +553,6 @@
             this.tsmiIssueDrivingLicenseFirstTime.Name = "tsmiIssueDrivingLicenseFirstTime";
             this.tsmiIssueDrivingLicenseFirstTime.Size = new System.Drawing.Size(292, 24);
             this.tsmiIssueDrivingLicenseFirstTime.Text = "&Issue Driving License (First Time)";
-            // 
-            // toolStripSeparator5
-            // 
-            this.toolStripSeparator5.Name = "toolStripSeparator5";
-            this.toolStripSeparator5.Size = new System.Drawing.Size(289, 6);
             // 
             // tsmiShowLicense
             // 
@@ -545,11 +562,6 @@
             this.tsmiShowLicense.Size = new System.Drawing.Size(292, 24);
             this.tsmiShowLicense.Text = "Show &License";
             // 
-            // toolStripSeparator6
-            // 
-            this.toolStripSeparator6.Name = "toolStripSeparator6";
-            this.toolStripSeparator6.Size = new System.Drawing.Size(289, 6);
-            // 
             // tsmiShowPersonLicenseHistory
             // 
             this.tsmiShowPersonLicenseHistory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
@@ -557,6 +569,15 @@
             this.tsmiShowPersonLicenseHistory.Name = "tsmiShowPersonLicenseHistory";
             this.tsmiShowPersonLicenseHistory.Size = new System.Drawing.Size(292, 24);
             this.tsmiShowPersonLicenseHistory.Text = "Show &Person License History";
+            // 
+            // tsmiAddNewApplication
+            // 
+            this.tsmiAddNewApplication.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiAddNewApplication.Image = global::DVLD.Properties.Resources.AddApplication;
+            this.tsmiAddNewApplication.Name = "tsmiAddNewApplication";
+            this.tsmiAddNewApplication.Size = new System.Drawing.Size(292, 24);
+            this.tsmiAddNewApplication.Text = "Add New Application";
+            this.tsmiAddNewApplication.Click += new System.EventHandler(this.AddNewApplication_Click);
             // 
             // frmLocalDrivingLicesnseApplicationsList
             // 
@@ -619,5 +640,6 @@
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator5;
         private System.Windows.Forms.ToolStripMenuItem tsmiShowPersonLicenseHistory;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator6;
+        private System.Windows.Forms.ToolStripMenuItem tsmiAddNewApplication;
     }
 }

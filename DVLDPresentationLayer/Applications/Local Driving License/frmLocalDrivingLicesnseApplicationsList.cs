@@ -1,4 +1,5 @@
 ﻿using DVLDBusinessLayer;
+using Microsoft.VisualBasic.ApplicationServices;
 using ReaLTaiizor.Colors;
 using ReaLTaiizor.Controls;
 using ReaLTaiizor.Extension;
@@ -114,5 +115,142 @@ namespace DVLD.Applications.Local_Driving_License
                 e.Handled = !char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar);
         }
 
+        private void _ShowAddNewApplicationForm()
+        {
+            MaterialForm frm = new frmAddUpdateLocalDrivingLicenseApplication();
+            frm.ShowDialog();
+
+            //refresh
+            frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+        }
+
+        private void _ShowUpdateApplicationForm()
+        {
+            MaterialForm frm = new frmAddUpdateLocalDrivingLicenseApplication((int)dgvLDLApplications.CurrentRow.Cells[0].Value);
+            frm.ShowDialog();
+
+            //refresh
+            frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+        }
+
+        private void _ShowApplicationDetailsForm()
+        {
+            MaterialForm frm = new frmLocalDrivingLicenseApplicationInfo((int)dgvLDLApplications.CurrentRow.Cells[0].Value);
+            frm.ShowDialog();
+
+            //refresh
+            frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+        }
+
+        private void _CancelApplication()
+        {
+            if (MaterialMessageBox.Show($"Are you sure do want to cancel this application?", "Confirm Cancellation",
+                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
+                return;
+
+            int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
+
+            clsLocalDrivingLicenseApplication LocalDrivingLicenseApplication =
+                clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(LocalDrivingLicenseApplicationID);
+
+            if (LocalDrivingLicenseApplication != null)
+            {
+                if (LocalDrivingLicenseApplication.Cancel())
+                {
+                    MaterialMessageBox.Show($"Application Cancelled Successfully.", "Cancelled",
+                            MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                    frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+                }
+                else
+                {
+                    MaterialMessageBox.Show("Could not cancel applicatoin.", "Error",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                }
+            }
+        }
+
+        private void _DeleteApplication()
+        {
+            if (MaterialMessageBox.Show($"Are you sure do want to delete this application?", "Confirm Deletion",
+                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
+                return;
+
+            int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
+
+            clsLocalDrivingLicenseApplication LocalDrivingLicenseApplication =
+                clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(LocalDrivingLicenseApplicationID);
+
+            if (LocalDrivingLicenseApplication != null)
+            {
+                if (LocalDrivingLicenseApplication.Delete())
+                {
+                    MaterialMessageBox.Show($"Application Deleted Successfully.", "Deleted",
+                            MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                    //refresh the form again.
+                    frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+                }
+                else
+                {
+                    MaterialMessageBox.Show("Could not delete applicatoin, other data depends on it.", "Error",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                }
+            }
+        }
+
+        private void btnAddNewApplication_Click(object sender, EventArgs e)
+        {
+            _ShowAddNewApplicationForm();
+        }
+
+        private void btnShowApplicationDetails_Click(object sender, EventArgs e)
+        {
+            _ShowApplicationDetailsForm();
+        }
+
+        private void btnCancelApplication_Click(object sender, EventArgs e)
+        {
+            _CancelApplication();
+        }
+
+        private void btnEditApplication_Click(object sender, EventArgs e)
+        {
+            _ShowUpdateApplicationForm();
+        }
+
+        private void btnDeleteApplication_Click(object sender, EventArgs e)
+        {
+            _DeleteApplication();
+        }
+
+        private void tsmiShowApplicationDetails_Click(object sender, EventArgs e)
+        {
+            _ShowApplicationDetailsForm();
+        }
+
+        private void tsmiEditApplication_Click(object sender, EventArgs e)
+        {
+            _ShowUpdateApplicationForm();
+        }
+
+        private void tsmiDeleteApplication_Click(object sender, EventArgs e)
+        {
+            _DeleteApplication();
+        }
+
+        private void tsmiCancelApplication_Click(object sender, EventArgs e)
+        {
+            _CancelApplication();
+        }
+
+        private void AddNewApplication_Click(object sender, EventArgs e)
+        {
+            _ShowAddNewApplicationForm();
+        }
     }
 }
