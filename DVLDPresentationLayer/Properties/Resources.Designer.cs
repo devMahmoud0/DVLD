@@ -83,6 +83,16 @@ namespace DVLD.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap AddAppointment {
+            get {
+                object obj = ResourceManager.GetObject("AddAppointment", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap background {
             get {
                 object obj = ResourceManager.GetObject("background", resourceCulture);
@@ -376,6 +386,16 @@ namespace DVLD.Properties {
         internal static System.Drawing.Bitmap Street {
             get {
                 object obj = ResourceManager.GetObject("Street", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap TakeTest {
+            get {
+                object obj = ResourceManager.GetObject("TakeTest", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
