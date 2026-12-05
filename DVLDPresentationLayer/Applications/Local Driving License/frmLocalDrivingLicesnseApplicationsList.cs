@@ -284,5 +284,53 @@ namespace DVLD.Applications.Local_Driving_License
         {
             this.Close();
         }
+
+        private void cmsLDLApplications_Opening(object sender, CancelEventArgs e)
+        {
+            int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
+            clsLocalDrivingLicenseApplication LocalDrivingLicenseApplication =
+                    clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(LocalDrivingLicenseApplicationID);
+
+            int TotalPassedTests = (int)dgvLDLApplications.CurrentRow.Cells[5].Value;
+
+            bool LicenseExists = LocalDrivingLicenseApplication.IsLicenseIssued();
+
+            // Enabled only if person passed all tests and Does not have license. 
+            tsmiIssueDrivingLicenseFirstTime.Enabled = (TotalPassedTests == 3) && !LicenseExists;
+
+            tsmiShowLicense.Enabled = LicenseExists;
+            tsmiEditApplication.Enabled = !LicenseExists && (LocalDrivingLicenseApplication.ApplicationStatus == clsApplication.enApplicationStatus.New);
+            tsmiScheduleTests.Enabled = !LicenseExists;
+
+            // Enable/Disable Cancel Menue Item
+            // We only cancel the applications with status = new.
+            tsmiCancelApplication.Enabled = (LocalDrivingLicenseApplication.ApplicationStatus == clsApplication.enApplicationStatus.New);
+
+            // Enable/Disable Delete Menue Item
+            // We only allow delete incase the application status is new not complete or Cancelled.
+            tsmiDeleteApplication.Enabled =
+                (LocalDrivingLicenseApplication.ApplicationStatus == clsApplication.enApplicationStatus.New);
+
+
+            // Enable Disable Schedule menue and it's sub menue
+            bool PassedVisionTest = LocalDrivingLicenseApplication.DoesPassTestType(clsTestType.enTestType.VisionTest);
+            bool PassedWrittenTest = LocalDrivingLicenseApplication.DoesPassTestType(clsTestType.enTestType.WrittenTest);
+            bool PassedStreetTest = LocalDrivingLicenseApplication.DoesPassTestType(clsTestType.enTestType.StreetTest);
+
+            tsmiScheduleTests.Enabled = (!PassedVisionTest || !PassedWrittenTest || !PassedStreetTest) && (LocalDrivingLicenseApplication.ApplicationStatus == clsApplication.enApplicationStatus.New);
+
+            if (tsmiScheduleTests.Enabled)
+            {
+                //To Allow Schdule vision test, Person must not passed the same test before.
+                tsmiScheduleVisionTest.Enabled = !PassedVisionTest;
+
+                //To Allow Schdule written test, Person must pass the vision test and must not passed the same test before.
+                tsmiScheduleWrittenTest.Enabled = PassedVisionTest && !PassedWrittenTest;
+
+                //To Allow Schdule steet test, Person must pass the vision * written tests, and must not passed the same test before.
+                tsmiScheduleStreetTest.Enabled = PassedVisionTest && PassedWrittenTest && !PassedStreetTest;
+            }
+        }
+
     }
 }
