@@ -45,7 +45,7 @@ namespace DVLD.Tests
             else
                 btnSave.Enabled = true;
 
-            int _TestID = ctrlScheduledTest1.TestID;
+            _TestID = ctrlScheduledTest1.TestID;
 
             if (_TestID != -1)
             {
