@@ -1,4 +1,5 @@
-﻿using DVLDBusinessLayer;
+﻿using DVLD.Tests;
+using DVLDBusinessLayer;
 using Microsoft.VisualBasic.ApplicationServices;
 using ReaLTaiizor.Colors;
 using ReaLTaiizor.Controls;
@@ -251,6 +252,37 @@ namespace DVLD.Applications.Local_Driving_License
         private void AddNewApplication_Click(object sender, EventArgs e)
         {
             _ShowAddNewApplicationForm();
+        }
+
+        private void _ScheduleTest(clsTestType.enTestType TestType)
+        {
+
+            int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
+            frmTestAppointmentsList frm = new frmTestAppointmentsList(LocalDrivingLicenseApplicationID, TestType);
+            frm.ShowDialog();
+            //refresh
+            frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+
+        }
+
+        private void tsmiScheduleVisionTest_Click(object sender, EventArgs e)
+        {
+            _ScheduleTest(clsTestType.enTestType.VisionTest);
+        }
+
+        private void tsmiScheduleWrittenTest_Click(object sender, EventArgs e)
+        {
+            _ScheduleTest(clsTestType.enTestType.WrittenTest);
+        }
+
+        private void tsmiScheduleStreetTest_Click(object sender, EventArgs e)
+        {
+            _ScheduleTest(clsTestType.enTestType.StreetTest);
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }
