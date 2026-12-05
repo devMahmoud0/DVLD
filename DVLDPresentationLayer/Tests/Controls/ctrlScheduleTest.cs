@@ -4,7 +4,6 @@ using ReaLTaiizor.Colors;
 using ReaLTaiizor.Controls;
 using ReaLTaiizor.Extension;
 using ReaLTaiizor.Forms;
-using ReaLTaiizor.Forms;
 using ReaLTaiizor.Manager;
 using System;
 using System.Collections.Generic;
@@ -100,7 +99,7 @@ namespace DVLD.Tests.Controls
                 return false;
             }
 
-            lblFees.Text = _TestAppointment.PaidFees.ToString();
+            lblFees.Text = clsTestType.Find(_TestTypeID).Fees.ToString();
 
             //we compare the current date with the appointment date to set the min date.
             if (DateTime.Compare(DateTime.Now, _TestAppointment.AppointmentDate) < 0)
@@ -132,7 +131,7 @@ namespace DVLD.Tests.Controls
             if (_TestAppointment.IsLocked)
             {
                 lblUserMessage.Visible = true;
-                lblUserMessage.Text = "Person already sat for the test, appointment loacked.";
+                lblUserMessage.Text = "Person already sat for the test; appointment locked.";
                 dtDate.Enabled = false;
                 btnSave.Enabled = false;
                 return false;
@@ -289,7 +288,6 @@ namespace DVLD.Tests.Controls
                 lblRTestAppID.Text = "N/A";
                 _TestAppointment = new clsTestAppointment();
             }
-
             else
             {
                 if (!_LoadTestAppointmentData())
@@ -318,8 +316,16 @@ namespace DVLD.Tests.Controls
             _TestAppointment.TestTypeID = _TestTypeID;
             _TestAppointment.LocalDrivingLicenseApplicationID = _LocalDrivingLicenseApplication.LocalDrivingLicenseApplicationID;
             _TestAppointment.AppointmentDate = dtDate.Value;
-            _TestAppointment.PaidFees = Convert.ToSingle(lblFees.Text);
             _TestAppointment.CreatedByUserID = clsGlobal.CurrentUser.UserID;
+
+            if (_LocalDrivingLicenseApplication.TotalTrialsPerTest(_TestAppointment.TestTypeID) > 0)
+            {
+                _TestAppointment.PaidFees = Convert.ToSingle(lblTotalFees.Text);
+            }
+            else
+            {
+                _TestAppointment.PaidFees = Convert.ToSingle(lblFees.Text);
+            }
 
             if (_TestAppointment.Save())
             {

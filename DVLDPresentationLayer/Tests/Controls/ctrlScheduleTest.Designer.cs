@@ -29,6 +29,10 @@
         private void InitializeComponent()
         {
             this.gbScheduleTest = new ReaLTaiizor.Controls.ThunderGroupBox();
+            this.lblUserMessage = new System.Windows.Forms.Label();
+            this.lblTestType = new System.Windows.Forms.Label();
+            this.pbTestType = new System.Windows.Forms.PictureBox();
+            this.dtDate = new ReaLTaiizor.Controls.PoisonDateTime();
             this.lblFees = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.label55 = new System.Windows.Forms.Label();
@@ -41,20 +45,16 @@
             this.lblDLApplicationID = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.gbRetakeTestInfo = new ReaLTaiizor.Controls.ThunderGroupBox();
-            this.label11 = new System.Windows.Forms.Label();
             this.lblTotalFees = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
             this.lblRTestAppID = new System.Windows.Forms.Label();
             this.label14 = new System.Windows.Forms.Label();
             this.lblRAppFees = new System.Windows.Forms.Label();
             this.label16 = new System.Windows.Forms.Label();
-            this.dtDate = new ReaLTaiizor.Controls.PoisonDateTime();
-            this.lblTestType = new System.Windows.Forms.Label();
             this.btnSave = new ReaLTaiizor.Controls.MaterialButton();
-            this.pbTestType = new System.Windows.Forms.PictureBox();
-            this.lblUserMessage = new System.Windows.Forms.Label();
             this.gbScheduleTest.SuspendLayout();
-            this.gbRetakeTestInfo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbTestType)).BeginInit();
+            this.gbRetakeTestInfo.SuspendLayout();
             this.SuspendLayout();
             // 
             // gbScheduleTest
@@ -86,6 +86,51 @@
             this.gbScheduleTest.Size = new System.Drawing.Size(560, 296);
             this.gbScheduleTest.TabIndex = 3;
             this.gbScheduleTest.Text = "Schedule Test";
+            // 
+            // lblUserMessage
+            // 
+            this.lblUserMessage.BackColor = System.Drawing.Color.White;
+            this.lblUserMessage.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUserMessage.ForeColor = System.Drawing.Color.Red;
+            this.lblUserMessage.Location = new System.Drawing.Point(24, 240);
+            this.lblUserMessage.Name = "lblUserMessage";
+            this.lblUserMessage.Size = new System.Drawing.Size(512, 48);
+            this.lblUserMessage.TabIndex = 49;
+            this.lblUserMessage.Text = "Person Already have an active appointment for this test";
+            this.lblUserMessage.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblTestType
+            // 
+            this.lblTestType.BackColor = System.Drawing.Color.White;
+            this.lblTestType.Font = new System.Drawing.Font("Segoe UI Semibold", 13F, System.Drawing.FontStyle.Bold);
+            this.lblTestType.ForeColor = System.Drawing.Color.Black;
+            this.lblTestType.Location = new System.Drawing.Point(376, 40);
+            this.lblTestType.Name = "lblTestType";
+            this.lblTestType.Size = new System.Drawing.Size(160, 21);
+            this.lblTestType.TabIndex = 48;
+            this.lblTestType.Text = "Vision Test";
+            this.lblTestType.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // pbTestType
+            // 
+            this.pbTestType.BackColor = System.Drawing.Color.White;
+            this.pbTestType.Image = global::DVLD.Properties.Resources.vision;
+            this.pbTestType.Location = new System.Drawing.Point(376, 72);
+            this.pbTestType.Name = "pbTestType";
+            this.pbTestType.Size = new System.Drawing.Size(156, 156);
+            this.pbTestType.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbTestType.TabIndex = 47;
+            this.pbTestType.TabStop = false;
+            // 
+            // dtDate
+            // 
+            this.dtDate.FontSize = ReaLTaiizor.Extension.Poison.PoisonDateTimeSize.Medium;
+            this.dtDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtDate.Location = new System.Drawing.Point(128, 174);
+            this.dtDate.MinimumSize = new System.Drawing.Size(0, 29);
+            this.dtDate.Name = "dtDate";
+            this.dtDate.Size = new System.Drawing.Size(160, 29);
+            this.dtDate.TabIndex = 46;
             // 
             // lblFees
             // 
@@ -226,8 +271,8 @@
             this.gbRetakeTestInfo.BodyColorB = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.gbRetakeTestInfo.BodyColorC = System.Drawing.Color.White;
             this.gbRetakeTestInfo.BodyColorD = System.Drawing.Color.White;
-            this.gbRetakeTestInfo.Controls.Add(this.label11);
             this.gbRetakeTestInfo.Controls.Add(this.lblTotalFees);
+            this.gbRetakeTestInfo.Controls.Add(this.label12);
             this.gbRetakeTestInfo.Controls.Add(this.lblRTestAppID);
             this.gbRetakeTestInfo.Controls.Add(this.label14);
             this.gbRetakeTestInfo.Controls.Add(this.lblRAppFees);
@@ -240,29 +285,29 @@
             this.gbRetakeTestInfo.TabIndex = 12;
             this.gbRetakeTestInfo.Text = "Retake Test Info";
             // 
-            // label11
-            // 
-            this.label11.AutoSize = true;
-            this.label11.BackColor = System.Drawing.Color.White;
-            this.label11.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.ForeColor = System.Drawing.Color.Black;
-            this.label11.Location = new System.Drawing.Point(128, 112);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(38, 21);
-            this.label11.TabIndex = 5;
-            this.label11.Text = "N/A";
-            // 
             // lblTotalFees
             // 
             this.lblTotalFees.AutoSize = true;
             this.lblTotalFees.BackColor = System.Drawing.Color.White;
-            this.lblTotalFees.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotalFees.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotalFees.ForeColor = System.Drawing.Color.Black;
-            this.lblTotalFees.Location = new System.Drawing.Point(34, 112);
+            this.lblTotalFees.Location = new System.Drawing.Point(128, 112);
             this.lblTotalFees.Name = "lblTotalFees";
-            this.lblTotalFees.Size = new System.Drawing.Size(86, 21);
-            this.lblTotalFees.TabIndex = 4;
-            this.lblTotalFees.Text = "Total Fees:";
+            this.lblTotalFees.Size = new System.Drawing.Size(38, 21);
+            this.lblTotalFees.TabIndex = 5;
+            this.lblTotalFees.Text = "N/A";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.BackColor = System.Drawing.Color.White;
+            this.label12.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label12.ForeColor = System.Drawing.Color.Black;
+            this.label12.Location = new System.Drawing.Point(34, 112);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(86, 21);
+            this.label12.TabIndex = 4;
+            this.label12.Text = "Total Fees:";
             // 
             // lblRTestAppID
             // 
@@ -312,28 +357,6 @@
             this.label16.TabIndex = 0;
             this.label16.Text = "R.App.Fees:";
             // 
-            // dtDate
-            // 
-            this.dtDate.FontSize = ReaLTaiizor.Extension.Poison.PoisonDateTimeSize.Medium;
-            this.dtDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtDate.Location = new System.Drawing.Point(128, 174);
-            this.dtDate.MinimumSize = new System.Drawing.Size(0, 29);
-            this.dtDate.Name = "dtDate";
-            this.dtDate.Size = new System.Drawing.Size(160, 29);
-            this.dtDate.TabIndex = 46;
-            // 
-            // lblTestType
-            // 
-            this.lblTestType.BackColor = System.Drawing.Color.White;
-            this.lblTestType.Font = new System.Drawing.Font("Segoe UI Semibold", 13F, System.Drawing.FontStyle.Bold);
-            this.lblTestType.ForeColor = System.Drawing.Color.Black;
-            this.lblTestType.Location = new System.Drawing.Point(376, 40);
-            this.lblTestType.Name = "lblTestType";
-            this.lblTestType.Size = new System.Drawing.Size(160, 21);
-            this.lblTestType.TabIndex = 48;
-            this.lblTestType.Text = "Vision Test";
-            this.lblTestType.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
             // btnSave
             // 
             this.btnSave.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -358,29 +381,6 @@
             this.btnSave.UseVisualStyleBackColor = true;
             this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
             // 
-            // pbTestType
-            // 
-            this.pbTestType.BackColor = System.Drawing.Color.White;
-            this.pbTestType.Image = global::DVLD.Properties.Resources.vision;
-            this.pbTestType.Location = new System.Drawing.Point(376, 72);
-            this.pbTestType.Name = "pbTestType";
-            this.pbTestType.Size = new System.Drawing.Size(156, 156);
-            this.pbTestType.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbTestType.TabIndex = 47;
-            this.pbTestType.TabStop = false;
-            // 
-            // lblUserMessage
-            // 
-            this.lblUserMessage.BackColor = System.Drawing.Color.White;
-            this.lblUserMessage.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUserMessage.ForeColor = System.Drawing.Color.Red;
-            this.lblUserMessage.Location = new System.Drawing.Point(24, 240);
-            this.lblUserMessage.Name = "lblUserMessage";
-            this.lblUserMessage.Size = new System.Drawing.Size(512, 48);
-            this.lblUserMessage.TabIndex = 49;
-            this.lblUserMessage.Text = "Person Already have an active appointment for this test";
-            this.lblUserMessage.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
             // ctrlScheduleTest
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -392,9 +392,9 @@
             this.Size = new System.Drawing.Size(560, 571);
             this.gbScheduleTest.ResumeLayout(false);
             this.gbScheduleTest.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbTestType)).EndInit();
             this.gbRetakeTestInfo.ResumeLayout(false);
             this.gbRetakeTestInfo.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbTestType)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -414,8 +414,8 @@
         private System.Windows.Forms.Label lblDLApplicationID;
         private System.Windows.Forms.Label label1;
         private ReaLTaiizor.Controls.ThunderGroupBox gbRetakeTestInfo;
-        private System.Windows.Forms.Label label11;
         private System.Windows.Forms.Label lblTotalFees;
+        private System.Windows.Forms.Label label12;
         private System.Windows.Forms.Label lblRTestAppID;
         private System.Windows.Forms.Label label14;
         private System.Windows.Forms.Label lblRAppFees;
