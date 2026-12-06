@@ -152,6 +152,11 @@ namespace DVLD.Applications.Local_Driving_License
             clsLocalDrivingLicenseApplication LocalDrivingLicenseApplication =
                 clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(LocalDrivingLicenseApplicationID);
 
+            if (LocalDrivingLicenseApplication == null)
+            {
+                return;
+            }
+
             bool IsApplicationStatusNew = (LocalDrivingLicenseApplication.ApplicationStatus == clsApplication.enApplicationStatus.New);
 
             if (!IsApplicationStatusNew)
@@ -167,21 +172,18 @@ namespace DVLD.Applications.Local_Driving_License
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
                 return;
 
-            if (LocalDrivingLicenseApplication != null)
+            if (LocalDrivingLicenseApplication.Cancel())
             {
-                if (LocalDrivingLicenseApplication.Cancel())
-                {
-                    MaterialMessageBox.Show($"Application Cancelled Successfully.", "Cancelled",
-                            MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1,
-                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
-                    frmLocalDrivingLicesnseApplicationsList_Load(null, null);
-                }
-                else
-                {
-                    MaterialMessageBox.Show("Could not cancel applicatoin.", "Error",
-                            MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
-                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
-                }
+                MaterialMessageBox.Show($"Application Cancelled Successfully.", "Cancelled",
+                        MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1,
+                        UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+            }
+            else
+            {
+                MaterialMessageBox.Show("Could not cancel application.", "Error",
+                        MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
+                        UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
             }
         }
 
@@ -192,6 +194,11 @@ namespace DVLD.Applications.Local_Driving_License
 
             clsLocalDrivingLicenseApplication LocalDrivingLicenseApplication =
                 clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(LocalDrivingLicenseApplicationID);
+
+            if (LocalDrivingLicenseApplication == null)
+            {
+                return;
+            }
 
             bool IsApplicationStatusNew = (LocalDrivingLicenseApplication.ApplicationStatus == clsApplication.enApplicationStatus.New);
 
@@ -209,22 +216,19 @@ namespace DVLD.Applications.Local_Driving_License
                 return;
 
 
-            if (LocalDrivingLicenseApplication != null)
+            if (LocalDrivingLicenseApplication.Delete())
             {
-                if (LocalDrivingLicenseApplication.Delete())
-                {
-                    MaterialMessageBox.Show($"Application Deleted Successfully.", "Deleted",
-                            MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1,
-                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
-                    //refresh the form again.
-                    frmLocalDrivingLicesnseApplicationsList_Load(null, null);
-                }
-                else
-                {
-                    MaterialMessageBox.Show("Could not delete applicatoin, other data depends on it.", "Error",
-                            MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
-                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
-                }
+                MaterialMessageBox.Show($"Application Deleted Successfully.", "Deleted",
+                        MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1,
+                        UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                //refresh the form again.
+                frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+            }
+            else
+            {
+                MaterialMessageBox.Show("Could not delete application, other data depends on it.", "Error",
+                        MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
+                        UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
             }
         }
 
