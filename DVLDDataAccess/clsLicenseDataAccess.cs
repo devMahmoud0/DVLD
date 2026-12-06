@@ -10,7 +10,7 @@ namespace DVLDDataAccess
 {
     public class clsLicenseDataAccess
     {
-        public static bool GetLicenseInfoByID(int LicenseID, ref int ApplicationID, ref int DriverID, ref int LicenseClass,
+        public static bool GetLicenseInfoByID(int LicenseID, ref int ApplicationID, ref int DriverID, ref int LicenseClassID,
             ref DateTime IssueDate, ref DateTime ExpirationDate, ref string Notes,
             ref float PaidFees, ref bool IsActive, ref byte IssueReason, ref int CreatedByUserID)
         {
@@ -36,7 +36,7 @@ namespace DVLDDataAccess
                     isFound = true;
                     ApplicationID = (int)reader["ApplicationID"];
                     DriverID = (int)reader["DriverID"];
-                    LicenseClass = (int)reader["LicenseClass"];
+                    LicenseClassID = (int)reader["LicenseClassID"];
                     IssueDate = (DateTime)reader["IssueDate"];
                     ExpirationDate = (DateTime)reader["ExpirationDate"];
 
@@ -126,7 +126,7 @@ namespace DVLDDataAccess
 		                   LicenseClasses.ClassName, Licenses.IssueDate, 
 		                   Licenses.ExpirationDate, Licenses.IsActive
                            FROM Licenses INNER JOIN
-                                LicenseClasses ON Licenses.LicenseClass = LicenseClasses.LicenseClassID
+                                LicenseClasses ON Licenses.LicenseClassID = LicenseClasses.LicenseClassID
                             where DriverID=@DriverID
                             Order By IsActive Desc, ExpirationDate Desc";
 
@@ -163,7 +163,7 @@ namespace DVLDDataAccess
 
         }
 
-        public static int AddNewLicense(int ApplicationID, int DriverID, int LicenseClass,
+        public static int AddNewLicense(int ApplicationID, int DriverID, int LicenseClassID,
              DateTime IssueDate, DateTime ExpirationDate, string Notes,
              float PaidFees, bool IsActive, byte IssueReason, int CreatedByUserID)
         {
@@ -175,7 +175,7 @@ namespace DVLDDataAccess
                               INSERT INTO Licenses
                                (ApplicationID,
                                 DriverID,
-                                LicenseClass,
+                                LicenseClassID,
                                 IssueDate,
                                 ExpirationDate,
                                 Notes,
@@ -186,7 +186,7 @@ namespace DVLDDataAccess
                                (
                                @ApplicationID,
                                @DriverID,
-                               @LicenseClass,
+                               @LicenseClassID,
                                @IssueDate,
                                @ExpirationDate,
                                @Notes,
@@ -198,7 +198,7 @@ namespace DVLDDataAccess
             SqlCommand command = new SqlCommand(query, connection);
             command.Parameters.AddWithValue("@ApplicationID", ApplicationID);
             command.Parameters.AddWithValue("@DriverID", DriverID);
-            command.Parameters.AddWithValue("@LicenseClass", LicenseClass);
+            command.Parameters.AddWithValue("@LicenseClassID", LicenseClassID);
             command.Parameters.AddWithValue("@IssueDate", IssueDate);
 
             command.Parameters.AddWithValue("@ExpirationDate", ExpirationDate);
@@ -244,7 +244,7 @@ namespace DVLDDataAccess
 
         }
 
-        public static bool UpdateLicense(int LicenseID, int ApplicationID, int DriverID, int LicenseClass,
+        public static bool UpdateLicense(int LicenseID, int ApplicationID, int DriverID, int LicenseClassID,
              DateTime IssueDate, DateTime ExpirationDate, string Notes,
              float PaidFees, bool IsActive, byte IssueReason, int CreatedByUserID)
         {
@@ -254,7 +254,7 @@ namespace DVLDDataAccess
 
             string query = @"UPDATE Licenses
                            SET ApplicationID=@ApplicationID, DriverID = @DriverID,
-                              LicenseClass = @LicenseClass,
+                              LicenseClassID = @LicenseClassID,
                               IssueDate = @IssueDate,
                               ExpirationDate = @ExpirationDate,
                               Notes = @Notes,
@@ -268,7 +268,7 @@ namespace DVLDDataAccess
             command.Parameters.AddWithValue("@LicenseID", LicenseID);
             command.Parameters.AddWithValue("@ApplicationID", ApplicationID);
             command.Parameters.AddWithValue("@DriverID", DriverID);
-            command.Parameters.AddWithValue("@LicenseClass", LicenseClass);
+            command.Parameters.AddWithValue("@LicenseClassID", LicenseClassID);
             command.Parameters.AddWithValue("@IssueDate", IssueDate);
             command.Parameters.AddWithValue("@ExpirationDate", ExpirationDate);
 
@@ -313,14 +313,14 @@ namespace DVLDDataAccess
                                                      Drivers ON Licenses.DriverID = Drivers.DriverID
                             WHERE  
                              
-                             Licenses.LicenseClass = @LicenseClass 
+                             Licenses.LicenseClassID = @LicenseClassID 
                               AND Drivers.PersonID = @PersonID
-                              And IsActive=1;";
+                              And IsActive = 1;";
 
             SqlCommand command = new SqlCommand(query, connection);
 
             command.Parameters.AddWithValue("@PersonID", PersonID);
-            command.Parameters.AddWithValue("@LicenseClass", LicenseClassID);
+            command.Parameters.AddWithValue("@LicenseClassID", LicenseClassID);
 
             try
             {

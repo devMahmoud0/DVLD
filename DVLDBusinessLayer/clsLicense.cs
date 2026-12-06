@@ -20,7 +20,7 @@ namespace DVLDBusinessLayer
         public int ApplicationID { set; get; }
         public int DriverID { set; get; }
         public int LicenseClass { set; get; }
-        public clsLicenseClass LicenseClassIfo;
+        public clsLicenseClass LicenseClassInfo;
         public DateTime IssueDate { set; get; }
         public DateTime ExpirationDate { set; get; }
         public string Notes { set; get; }
@@ -74,7 +74,7 @@ namespace DVLDBusinessLayer
             this.IssueReason = IssueReason;
             this.CreatedByUserID = CreatedByUserID;
             this.DriverInfo = clsDriver.FindByDriverID(this.DriverID);
-            this.LicenseClassIfo = clsLicenseClass.Find(this.LicenseClass);
+            this.LicenseClassInfo = clsLicenseClass.Find(this.LicenseClass);
             this.DetainedInfo = clsDetainedLicense.FindByLicenseID(this.LicenseID);
 
             Mode = enMode.Update;
@@ -249,11 +249,11 @@ namespace DVLDBusinessLayer
             NewLicense.LicenseClass = this.LicenseClass;
             NewLicense.IssueDate = DateTime.Now;
 
-            int DefaultValidityLength = this.LicenseClassIfo.DefaultValidityLength;
+            int DefaultValidityLength = this.LicenseClassInfo.DefaultValidityLength;
 
             NewLicense.ExpirationDate = DateTime.Now.AddYears(DefaultValidityLength);
             NewLicense.Notes = Notes;
-            NewLicense.PaidFees = this.LicenseClassIfo.ClassFees;
+            NewLicense.PaidFees = this.LicenseClassInfo.ClassFees;
             NewLicense.IsActive = true;
             NewLicense.IssueReason = clsLicense.enIssueReason.Renew;
             NewLicense.CreatedByUserID = CreatedByUserID;
