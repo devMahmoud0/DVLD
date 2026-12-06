@@ -54,7 +54,9 @@ namespace DVLD.People.Controls
             set
             {
                 _FilterEnabled = value;
-                cbFilterBy.Enabled = _FilterEnabled;
+                gbFilter.Enabled = _FilterEnabled;
+                //cbFilterBy.Enabled = _FilterEnabled;
+                //mtxtSearch.Enabled = _FilterEnabled;
             }
         }
 

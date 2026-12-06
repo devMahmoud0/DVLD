@@ -28,35 +28,35 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.thunderGroupBox1 = new ReaLTaiizor.Controls.ThunderGroupBox();
+            this.gbFilter = new ReaLTaiizor.Controls.ThunderGroupBox();
             this.btnAddNewPerson = new ReaLTaiizor.Controls.MaterialButton();
             this.btnFind = new ReaLTaiizor.Controls.MaterialButton();
             this.mtxtSearch = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
             this.cbFilterBy = new ReaLTaiizor.Controls.MaterialComboBox();
             this.label1 = new System.Windows.Forms.Label();
             this.ctrlPersonCard1 = new DVLD.Controls.ctrlPersonCard();
-            this.thunderGroupBox1.SuspendLayout();
+            this.gbFilter.SuspendLayout();
             this.SuspendLayout();
             // 
-            // thunderGroupBox1
+            // gbFilter
             // 
-            this.thunderGroupBox1.BackColor = System.Drawing.Color.Transparent;
-            this.thunderGroupBox1.BodyColorA = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            this.thunderGroupBox1.BodyColorB = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            this.thunderGroupBox1.BodyColorC = System.Drawing.Color.White;
-            this.thunderGroupBox1.BodyColorD = System.Drawing.Color.White;
-            this.thunderGroupBox1.Controls.Add(this.btnAddNewPerson);
-            this.thunderGroupBox1.Controls.Add(this.btnFind);
-            this.thunderGroupBox1.Controls.Add(this.mtxtSearch);
-            this.thunderGroupBox1.Controls.Add(this.cbFilterBy);
-            this.thunderGroupBox1.Controls.Add(this.label1);
-            this.thunderGroupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.thunderGroupBox1.ForeColor = System.Drawing.SystemColors.Control;
-            this.thunderGroupBox1.Location = new System.Drawing.Point(0, 0);
-            this.thunderGroupBox1.Name = "thunderGroupBox1";
-            this.thunderGroupBox1.Size = new System.Drawing.Size(848, 104);
-            this.thunderGroupBox1.TabIndex = 3;
-            this.thunderGroupBox1.Text = "Filter";
+            this.gbFilter.BackColor = System.Drawing.Color.Transparent;
+            this.gbFilter.BodyColorA = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.gbFilter.BodyColorB = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.gbFilter.BodyColorC = System.Drawing.Color.White;
+            this.gbFilter.BodyColorD = System.Drawing.Color.White;
+            this.gbFilter.Controls.Add(this.btnAddNewPerson);
+            this.gbFilter.Controls.Add(this.btnFind);
+            this.gbFilter.Controls.Add(this.mtxtSearch);
+            this.gbFilter.Controls.Add(this.cbFilterBy);
+            this.gbFilter.Controls.Add(this.label1);
+            this.gbFilter.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.gbFilter.ForeColor = System.Drawing.SystemColors.Control;
+            this.gbFilter.Location = new System.Drawing.Point(0, 0);
+            this.gbFilter.Name = "gbFilter";
+            this.gbFilter.Size = new System.Drawing.Size(848, 104);
+            this.gbFilter.TabIndex = 3;
+            this.gbFilter.Text = "Filter";
             // 
             // btnAddNewPerson
             // 
@@ -138,8 +138,7 @@
             this.mtxtSearch.SelectionLength = 0;
             this.mtxtSearch.SelectionStart = 0;
             this.mtxtSearch.ShortcutsEnabled = true;
-            this.mtxtSearch.ShowAssistiveText = true;
-            this.mtxtSearch.Size = new System.Drawing.Size(202, 52);
+            this.mtxtSearch.Size = new System.Drawing.Size(202, 36);
             this.mtxtSearch.SkipLiterals = true;
             this.mtxtSearch.TabIndex = 9;
             this.mtxtSearch.TabStop = false;
@@ -200,13 +199,13 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.thunderGroupBox1);
+            this.Controls.Add(this.gbFilter);
             this.Controls.Add(this.ctrlPersonCard1);
             this.Name = "ctrlPersonCardWithFilter";
             this.Size = new System.Drawing.Size(847, 376);
             this.Load += new System.EventHandler(this.ctrlPersonCardWithFilter_Load);
-            this.thunderGroupBox1.ResumeLayout(false);
-            this.thunderGroupBox1.PerformLayout();
+            this.gbFilter.ResumeLayout(false);
+            this.gbFilter.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -214,7 +213,7 @@
         #endregion
 
         private DVLD.Controls.ctrlPersonCard ctrlPersonCard1;
-        private ReaLTaiizor.Controls.ThunderGroupBox thunderGroupBox1;
+        private ReaLTaiizor.Controls.ThunderGroupBox gbFilter;
         private System.Windows.Forms.Label label1;
         private ReaLTaiizor.Controls.MaterialMaskedTextBox mtxtSearch;
         private ReaLTaiizor.Controls.MaterialComboBox cbFilterBy;
