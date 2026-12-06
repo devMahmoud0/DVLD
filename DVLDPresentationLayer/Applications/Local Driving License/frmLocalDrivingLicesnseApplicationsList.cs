@@ -1,4 +1,5 @@
-﻿using DVLD.Tests;
+﻿using DVLD.Licenses.Local_Licenses;
+using DVLD.Tests;
 using DVLDBusinessLayer;
 using Microsoft.VisualBasic.ApplicationServices;
 using ReaLTaiizor.Colors;
@@ -332,5 +333,34 @@ namespace DVLD.Applications.Local_Driving_License
             }
         }
 
+        private void tsmiIssueDrivingLicenseFirstTime_Click(object sender, EventArgs e)
+        {
+            int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
+            frmIssueDriverLicenseFirstTime frm = new frmIssueDriverLicenseFirstTime(LocalDrivingLicenseApplicationID);
+            frm.ShowDialog();
+            //refresh
+            frmLocalDrivingLicesnseApplicationsList_Load(null, null);
+        }
+
+        private void tsmiShowLicense_Click(object sender, EventArgs e)
+        {
+            int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
+
+            int LicenseID = clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(
+               LocalDrivingLicenseApplicationID).GetActiveLicenseID();
+
+            if (LicenseID != -1)
+            {
+                frmShowLicenseInfo frm = new frmShowLicenseInfo(LicenseID);
+                frm.ShowDialog();
+            }
+            else
+            {
+                MaterialMessageBox.Show("No License Found", "No License",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                return;
+            }
+        }
     }
 }
