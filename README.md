@@ -30,10 +30,13 @@ A desktop application for managing driving license services: from registering pe
 | User Menu (Avatar Dropdown) | Quick access to account settings and sign out | ✅ Done |
 | Application Types | View the list of application types and update a type's title and fees | ✅ Done |
 | Test Types | View the list of test types and update a type's title, description, and fees | ✅ Done |
-| Applications (other screens) | Driving license services, manage applications, detain licenses | 🚧 Menu UI only (screens not built yet) |
+| Local Driving License Applications | List, filter, add, show details, cancel, edit, and delete applications | ✅ Done |
+| Test Appointments | Schedule Vision, Written, and Street tests in order, and record test results | ✅ Done |
+| Issue License (First Time) | Issue a local driving license after passing all tests | ✅ Done |
+| License Info & History | Show license info and view a person's local and international license history | ✅ Done |
+| Applications (other screens) | Manage applications, remaining driving license services, detain licenses | 🚧 Menu UI only (screens not built yet) |
 | Drivers | Manage drivers and their license history | ⬜ Not started |
-| Test Appointments | Schedule and retake tests | ⬜ Not started |
-| Licenses | Issue, renew, replace (lost/damaged), international license | ⬜ Not started |
+| Licenses (other services) | Renew, replace (lost/damaged), international license | ⬜ Not started |
 | Detain / Release License | Detain and release licenses with fines | ⬜ Not started |
 
 **Legend:** ✅ Done · 🚧 In progress · ⬜ Not started
@@ -42,7 +45,28 @@ A desktop application for managing driving license services: from registering pe
 
 ## 📈 Progress
 
-### Latest Update – 2026-11-30
+### Latest Update
+
+**Completed:**
+- **Local Driving License Applications**
+  - View the list of applications (class, applicant, date, passed tests, status) with a record counter.
+  - Filter the list.
+  - Add a new application through a two-step form (select/find or add a person → application info: license class, fees, created by).
+  - Show application details, cancel, edit, and delete an application.
+- **Test Appointments** (Vision, Written, and Street tests)
+  - Schedule appointments for each test, with the date and fees shown.
+  - A test cannot be scheduled until the previous test is passed.
+  - Appointments list per test with add, edit, and take test.
+  - Take Test screen to record the result (pass/fail) with notes.
+- **Issue License (First Time):** once all tests are passed, a local driving license can be issued for the application.
+- **Show License Info:** displays full license details (class, issue/expiration dates, issue reason, active/detained status, driver ID, and more).
+- **Person License History:** view all licenses of a person, in separate local and international tabs, to track the history of issued licenses.
+
+**In progress / next:**
+- Remaining Applications section screens (Manage Applications, Detain Licenses, and other driving license services).
+- Drivers section.
+
+### Update 2
 
 **Completed:**
 - **Manage Application Types**
@@ -52,7 +76,7 @@ A desktop application for managing driving license services: from registering pe
   - View the list of test types (ID, title, description, fees) with a record counter.
   - **Update Test Type:** edit the title, description, and fees of the selected type.
 
-### Previous Update – 2026-11-29
+### Update 1
 
 **Completed:**
 - **Login screen** for system users, with a "Remember me" option.
@@ -74,16 +98,13 @@ A desktop application for managing driving license services: from registering pe
   - **Sign Out:** logs out of the system.
 - **User Menu (Avatar Dropdown):** clicking the current user's picture (top-right) shows a small card with the user's image, name, and username, plus shortcuts to **Account Settings** and **Sign Out**.
 
-**In progress / next:**
-- Remaining Applications section screens (Driving License Services, Manage Applications, Detain Licenses).
-- Drivers section.
-
 ### Changelog
 
-| Date | Update |
-|------|--------|
-| 2026-11-30 | Added Manage Application Types, Update Application Type, Manage Test Types, and Update Test Type |
-| 2026-11-29 | Added Login, Main screen, Manage People, Manage Users, Account Settings, and User Menu |
+| Update | Changes |
+|--------|---------|
+| Latest Update | Added Local Driving License Applications, Test Appointments, Issue License (First Time), Show License Info, and Person License History |
+| Update 2 | Added Manage Application Types, Update Application Type, Manage Test Types, and Update Test Type |
+| Update 1 | Added Login, Main screen, Manage People, Manage Users, Account Settings, and User Menu |
 
 ---
 
@@ -126,15 +147,39 @@ A desktop application for managing driving license services: from registering pe
 |---|---|
 | ![Manage Test Types](screenshots/ManageTestTypes.PNG) | ![Update Test Type](screenshots/UpdateTestType.PNG) |
 
+### Local Driving License Applications
+![Local Driving License Applications](screenshots/LocalDrivingLicenseApplications.PNG)
+
+| New Application (Personal Info) | New Application (Application Info) |
+|---|---|
+| ![Add New Driving License Application](screenshots/AddNewDrivingLicenseApplication.PNG) | ![Add New Driving License Application 2](screenshots/AddNewDrivingLicenseApplication2.PNG) |
+
+| Update Application | Application Details |
+|---|---|
+| ![Update Driving License Application](screenshots/UpdateDrivingLicenseApplication.PNG) | ![Local Driving License Application Info](screenshots/LocalDrivingLicenseApplicationsInfo.PNG) |
+
+### Test Appointments
+| Vision Test Appointments | Schedule Test | Take Test |
+|---|---|---|
+| ![Vision Test Appointment](screenshots/VisionTestAppointment.PNG) | ![Schedule Test](screenshots/ScheduleTest.PNG) | ![Take Test](screenshots/TakeTest.PNG) |
+
+### Licenses
+| Issue License (First Time) | Show License Info |
+|---|---|
+| ![Issue Driver License First Time](screenshots/IssueDriverLicenseFirstTime.PNG) | ![Show License Info](screenshots/ShowLicenseInfo.PNG) |
+
+### Person License History
+![Person License History](screenshots/PersonLicenseHistory.PNG)
+
 ---
 
 ## 📁 Project Structure
 
 ```
 DVLD/
-├── DVLD_Presentation/     # Windows Forms UI
-├── DVLD_Business/         # Business logic layer
-├── DVLD_DataAccess/       # Database access layer
+├── DVLDBusinessLayer/         # Business logic layer
+├── DVLDDataAccess/       # Database access layer
+├── DVLDPresentationLayer/     # Windows Forms UI
 ├── Database/              # SQL scripts / backup
 └── screenshots/           # README images
 ```
@@ -170,10 +215,12 @@ DVLD/
 - [x] Account settings
 - [x] Application types
 - [x] Test types
-- [ ] Applications (license services)
+- [x] Local driving license applications
+- [x] Tests and appointments
+- [x] Issue first-time license and license history
+- [ ] Other license services (renew, replace, international)
+- [ ] Detain / release licenses
 - [ ] Drivers
-- [ ] Tests and appointments
-- [ ] Licenses (issue, renew, replace, detain/release)
 - [ ] Reports and improved validation
 
 ---
