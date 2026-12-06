@@ -14,6 +14,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using static System.Net.Mime.MediaTypeNames;
+using DVLD.Licenses.Local_Licenses;
 
 namespace DVLD.Applications.Local_Driving_License.Controls
 {
@@ -91,10 +92,10 @@ namespace DVLD.Applications.Local_Driving_License.Controls
 
         }
 
-        //private void lblShowLicenseInfo_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
-        //{
-        //    frmShowLicenseInfo frm = new frmShowLicenseInfo(_LocalDrivingLicenseApplication.GetActiveLicenseID());
-        //    frm.ShowDialog();
-        //}
+        private void lblShowLicenseInfo_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            frmShowLicenseInfo frm = new frmShowLicenseInfo(_LocalDrivingLicenseApplication.GetActiveLicenseID());
+            frm.ShowDialog();
+        }
     }
 }

@@ -29,13 +29,13 @@
         private void InitializeComponent()
         {
             this.thunderGroupBox1 = new ReaLTaiizor.Controls.ThunderGroupBox();
+            this.lblPassedTests = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.lblShowLicenseInfo = new ReaLTaiizor.Controls.DungeonLinkLabel();
             this.lblAppliedForLicense = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.lblApplicationID = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.lblShowLicenseInfo = new ReaLTaiizor.Controls.DungeonLinkLabel();
-            this.lblPassedTests = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
             this.ctrlApplicationBasicInfo1 = new DVLD.Applications.Controls.ctrlApplicationBasicInfo();
             this.thunderGroupBox1.SuspendLayout();
             this.SuspendLayout();
@@ -61,6 +61,47 @@
             this.thunderGroupBox1.Size = new System.Drawing.Size(848, 128);
             this.thunderGroupBox1.TabIndex = 3;
             this.thunderGroupBox1.Text = "D. L. Application Info";
+            // 
+            // lblPassedTests
+            // 
+            this.lblPassedTests.AutoSize = true;
+            this.lblPassedTests.BackColor = System.Drawing.Color.White;
+            this.lblPassedTests.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPassedTests.ForeColor = System.Drawing.Color.Black;
+            this.lblPassedTests.Location = new System.Drawing.Point(512, 80);
+            this.lblPassedTests.Name = "lblPassedTests";
+            this.lblPassedTests.Size = new System.Drawing.Size(38, 21);
+            this.lblPassedTests.TabIndex = 23;
+            this.lblPassedTests.Text = "N/A";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.BackColor = System.Drawing.Color.White;
+            this.label5.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.Black;
+            this.label5.Location = new System.Drawing.Point(344, 80);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(104, 21);
+            this.label5.TabIndex = 22;
+            this.label5.Text = "Passed Tests:";
+            // 
+            // lblShowLicenseInfo
+            // 
+            this.lblShowLicenseInfo.ActiveLinkColor = System.Drawing.SystemColors.MenuHighlight;
+            this.lblShowLicenseInfo.AutoSize = true;
+            this.lblShowLicenseInfo.BackColor = System.Drawing.Color.White;
+            this.lblShowLicenseInfo.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.lblShowLicenseInfo.LinkBehavior = System.Windows.Forms.LinkBehavior.AlwaysUnderline;
+            this.lblShowLicenseInfo.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.lblShowLicenseInfo.Location = new System.Drawing.Point(16, 80);
+            this.lblShowLicenseInfo.Name = "lblShowLicenseInfo";
+            this.lblShowLicenseInfo.Size = new System.Drawing.Size(127, 20);
+            this.lblShowLicenseInfo.TabIndex = 21;
+            this.lblShowLicenseInfo.TabStop = true;
+            this.lblShowLicenseInfo.Text = "Show License Info";
+            this.lblShowLicenseInfo.VisitedLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.lblShowLicenseInfo.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.lblShowLicenseInfo_LinkClicked);
             // 
             // lblAppliedForLicense
             // 
@@ -109,46 +150,6 @@
             this.label1.Size = new System.Drawing.Size(91, 21);
             this.label1.TabIndex = 0;
             this.label1.Text = "D.L.App ID:";
-            // 
-            // lblShowLicenseInfo
-            // 
-            this.lblShowLicenseInfo.ActiveLinkColor = System.Drawing.SystemColors.MenuHighlight;
-            this.lblShowLicenseInfo.AutoSize = true;
-            this.lblShowLicenseInfo.BackColor = System.Drawing.Color.White;
-            this.lblShowLicenseInfo.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.lblShowLicenseInfo.LinkBehavior = System.Windows.Forms.LinkBehavior.AlwaysUnderline;
-            this.lblShowLicenseInfo.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.lblShowLicenseInfo.Location = new System.Drawing.Point(16, 80);
-            this.lblShowLicenseInfo.Name = "lblShowLicenseInfo";
-            this.lblShowLicenseInfo.Size = new System.Drawing.Size(127, 20);
-            this.lblShowLicenseInfo.TabIndex = 21;
-            this.lblShowLicenseInfo.TabStop = true;
-            this.lblShowLicenseInfo.Text = "Show License Info";
-            this.lblShowLicenseInfo.VisitedLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            // 
-            // lblPassedTests
-            // 
-            this.lblPassedTests.AutoSize = true;
-            this.lblPassedTests.BackColor = System.Drawing.Color.White;
-            this.lblPassedTests.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPassedTests.ForeColor = System.Drawing.Color.Black;
-            this.lblPassedTests.Location = new System.Drawing.Point(512, 80);
-            this.lblPassedTests.Name = "lblPassedTests";
-            this.lblPassedTests.Size = new System.Drawing.Size(38, 21);
-            this.lblPassedTests.TabIndex = 23;
-            this.lblPassedTests.Text = "N/A";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.BackColor = System.Drawing.Color.White;
-            this.label5.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.Black;
-            this.label5.Location = new System.Drawing.Point(344, 80);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(104, 21);
-            this.label5.TabIndex = 22;
-            this.label5.Text = "Passed Tests:";
             // 
             // ctrlApplicationBasicInfo1
             // 
