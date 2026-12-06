@@ -1,4 +1,5 @@
-﻿using DVLD.Licenses.Local_Licenses;
+﻿using DVLD.Licenses;
+using DVLD.Licenses.Local_Licenses;
 using DVLD.Tests;
 using DVLDBusinessLayer;
 using Microsoft.VisualBasic.ApplicationServices;
@@ -146,15 +147,25 @@ namespace DVLD.Applications.Local_Driving_License
 
         private void _CancelApplication()
         {
-            if (MaterialMessageBox.Show($"Are you sure do want to cancel this application?", "Confirm Cancellation",
-                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
-                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
-                return;
-
             int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
 
             clsLocalDrivingLicenseApplication LocalDrivingLicenseApplication =
                 clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(LocalDrivingLicenseApplicationID);
+
+            bool IsApplicationStatusNew = (LocalDrivingLicenseApplication.ApplicationStatus == clsApplication.enApplicationStatus.New);
+
+            if (!IsApplicationStatusNew)
+            {
+                MaterialMessageBox.Show("You can only cancel an application if its status is \"New.\"", "Error",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                return;
+            }
+
+            if (MaterialMessageBox.Show($"Are you sure do want to cancel this application?", "Confirm Cancellation",
+                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
+                return;
 
             if (LocalDrivingLicenseApplication != null)
             {
@@ -176,15 +187,27 @@ namespace DVLD.Applications.Local_Driving_License
 
         private void _DeleteApplication()
         {
-            if (MaterialMessageBox.Show($"Are you sure do want to delete this application?", "Confirm Deletion",
-                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
-                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
-                return;
 
             int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
 
             clsLocalDrivingLicenseApplication LocalDrivingLicenseApplication =
                 clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(LocalDrivingLicenseApplicationID);
+
+            bool IsApplicationStatusNew = (LocalDrivingLicenseApplication.ApplicationStatus == clsApplication.enApplicationStatus.New);
+
+            if (!IsApplicationStatusNew)
+            {
+                MaterialMessageBox.Show("You can only delete an application if its status is \"New.\"", "Error",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                return;
+            }
+
+            if (MaterialMessageBox.Show($"Are you sure do want to delete this application?", "Confirm Deletion",
+                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2,
+                            UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center) == DialogResult.No)
+                return;
+
 
             if (LocalDrivingLicenseApplication != null)
             {
@@ -361,6 +384,15 @@ namespace DVLD.Applications.Local_Driving_License
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
                 return;
             }
+        }
+
+        private void tsmiShowPersonLicenseHistory_Click(object sender, EventArgs e)
+        {
+            int LocalDrivingLicenseApplicationID = (int)dgvLDLApplications.CurrentRow.Cells[0].Value;
+            clsLocalDrivingLicenseApplication localDrivingLicenseApplication = clsLocalDrivingLicenseApplication.FindByLocalDrivingAppLicenseID(LocalDrivingLicenseApplicationID);
+
+            frmShowPersonLicenseHistory frm = new frmShowPersonLicenseHistory(localDrivingLicenseApplication.ApplicantPersonID);
+            frm.ShowDialog();
         }
     }
 }
