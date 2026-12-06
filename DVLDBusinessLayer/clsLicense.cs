@@ -201,7 +201,7 @@ namespace DVLDBusinessLayer
 
         public bool ReleaseDetainedLicense(int ReleasedByUserID, ref int ApplicationID)
         {
-            // First Create Applicaiton 
+            // First Create Application 
             clsApplication Application = new clsApplication();
 
             Application.ApplicantPersonID = this.DriverInfo.PersonID;
@@ -226,7 +226,7 @@ namespace DVLDBusinessLayer
         public clsLicense RenewLicense(string Notes, int CreatedByUserID)
         {
 
-            // First Create Applicaiton 
+            // First Create Application 
             clsApplication Application = new clsApplication();
 
             Application.ApplicantPersonID = this.DriverInfo.PersonID;
@@ -274,7 +274,7 @@ namespace DVLDBusinessLayer
         {
 
 
-            //First Create Applicaiton 
+            //First Create Application 
             clsApplication Application = new clsApplication();
 
             Application.ApplicantPersonID = this.DriverInfo.PersonID;

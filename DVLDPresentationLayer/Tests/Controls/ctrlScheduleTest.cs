@@ -197,14 +197,14 @@ namespace DVLD.Tests.Controls
         }
         private bool _HandleRetakeApplication()
         {
-            //this will decide to create a seperate application for retake test or not.
+            //this will decide to create a separate application for retake test or not.
             // and will create it if needed , then it will linkit to the appoinment.
             if (_Mode == enMode.AddNew && _CreationMode == enCreationMode.RetakeTestSchedule)
             {
-                //incase the mode is add new and creation mode is retake test we should create a seperate application for it.
-                //then we linke it with the appointment.
+                //incase the mode is add new and creation mode is retake test we should create a separate application for it.
+                //then we link it with the appointment.
 
-                //First Create Applicaiton 
+                //First Create Application 
                 clsApplication Application = new clsApplication();
 
                 Application.ApplicantPersonID = _LocalDrivingLicenseApplication.ApplicantPersonID;
@@ -218,7 +218,7 @@ namespace DVLD.Tests.Controls
                 if (!Application.Save())
                 {
                     _TestAppointment.RetakeTestApplicationID = -1;
-                    MaterialMessageBox.Show($"Faild to Create application", "Faild",
+                    MaterialMessageBox.Show($"Failed to Create application", "Failed",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
                     return false;

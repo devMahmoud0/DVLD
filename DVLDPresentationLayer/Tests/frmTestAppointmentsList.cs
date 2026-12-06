@@ -116,10 +116,10 @@ namespace DVLD.Tests
                 return;
             }
 
-            // If person already passed the test s/he cannot retak it.
+            // If person already passed the test s/he cannot retake it.
             if (LastTest.TestResult == true)
             {
-                MaterialMessageBox.Show($"This person already passed this test before, you can only retake faild test", "Not Allowed",
+                MaterialMessageBox.Show($"This person already passed this test before, you can only retake failed test", "Not Allowed",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
                 return;

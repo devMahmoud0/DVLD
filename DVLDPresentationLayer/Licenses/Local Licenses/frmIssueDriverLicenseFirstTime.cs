@@ -37,7 +37,7 @@ namespace DVLD.Licenses.Local_Licenses
 
             if (_LocalDrivingLicenseApplication == null)
             {
-                MaterialMessageBox.Show($"No Applicaiton with ID = {_LocalDrivingLicenseApplicationID.ToString()}", "Not Allowed",
+                MaterialMessageBox.Show($"No Application with ID = {_LocalDrivingLicenseApplicationID.ToString()}", "Not Allowed",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
                 this.Close();
@@ -80,7 +80,7 @@ namespace DVLD.Licenses.Local_Licenses
             }
             else
             {
-                MaterialMessageBox.Show("License Was not Issued.", "Faild",
+                MaterialMessageBox.Show("License Was not Issued.", "Failed",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
             }
