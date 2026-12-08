@@ -34,9 +34,10 @@ A desktop application for managing driving license services: from registering pe
 | Test Appointments | Schedule Vision, Written, and Street tests in order, and record test results | ✅ Done |
 | Issue License (First Time) | Issue a local driving license after passing all tests | ✅ Done |
 | License Info & History | Show license info and view a person's local and international license history | ✅ Done |
+| International License Applications | List applications, add a new application to issue an international license, and view person/license details and license history | ✅ Done |
 | Applications (other screens) | Manage applications, remaining driving license services, detain licenses | 🚧 Menu UI only (screens not built yet) |
 | Drivers | Manage drivers and their license history | ⬜ Not started |
-| Licenses (other services) | Renew, replace (lost/damaged), international license | ⬜ Not started |
+| Licenses (other services) | Renew and replace (lost/damaged) licenses | ⬜ Not started |
 | Detain / Release License | Detain and release licenses with fines | ⬜ Not started |
 
 **Legend:** ✅ Done · 🚧 In progress · ⬜ Not started
@@ -46,6 +47,21 @@ A desktop application for managing driving license services: from registering pe
 ## 📈 Progress
 
 ### Latest Update
+
+**Completed:**
+- **International License Applications**
+  - View the list of international license applications (international license ID, application ID, driver ID, local license ID, issue/expiration dates, active status) with a record counter.
+  - Filter the list.
+  - Add a new application to issue an international license: find the local license by ID, review its details, then issue. The applicant must hold an **active Class 3** local license.
+  - Show the person's details and the license details after it is issued.
+  - View a person's license history.
+
+**In progress / next:**
+- Remaining Applications section screens (Manage Applications, Detain Licenses).
+- Other license services (renew, replace).
+- Drivers section.
+
+### Update 3
 
 **Completed:**
 - **Local Driving License Applications**
@@ -61,10 +77,6 @@ A desktop application for managing driving license services: from registering pe
 - **Issue License (First Time):** once all tests are passed, a local driving license can be issued for the application.
 - **Show License Info:** displays full license details (class, issue/expiration dates, issue reason, active/detained status, driver ID, and more).
 - **Person License History:** view all licenses of a person, in separate local and international tabs, to track the history of issued licenses.
-
-**In progress / next:**
-- Remaining Applications section screens (Manage Applications, Detain Licenses, and other driving license services).
-- Drivers section.
 
 ### Update 2
 
@@ -102,7 +114,8 @@ A desktop application for managing driving license services: from registering pe
 
 | Update | Changes |
 |--------|---------|
-| Latest Update | Added Local Driving License Applications, Test Appointments, Issue License (First Time), Show License Info, and Person License History |
+| Latest Update | Added International License Applications (list, new application, person/license details, and license history) |
+| Update 3 | Added Local Driving License Applications, Test Appointments, Issue License (First Time), Show License Info, and Person License History |
 | Update 2 | Added Manage Application Types, Update Application Type, Manage Test Types, and Update Test Type |
 | Update 1 | Added Login, Main screen, Manage People, Manage Users, Account Settings, and User Menu |
 
@@ -171,6 +184,11 @@ A desktop application for managing driving license services: from registering pe
 ### Person License History
 ![Person License History](screenshots/PersonLicenseHistory.PNG)
 
+### International License Applications
+![International License Applications](screenshots/InternationalLicenseApplicationsList.PNG)
+
+![Add International Application](screenshots/AddInternationalApplication.PNG)
+
 ---
 
 ## 📁 Project Structure
@@ -218,16 +236,26 @@ DVLD/
 - [x] Local driving license applications
 - [x] Tests and appointments
 - [x] Issue first-time license and license history
-- [ ] Other license services (renew, replace, international)
+- [x] International license applications
+- [ ] Other license services (renew, replace)
 - [ ] Detain / release licenses
 - [ ] Drivers
 - [ ] Reports and improved validation
 
 ---
 
+## 🙏 Credits
+
+- **Icons:** [Flaticon](https://www.flaticon.com) – thanks to the Flaticon authors for the icons used in the application.
+- **UI Controls:**
+  - [ReaLTaiizor](https://github.com/Taiizor/ReaLTaiizor)
+  - [MaterialSkin](https://github.com/IgnaceMaes/MaterialSkin)
+
+---
+
 ## 👤 Author
 
-**Mahmoud Abdelhady** – [GitHub](https://github.com/devMahmoud0)
+**Mahmoud Abdelhady** – [LinkedIn](https://linkedin.com/in/mahmoud-abdelhady1/) – [GitHub](https://github.com/devMahmoud0)
 
 ---
 
