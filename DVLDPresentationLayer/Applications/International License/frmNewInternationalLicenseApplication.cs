@@ -50,6 +50,7 @@ namespace DVLD.Applications.International_License
                 MaterialMessageBox.Show("Selected License should be Class 3, select another one.", "Not Allowed",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+                btnIssueLicense.Enabled = false;
                 return;
             }
 
@@ -111,7 +112,7 @@ namespace DVLD.Applications.International_License
 
             clsInternationalLicense InternationalLicense = new clsInternationalLicense();
 
-            // Those are the information for the base application, because it inhirts from application, they are part of the sub class.
+            // Those are the information for the base application, because it inherits from application, they are part of the sub class.
             InternationalLicense.ApplicantPersonID = ctrlDriverLicenseInfoWithFilter1.SelectedLicenseInfo.DriverInfo.PersonID;
             InternationalLicense.ApplicationDate = DateTime.Now;
             InternationalLicense.ApplicationStatus = clsApplication.enApplicationStatus.Completed;
