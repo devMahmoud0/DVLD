@@ -51,5 +51,10 @@ namespace DVLD.Tests.Test_Types
             frm.ShowDialog();
             frmListTestTypes_Load(null, null);
         }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
