@@ -44,21 +44,21 @@
             this.btnLicenseDetails = new ReaLTaiizor.Controls.MaterialButton();
             this.btnAddNewApplication = new ReaLTaiizor.Controls.MaterialButton();
             this.dgvInternationalLicenses = new ReaLTaiizor.Controls.PoisonDataGridView();
+            this.cmsIlicenseApplications = new ReaLTaiizor.Controls.FormContextMenuStrip();
+            this.tsmiAddNewApplication = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
+            this.tsmiShowPersonDetails = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
+            this.tsmiShowLicenseDetails = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
             this.tableLayoutPanel4 = new System.Windows.Forms.TableLayoutPanel();
             this.lblNumberOfRecords = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.cbIsReleased = new ReaLTaiizor.Controls.MaterialComboBox();
-            this.cmsIlicenseApplications = new ReaLTaiizor.Controls.FormContextMenuStrip();
-            this.tsmiShowPersonDetails = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiAddNewApplication = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
-            this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
-            this.tsmiShowLicenseDetatils = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
             this.tableLayoutPanel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvInternationalLicenses)).BeginInit();
-            this.tableLayoutPanel4.SuspendLayout();
             this.cmsIlicenseApplications.SuspendLayout();
+            this.tableLayoutPanel4.SuspendLayout();
             this.SuspendLayout();
             // 
             // btnClose
@@ -361,6 +361,69 @@
             this.dgvInternationalLicenses.Size = new System.Drawing.Size(1352, 340);
             this.dgvInternationalLicenses.TabIndex = 31;
             // 
+            // cmsIlicenseApplications
+            // 
+            this.cmsIlicenseApplications.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.cmsIlicenseApplications.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsmiAddNewApplication,
+            this.toolStripSeparator1,
+            this.tsmiShowPersonDetails,
+            this.toolStripSeparator5,
+            this.tsmiShowLicenseDetails,
+            this.tsmiShowPersonLicenseHistory});
+            this.cmsIlicenseApplications.Name = "formContextMenuStrip1";
+            controlRenderer1.ColorTable = msColorTable1;
+            controlRenderer1.RoundedEdges = true;
+            this.cmsIlicenseApplications.Renderer = controlRenderer1;
+            this.cmsIlicenseApplications.Size = new System.Drawing.Size(265, 112);
+            // 
+            // tsmiAddNewApplication
+            // 
+            this.tsmiAddNewApplication.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiAddNewApplication.Image = global::DVLD.Properties.Resources.AddApplication;
+            this.tsmiAddNewApplication.Name = "tsmiAddNewApplication";
+            this.tsmiAddNewApplication.Size = new System.Drawing.Size(264, 24);
+            this.tsmiAddNewApplication.Text = "Add &New Application";
+            this.tsmiAddNewApplication.Click += new System.EventHandler(this.tsmiAddNewApplication_Click);
+            // 
+            // toolStripSeparator1
+            // 
+            this.toolStripSeparator1.Name = "toolStripSeparator1";
+            this.toolStripSeparator1.Size = new System.Drawing.Size(261, 6);
+            // 
+            // tsmiShowPersonDetails
+            // 
+            this.tsmiShowPersonDetails.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.tsmiShowPersonDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiShowPersonDetails.Image = global::DVLD.Properties.Resources.ShowDetails;
+            this.tsmiShowPersonDetails.Name = "tsmiShowPersonDetails";
+            this.tsmiShowPersonDetails.Size = new System.Drawing.Size(264, 24);
+            this.tsmiShowPersonDetails.Text = "Show &Person Details";
+            this.tsmiShowPersonDetails.Click += new System.EventHandler(this.tsmiShowPersonDetails_Click);
+            // 
+            // toolStripSeparator5
+            // 
+            this.toolStripSeparator5.Name = "toolStripSeparator5";
+            this.toolStripSeparator5.Size = new System.Drawing.Size(261, 6);
+            // 
+            // tsmiShowLicenseDetails
+            // 
+            this.tsmiShowLicenseDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiShowLicenseDetails.Image = global::DVLD.Properties.Resources.drivers_license;
+            this.tsmiShowLicenseDetails.Name = "tsmiShowLicenseDetails";
+            this.tsmiShowLicenseDetails.Size = new System.Drawing.Size(264, 24);
+            this.tsmiShowLicenseDetails.Text = "Show &License Details";
+            this.tsmiShowLicenseDetails.Click += new System.EventHandler(this.tsmiShowLicenseDetails_Click);
+            // 
+            // tsmiShowPersonLicenseHistory
+            // 
+            this.tsmiShowPersonLicenseHistory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
+            this.tsmiShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.HistoryData;
+            this.tsmiShowPersonLicenseHistory.Name = "tsmiShowPersonLicenseHistory";
+            this.tsmiShowPersonLicenseHistory.Size = new System.Drawing.Size(264, 24);
+            this.tsmiShowPersonLicenseHistory.Text = "Show &Person License History";
+            this.tsmiShowPersonLicenseHistory.Click += new System.EventHandler(this.tsmiShowPersonLicenseHistory_Click);
+            // 
             // tableLayoutPanel4
             // 
             this.tableLayoutPanel4.Anchor = System.Windows.Forms.AnchorStyles.None;
@@ -437,69 +500,6 @@
             this.cbIsReleased.Visible = false;
             this.cbIsReleased.SelectedIndexChanged += new System.EventHandler(this.cbIsReleased_SelectedIndexChanged);
             // 
-            // cmsIlicenseApplications
-            // 
-            this.cmsIlicenseApplications.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.cmsIlicenseApplications.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsmiAddNewApplication,
-            this.toolStripSeparator1,
-            this.tsmiShowPersonDetails,
-            this.toolStripSeparator5,
-            this.tsmiShowLicenseDetatils,
-            this.tsmiShowPersonLicenseHistory});
-            this.cmsIlicenseApplications.Name = "formContextMenuStrip1";
-            controlRenderer1.ColorTable = msColorTable1;
-            controlRenderer1.RoundedEdges = true;
-            this.cmsIlicenseApplications.Renderer = controlRenderer1;
-            this.cmsIlicenseApplications.Size = new System.Drawing.Size(265, 134);
-            // 
-            // tsmiShowPersonDetails
-            // 
-            this.tsmiShowPersonDetails.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.tsmiShowPersonDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiShowPersonDetails.Image = global::DVLD.Properties.Resources.ShowDetails;
-            this.tsmiShowPersonDetails.Name = "tsmiShowPersonDetails";
-            this.tsmiShowPersonDetails.Size = new System.Drawing.Size(264, 24);
-            this.tsmiShowPersonDetails.Text = "Show &Person Details";
-            this.tsmiShowPersonDetails.Click += new System.EventHandler(this.tsmiShowPersonDetails_Click);
-            // 
-            // tsmiAddNewApplication
-            // 
-            this.tsmiAddNewApplication.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiAddNewApplication.Image = global::DVLD.Properties.Resources.AddApplication;
-            this.tsmiAddNewApplication.Name = "tsmiAddNewApplication";
-            this.tsmiAddNewApplication.Size = new System.Drawing.Size(264, 24);
-            this.tsmiAddNewApplication.Text = "Add &New Application";
-            this.tsmiAddNewApplication.Click += new System.EventHandler(this.tsmiAddNewApplication_Click);
-            // 
-            // toolStripSeparator1
-            // 
-            this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(261, 6);
-            // 
-            // toolStripSeparator5
-            // 
-            this.toolStripSeparator5.Name = "toolStripSeparator5";
-            this.toolStripSeparator5.Size = new System.Drawing.Size(261, 6);
-            // 
-            // tsmiShowLicenseDetatils
-            // 
-            this.tsmiShowLicenseDetatils.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiShowLicenseDetatils.Image = global::DVLD.Properties.Resources.drivers_license;
-            this.tsmiShowLicenseDetatils.Name = "tsmiShowLicenseDetatils";
-            this.tsmiShowLicenseDetatils.Size = new System.Drawing.Size(264, 24);
-            this.tsmiShowLicenseDetatils.Text = "Show &License Details";
-            this.tsmiShowLicenseDetatils.Click += new System.EventHandler(this.tsmiShowLicenseDetatils_Click);
-            // 
-            // tsmiShowPersonLicenseHistory
-            // 
-            this.tsmiShowPersonLicenseHistory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.tsmiShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.HistoryData;
-            this.tsmiShowPersonLicenseHistory.Name = "tsmiShowPersonLicenseHistory";
-            this.tsmiShowPersonLicenseHistory.Size = new System.Drawing.Size(264, 24);
-            this.tsmiShowPersonLicenseHistory.Text = "Show &Person License History";
-            this.tsmiShowPersonLicenseHistory.Click += new System.EventHandler(this.tsmiShowPersonLicenseHistory_Click);
-            // 
             // frmInternationalLicenseApplicationsList
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -523,8 +523,8 @@
             this.Load += new System.EventHandler(this.frmInternationalLicenseApplicationsList_Load);
             this.tableLayoutPanel3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvInternationalLicenses)).EndInit();
-            this.tableLayoutPanel4.ResumeLayout(false);
             this.cmsIlicenseApplications.ResumeLayout(false);
+            this.tableLayoutPanel4.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -552,7 +552,7 @@
         private System.Windows.Forms.ToolStripMenuItem tsmiAddNewApplication;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator5;
-        private System.Windows.Forms.ToolStripMenuItem tsmiShowLicenseDetatils;
+        private System.Windows.Forms.ToolStripMenuItem tsmiShowLicenseDetails;
         private System.Windows.Forms.ToolStripMenuItem tsmiShowPersonLicenseHistory;
     }
 }

@@ -74,6 +74,9 @@ namespace DVLD.Applications.International_License
 
         private void _ShowLicenseDetailsForm()
         {
+            if (dgvInternationalLicenses.Rows.Count == 0)
+                return;
+
             int InternationalLicenseID = (int)dgvInternationalLicenses.CurrentRow.Cells[0].Value;
             frmShowInternationalLicenseInfo frm = new frmShowInternationalLicenseInfo(InternationalLicenseID);
             frm.ShowDialog();
@@ -81,6 +84,9 @@ namespace DVLD.Applications.International_License
 
         private void _ShowPersonDetailsForm()
         {
+            if (dgvInternationalLicenses.Rows.Count == 0)
+                return;
+
             int DriverID = (int)dgvInternationalLicenses.CurrentRow.Cells[2].Value;
             int PersonID = clsDriver.FindByDriverID(DriverID).PersonID;
 
@@ -90,6 +96,9 @@ namespace DVLD.Applications.International_License
 
         private void _ShowPersonLicenseHistory()
         {
+            if (dgvInternationalLicenses.Rows.Count == 0)
+                return;
+
             int DriverID = (int)dgvInternationalLicenses.CurrentRow.Cells[2].Value;
             int PersonID = clsDriver.FindByDriverID(DriverID).PersonID;
             frmShowPersonLicenseHistory frm = new frmShowPersonLicenseHistory(PersonID);
@@ -149,7 +158,7 @@ namespace DVLD.Applications.International_License
                 //in this case we deal with numbers not string.
                 _dtInternationalLicenseApplications.DefaultView.RowFilter = string.Format("[{0}] = {1}", FilterColumn, FilterValue);
 
-            lblNumberOfRecords.Text = _dtInternationalLicenseApplications.Rows.Count.ToString();
+            lblNumberOfRecords.Text = dgvInternationalLicenses.Rows.Count.ToString();
         }
 
         private void mtxtSearch_TextChanged(object sender, EventArgs e)
@@ -180,7 +189,7 @@ namespace DVLD.Applications.International_License
                     break;
             }
 
-            // Reset the filters in case nothing selected or filter value conains nothing.
+            // Reset the filters in case nothing selected or filter value contains nothing.
             if (mtxtSearch.Text.Trim() == "" || FilterColumn == "None")
             {
                 _dtInternationalLicenseApplications.DefaultView.RowFilter = "";
@@ -190,12 +199,12 @@ namespace DVLD.Applications.International_License
 
             _dtInternationalLicenseApplications.DefaultView.RowFilter = string.Format("[{0}] = {1}", FilterColumn, mtxtSearch.Text.Trim());
 
-            lblNumberOfRecords.Text = _dtInternationalLicenseApplications.Rows.Count.ToString();
+            lblNumberOfRecords.Text = dgvInternationalLicenses.Rows.Count.ToString();
         }
 
         private void mtxtSearch_KeyPress(object sender, KeyPressEventArgs e)
         {
-            //we allow numbers only becasue all fiters are numbers.
+            //we allow numbers only because all filters are numbers.
             e.Handled = !char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar);
         }
 
@@ -209,7 +218,7 @@ namespace DVLD.Applications.International_License
             _ShowPersonDetailsForm();
         }
 
-        private void tsmiShowLicenseDetatils_Click(object sender, EventArgs e)
+        private void tsmiShowLicenseDetails_Click(object sender, EventArgs e)
         {
             _ShowLicenseDetailsForm();
         }
