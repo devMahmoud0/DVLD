@@ -22,6 +22,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using DVLD.Applications.Local_Driving_License;
+using DVLD.Applications.International_License;
 
 namespace DVLD
 {
@@ -106,22 +107,53 @@ namespace DVLD
             );
         }
 
-        // ------------------------ [ Control Tab ] ------------------------ //
+        // ------------------------------- [ Control Tab ] ------------------------------- //
 
         // ---------- [Applications Tab] ---------- //
-        // ManageApplicationTypes
+        // Manage Application Types
         private void tsmiManageApplicationTypes_Click(object sender, EventArgs e)
         {
             frmApplicationTypesList frm = new frmApplicationTypesList();
             frm.ShowDialog();
         }
-        // ManageTestTypes
+
+        // Manage Test Types
         private void tsmiManageTestTypes_Click(object sender, EventArgs e)
         {
             frmTestTypesList frm = new frmTestTypesList();
             frm.ShowDialog();
         }
+
+        // New Local License
+        private void tsmiNewLocalLicense_Click(object sender, EventArgs e)
+        {
+            MaterialForm frm = new frmAddUpdateLocalDrivingLicenseApplication();
+            frm.ShowDialog();
+        }
+
+        //Manage Local Driving License Applications
+        private void tsmiManageLDLApplications_Click(object sender, EventArgs e)
+        {
+            MaterialForm frm = new frmLocalDrivingLicesnseApplicationsList();
+            frm.ShowDialog();
+        }
+
+        // New International License
+        private void tsmiNewInternationalLicense_Click(object sender, EventArgs e)
+        {
+            MaterialForm frm = new frmNewInternationalLicenseApplication();
+            frm.ShowDialog();
+        }
+
+        // International License Applications
+        private void tsmiInternationalLicenseApplications_Click(object sender, EventArgs e)
+        {
+            MaterialForm frm = new frmInternationalLicenseApplicationsList();
+            frm.ShowDialog();
+        }
         // ---------- [Applications Tab] ---------- //
+
+        // ------------------------------------------------------------------------- //
 
         // ------- [People And Users Tab] ------- //
         private void tcMain_SelectedIndexChanged(object sender, EventArgs e)
@@ -151,6 +183,8 @@ namespace DVLD
             }
         }
         // ------- [People And Users Tab] ------- //
+
+        // ------------------------------------------------------------------------- //
 
         // ------- [Account Settings Tab] ------- //
         private void tsmiChangePassword_Click(object sender, EventArgs e)
@@ -207,7 +241,7 @@ namespace DVLD
         }
         // ------- [Account Settings Tab] ------- //
 
-        // ------------------------ [ Control Tab ] ------------------------ //
+        // ------------------------------- [ Control Tab ] ------------------------------- //
 
 
         // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //
@@ -228,18 +262,6 @@ namespace DVLD
         private void lblSignOut_Click(object sender, EventArgs e)
         {
             _SignOut();
-        }
-
-        private void tsmiNewLocalLicense_Click(object sender, EventArgs e)
-        {
-            MaterialForm frm = new frmAddUpdateLocalDrivingLicenseApplication();
-            frm.ShowDialog();
-        }
-
-        private void tsmiManageLDLApplications_Click(object sender, EventArgs e)
-        {
-            MaterialForm frm = new frmLocalDrivingLicesnseApplicationsList();
-            frm.ShowDialog();
         }
 
         // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //
