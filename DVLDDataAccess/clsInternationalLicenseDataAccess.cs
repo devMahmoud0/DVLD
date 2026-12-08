@@ -138,7 +138,6 @@ namespace DVLDDataAccess
                 SqlDataReader reader = command.ExecuteReader();
 
                 if (reader.HasRows)
-
                 {
                     dt.Load(reader);
                 }
@@ -170,11 +169,7 @@ namespace DVLDDataAccess
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
 
             string query = @"
-                               Update InternationalLicenses 
-                               set IsActive=0
-                               where DriverID=@DriverID;
-
-                             INSERT INTO InternationalLicenses
+                         INSERT INTO InternationalLicenses
                                (
                                 ApplicationID,
                                 DriverID,
