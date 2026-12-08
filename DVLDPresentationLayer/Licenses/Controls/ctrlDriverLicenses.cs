@@ -58,6 +58,9 @@ namespace DVLD.Licenses.Controls
         {
             _dtDriverInternationalLicensesHistory = clsDriver.GetInternationalLicenses(_DriverID);
 
+            // Force handle creation (grid is in a hidden TabPage); prevents NullReferenceException on Column.Width
+            var _ = dgvInternationalLicensesHistory.Handle;
+
             dgvInternationalLicensesHistory.DataSource = _dtDriverInternationalLicensesHistory;
             lblNumberOfInternationalRecords.Text = dgvInternationalLicensesHistory.Rows.Count.ToString();
 

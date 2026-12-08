@@ -117,8 +117,7 @@
             this.txtLicenseID.SelectionLength = 0;
             this.txtLicenseID.SelectionStart = 0;
             this.txtLicenseID.ShortcutsEnabled = true;
-            this.txtLicenseID.ShowAssistiveText = true;
-            this.txtLicenseID.Size = new System.Drawing.Size(568, 52);
+            this.txtLicenseID.Size = new System.Drawing.Size(568, 36);
             this.txtLicenseID.SkipLiterals = true;
             this.txtLicenseID.TabIndex = 9;
             this.txtLicenseID.TabStop = false;
