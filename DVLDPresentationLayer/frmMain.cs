@@ -1,10 +1,15 @@
-﻿using DVLD.Applications.Application_Types;
-using DVLD.Applications;
+﻿using DVLD.Applications;
+using DVLD.Applications.Application_Types;
+using DVLD.Applications.International_License;
+using DVLD.Applications.Local_Driving_License;
+using DVLD.Applications.Renew_Local_License;
+using DVLD.Applications.ReplaceLostOrDamagedLicense;
 using DVLD.Controls;
 using DVLD.Global_Classes;
 using DVLD.People;
 using DVLD.Tests;
 using DVLD.Tests.Test_Types;
+using DVLD.User;
 using DVLDBusinessLayer;
 using ReaLTaiizor.Colors;
 using ReaLTaiizor.Controls;
@@ -21,8 +26,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using DVLD.Applications.Local_Driving_License;
-using DVLD.Applications.International_License;
 
 namespace DVLD
 {
@@ -127,28 +130,49 @@ namespace DVLD
         // New Local License
         private void tsmiNewLocalLicense_Click(object sender, EventArgs e)
         {
-            MaterialForm frm = new frmAddUpdateLocalDrivingLicenseApplication();
+            frmAddUpdateLocalDrivingLicenseApplication frm = new frmAddUpdateLocalDrivingLicenseApplication();
             frm.ShowDialog();
         }
 
         //Manage Local Driving License Applications
         private void tsmiManageLDLApplications_Click(object sender, EventArgs e)
         {
-            MaterialForm frm = new frmLocalDrivingLicesnseApplicationsList();
+            frmLocalDrivingLicesnseApplicationsList frm = new frmLocalDrivingLicesnseApplicationsList();
             frm.ShowDialog();
         }
 
         // New International License
         private void tsmiNewInternationalLicense_Click(object sender, EventArgs e)
         {
-            MaterialForm frm = new frmNewInternationalLicenseApplication();
+            frmNewInternationalLicenseApplication frm = new frmNewInternationalLicenseApplication();
             frm.ShowDialog();
         }
 
         // International License Applications
         private void tsmiInternationalLicenseApplications_Click(object sender, EventArgs e)
         {
-            MaterialForm frm = new frmInternationalLicenseApplicationsList();
+            frmInternationalLicenseApplicationsList frm = new frmInternationalLicenseApplicationsList();
+            frm.ShowDialog();
+        }
+
+        // Renew Driving License
+        private void tsmiRenewDrivingLicense_Click(object sender, EventArgs e)
+        {
+            frmRenewLocalDrivingLicenseApplication frm = new frmRenewLocalDrivingLicenseApplication();
+            frm.ShowDialog();
+        }
+
+        // Retake Test
+        private void tsmiRetakeTest_Click(object sender, EventArgs e)
+        {
+            frmLocalDrivingLicesnseApplicationsList frm = new frmLocalDrivingLicesnseApplicationsList();
+            frm.ShowDialog();
+        }
+
+        // Replacement Lost Or Damaged License
+        private void tsmiReplacemantLicense_Click(object sender, EventArgs e)
+        {
+            frmReplaceLostOrDamagedLicenseApplication frm = new frmReplaceLostOrDamagedLicenseApplication();
             frm.ShowDialog();
         }
         // ---------- [Applications Tab] ---------- //
@@ -162,7 +186,7 @@ namespace DVLD
 
             if (tcMain.SelectedTab == PeopleTab && PeopleTab.Controls.Count == 0)
             {
-                MaterialForm frm = new frmListPeople();
+                frmListPeople frm = new frmListPeople();
                 frm.TopLevel = false;
                 frm.FormBorderStyle = FormBorderStyle.None;
                 frm.Dock = DockStyle.Fill;
@@ -174,7 +198,7 @@ namespace DVLD
 
             if (tcMain.SelectedTab == UsersTab && UsersTab.Controls.Count == 0)
             {
-                MaterialForm frm = new frmManageUsers();
+                frmManageUsers frm = new frmManageUsers();
                 frm.TopLevel = false;
                 frm.FormBorderStyle = FormBorderStyle.None;
                 frm.Dock = DockStyle.Fill;
@@ -189,13 +213,13 @@ namespace DVLD
         // ------- [Account Settings Tab] ------- //
         private void tsmiChangePassword_Click(object sender, EventArgs e)
         {
-            MaterialForm frm = new User.frmChangePassword(clsGlobal.CurrentUser.UserID);
+            frmChangePassword frm = new frmChangePassword(clsGlobal.CurrentUser.UserID);
             frm.ShowDialog();
         }
 
         private void tsmiCurrentUserInfo_Click(object sender, EventArgs e)
         {
-            MaterialForm frm = new User.frmUserInfo(clsGlobal.CurrentUser.UserID);
+            frmUserInfo frm = new frmUserInfo(clsGlobal.CurrentUser.UserID);
             frm.ShowDialog();
         }
 
@@ -263,6 +287,7 @@ namespace DVLD
         {
             _SignOut();
         }
+
 
         // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //
 
