@@ -1,4 +1,5 @@
 ﻿using DVLD.Global_Classes;
+using DVLD.Properties;
 using DVLDBusinessLayer;
 using ReaLTaiizor.Child.Material;
 using ReaLTaiizor.Colors;
@@ -37,6 +38,27 @@ namespace DVLD.Licenses.Local_Licenses.Controls
         public clsLicense SelectedLicenseInfo
         { get { return _License; } }
 
+        private void _ResetInfo()
+        {
+            lblLicenseID.Text = "N/A";
+            lblIsActive.Text = "N/A";
+            lblIsDetained.Text = "N/A";
+            lblClass.Text = "N/A";
+            lblFullName.Text = "N/A";
+            lblNationalNo.Text = "N/A";
+            lblGender.Text = "N/A";
+            lblDateOfBirth.Text = "N/A";
+
+            lblDriverID.Text = "N/A";
+            lblIssueDate.Text = "N/A";
+            lblExpirationDate.Text = "N/A";
+            lblIssueReason.Text = "N/A";
+            lblNotes.Text = "N/A";
+
+            pbPersonPicture.Image = Resources.DefaultPicture;
+
+        }
+
         private void _LoadPersonImage()
         {
             string ImagePath = _License.DriverInfo.PersonInfo.ImagePath;
@@ -48,6 +70,9 @@ namespace DVLD.Licenses.Local_Licenses.Controls
                     MaterialMessageBox.Show($"Could not find this image = {ImagePath}", "Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                     UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
+            else
+                pbPersonPicture.Image = Resources.DefaultPicture;
+
         }
 
         public void LoadInfo(int LicenseID)
@@ -60,6 +85,7 @@ namespace DVLD.Licenses.Local_Licenses.Controls
                 MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                 UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
                 _LicenseID = -1;
+                _ResetInfo();
                 return;
             }
 
