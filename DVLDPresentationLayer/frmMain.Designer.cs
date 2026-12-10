@@ -40,17 +40,17 @@
             this.internationalLicenseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiRenewDrivingLicense = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
-            this.tsmiReplacemantLicense = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiReplacementLicense = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator4 = new System.Windows.Forms.ToolStripSeparator();
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.tmsiReleaseDetainedDrivingLicense = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiRetakeTest = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripMenuItem();
             this.localDrivingLicenseApplicationsToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiInternationalLicenseApplications = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem4 = new System.Windows.Forms.ToolStripMenuItem();
-            this.manageDetainedLicensesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.detainLicenseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.releaseDetainedLicenseToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiManageDetainedLicenses = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiDetainLicense = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiReleaseDetainedLicense = new System.Windows.Forms.ToolStripMenuItem();
             this.manageApplicationTypesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.manageTestTypesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lostBorderPanel9 = new ReaLTaiizor.Controls.LostBorderPanel();
@@ -233,9 +233,9 @@
             this.newDrivingLicenceToolStripMenuItem,
             this.tsmiRenewDrivingLicense,
             this.toolStripSeparator3,
-            this.tsmiReplacemantLicense,
+            this.tsmiReplacementLicense,
             this.toolStripSeparator4,
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1,
+            this.tmsiReleaseDetainedDrivingLicense,
             this.tsmiRetakeTest});
             this.toolStripMenuItem2.ForeColor = System.Drawing.Color.Black;
             this.toolStripMenuItem2.Image = global::DVLD.Properties.Resources.dDrivers;
@@ -282,25 +282,26 @@
             this.toolStripSeparator3.Name = "toolStripSeparator3";
             this.toolStripSeparator3.Size = new System.Drawing.Size(414, 6);
             // 
-            // tsmiReplacemantLicense
+            // tsmiReplacementLicense
             // 
-            this.tsmiReplacemantLicense.ForeColor = System.Drawing.Color.Black;
-            this.tsmiReplacemantLicense.Name = "tsmiReplacemantLicense";
-            this.tsmiReplacemantLicense.Size = new System.Drawing.Size(417, 30);
-            this.tsmiReplacemantLicense.Text = "Replacement for Lost or Damaged License";
-            this.tsmiReplacemantLicense.Click += new System.EventHandler(this.tsmiReplacemantLicense_Click);
+            this.tsmiReplacementLicense.ForeColor = System.Drawing.Color.Black;
+            this.tsmiReplacementLicense.Name = "tsmiReplacementLicense";
+            this.tsmiReplacementLicense.Size = new System.Drawing.Size(417, 30);
+            this.tsmiReplacementLicense.Text = "Replacement for Lost or Damaged License";
+            this.tsmiReplacementLicense.Click += new System.EventHandler(this.tsmiReplacementLicense_Click);
             // 
             // toolStripSeparator4
             // 
             this.toolStripSeparator4.Name = "toolStripSeparator4";
             this.toolStripSeparator4.Size = new System.Drawing.Size(414, 6);
             // 
-            // releaseDetainedDrivingLicenseToolStripMenuItem1
+            // tmsiReleaseDetainedDrivingLicense
             // 
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Name = "releaseDetainedDrivingLicenseToolStripMenuItem1";
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Size = new System.Drawing.Size(417, 30);
-            this.releaseDetainedDrivingLicenseToolStripMenuItem1.Text = "Release Detained Driving License";
+            this.tmsiReleaseDetainedDrivingLicense.ForeColor = System.Drawing.Color.Black;
+            this.tmsiReleaseDetainedDrivingLicense.Name = "tmsiReleaseDetainedDrivingLicense";
+            this.tmsiReleaseDetainedDrivingLicense.Size = new System.Drawing.Size(417, 30);
+            this.tmsiReleaseDetainedDrivingLicense.Text = "Release Detained Driving License";
+            this.tmsiReleaseDetainedDrivingLicense.Click += new System.EventHandler(this.tmsiReleaseDetainedDrivingLicense_Click);
             // 
             // tsmiRetakeTest
             // 
@@ -340,35 +341,38 @@
             // toolStripMenuItem4
             // 
             this.toolStripMenuItem4.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.manageDetainedLicensesToolStripMenuItem,
-            this.detainLicenseToolStripMenuItem,
-            this.releaseDetainedLicenseToolStripMenuItem1});
+            this.tsmiManageDetainedLicenses,
+            this.tsmiDetainLicense,
+            this.tsmiReleaseDetainedLicense});
             this.toolStripMenuItem4.ForeColor = System.Drawing.Color.Black;
             this.toolStripMenuItem4.Image = global::DVLD.Properties.Resources.dDetained;
             this.toolStripMenuItem4.Name = "toolStripMenuItem4";
             this.toolStripMenuItem4.Size = new System.Drawing.Size(194, 85);
             this.toolStripMenuItem4.Text = "Detain Licenses";
             // 
-            // manageDetainedLicensesToolStripMenuItem
+            // tsmiManageDetainedLicenses
             // 
-            this.manageDetainedLicensesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.manageDetainedLicensesToolStripMenuItem.Name = "manageDetainedLicensesToolStripMenuItem";
-            this.manageDetainedLicensesToolStripMenuItem.Size = new System.Drawing.Size(293, 30);
-            this.manageDetainedLicensesToolStripMenuItem.Text = "Manage Detained Licenses";
+            this.tsmiManageDetainedLicenses.ForeColor = System.Drawing.Color.Black;
+            this.tsmiManageDetainedLicenses.Name = "tsmiManageDetainedLicenses";
+            this.tsmiManageDetainedLicenses.Size = new System.Drawing.Size(293, 30);
+            this.tsmiManageDetainedLicenses.Text = "Manage Detained Licenses";
+            this.tsmiManageDetainedLicenses.Click += new System.EventHandler(this.tsmiManageDetainedLicenses_Click);
             // 
-            // detainLicenseToolStripMenuItem
+            // tsmiDetainLicense
             // 
-            this.detainLicenseToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
-            this.detainLicenseToolStripMenuItem.Name = "detainLicenseToolStripMenuItem";
-            this.detainLicenseToolStripMenuItem.Size = new System.Drawing.Size(293, 30);
-            this.detainLicenseToolStripMenuItem.Text = "Detain License";
+            this.tsmiDetainLicense.ForeColor = System.Drawing.Color.Black;
+            this.tsmiDetainLicense.Name = "tsmiDetainLicense";
+            this.tsmiDetainLicense.Size = new System.Drawing.Size(293, 30);
+            this.tsmiDetainLicense.Text = "Detain License";
+            this.tsmiDetainLicense.Click += new System.EventHandler(this.tsmiDetainLicense_Click);
             // 
-            // releaseDetainedLicenseToolStripMenuItem1
+            // tsmiReleaseDetainedLicense
             // 
-            this.releaseDetainedLicenseToolStripMenuItem1.ForeColor = System.Drawing.Color.Black;
-            this.releaseDetainedLicenseToolStripMenuItem1.Name = "releaseDetainedLicenseToolStripMenuItem1";
-            this.releaseDetainedLicenseToolStripMenuItem1.Size = new System.Drawing.Size(293, 30);
-            this.releaseDetainedLicenseToolStripMenuItem1.Text = "Release Detained License";
+            this.tsmiReleaseDetainedLicense.ForeColor = System.Drawing.Color.Black;
+            this.tsmiReleaseDetainedLicense.Name = "tsmiReleaseDetainedLicense";
+            this.tsmiReleaseDetainedLicense.Size = new System.Drawing.Size(293, 30);
+            this.tsmiReleaseDetainedLicense.Text = "Release Detained License";
+            this.tsmiReleaseDetainedLicense.Click += new System.EventHandler(this.tsmiReleaseDetainedLicense_Click);
             // 
             // manageApplicationTypesToolStripMenuItem
             // 
@@ -1252,15 +1256,15 @@
         private System.Windows.Forms.ToolStripMenuItem manageApplicationTypesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem manageTestTypesToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator3;
-        private System.Windows.Forms.ToolStripMenuItem tsmiReplacemantLicense;
+        private System.Windows.Forms.ToolStripMenuItem tsmiReplacementLicense;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator4;
-        private System.Windows.Forms.ToolStripMenuItem releaseDetainedDrivingLicenseToolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem tmsiReleaseDetainedDrivingLicense;
         private System.Windows.Forms.ToolStripMenuItem tsmiRetakeTest;
         private System.Windows.Forms.ToolStripMenuItem localDrivingLicenseApplicationsToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem tsmiInternationalLicenseApplications;
-        private System.Windows.Forms.ToolStripMenuItem manageDetainedLicensesToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem detainLicenseToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem releaseDetainedLicenseToolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem tsmiManageDetainedLicenses;
+        private System.Windows.Forms.ToolStripMenuItem tsmiDetainLicense;
+        private System.Windows.Forms.ToolStripMenuItem tsmiReleaseDetainedLicense;
         private System.Windows.Forms.PictureBox pictureBox5;
         private System.Windows.Forms.PictureBox pictureBox6;
         private System.Windows.Forms.PictureBox pictureBox1;

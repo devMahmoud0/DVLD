@@ -2,10 +2,12 @@
 using DVLD.Applications.Application_Types;
 using DVLD.Applications.International_License;
 using DVLD.Applications.Local_Driving_License;
+using DVLD.Applications.Release_Detained_License;
 using DVLD.Applications.Renew_Local_License;
 using DVLD.Applications.ReplaceLostOrDamagedLicense;
 using DVLD.Controls;
 using DVLD.Global_Classes;
+using DVLD.Licenses.Detain_Licenses;
 using DVLD.People;
 using DVLD.Tests;
 using DVLD.Tests.Test_Types;
@@ -162,17 +164,24 @@ namespace DVLD
             frm.ShowDialog();
         }
 
+        // Replacement Lost Or Damaged License
+        private void tsmiReplacementLicense_Click(object sender, EventArgs e)
+        {
+            frmReplaceLostOrDamagedLicenseApplication frm = new frmReplaceLostOrDamagedLicenseApplication();
+            frm.ShowDialog();
+        }
+
+        // Release Detained Driving License
+        private void tmsiReleaseDetainedDrivingLicense_Click(object sender, EventArgs e)
+        {
+            frmReleaseDetainedLicenseApplication frm = new frmReleaseDetainedLicenseApplication();
+            frm.ShowDialog();
+        }
+
         // Retake Test
         private void tsmiRetakeTest_Click(object sender, EventArgs e)
         {
             frmLocalDrivingLicesnseApplicationsList frm = new frmLocalDrivingLicesnseApplicationsList();
-            frm.ShowDialog();
-        }
-
-        // Replacement Lost Or Damaged License
-        private void tsmiReplacemantLicense_Click(object sender, EventArgs e)
-        {
-            frmReplaceLostOrDamagedLicenseApplication frm = new frmReplaceLostOrDamagedLicenseApplication();
             frm.ShowDialog();
         }
         // ---------- [Applications Tab] ---------- //
@@ -207,6 +216,34 @@ namespace DVLD
             }
         }
         // ------- [People And Users Tab] ------- //
+
+        // ------------------------------------------------------------------------- //
+
+        // ------- [Detain Licenses] ------- //
+        
+        // Manage Detained Licenses
+        private void tsmiManageDetainedLicenses_Click(object sender, EventArgs e)
+        {
+            frmDetainedLicensesList frm = new frmDetainedLicensesList();
+            frm.ShowDialog();
+        }
+
+        // Detain License
+        private void tsmiDetainLicense_Click(object sender, EventArgs e)
+        {
+            frmDetainLicenseApplication frm = new frmDetainLicenseApplication();
+            frm.ShowDialog();
+        }
+
+        // Release Detained License
+        private void tsmiReleaseDetainedLicense_Click(object sender, EventArgs e)
+        {
+            frmReleaseDetainedLicenseApplication frm = new frmReleaseDetainedLicenseApplication();
+            frm.ShowDialog();
+        }
+
+
+        // ------- [Detain Licenses] ------- //
 
         // ------------------------------------------------------------------------- //
 
@@ -287,7 +324,6 @@ namespace DVLD
         {
             _SignOut();
         }
-
 
         // ---------------- [ User Menu / Avatar Dropdown ] ------------------ //
 
