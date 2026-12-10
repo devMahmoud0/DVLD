@@ -68,7 +68,7 @@ namespace DVLD.Applications.Renew_Local_License
             //check the license is not Expired.
             if (!ctrlDriverLicenseInfoWithFilter1.SelectedLicenseInfo.IsLicenseExpired())
             {
-                MaterialMessageBox.Show($"Selected License is not yet expiared, it will expire on: {clsFormat.DateToShort(ctrlDriverLicenseInfoWithFilter1.SelectedLicenseInfo.ExpirationDate)}","Not Allowed",
+                MaterialMessageBox.Show($"Selected License is not yet expired, it will expire on: {clsFormat.DateToShort(ctrlDriverLicenseInfoWithFilter1.SelectedLicenseInfo.ExpirationDate)}","Not Allowed",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
                 btnRenewLicense.Enabled = false;
@@ -116,7 +116,7 @@ namespace DVLD.Applications.Renew_Local_License
             lblRLApplicationID.Text = NewLicense.ApplicationID.ToString();
             _NewLicenseID = NewLicense.LicenseID;
             lblRenewedLicenseID.Text = _NewLicenseID.ToString();
-            MaterialMessageBox.Show($"Licensed Renewed Successfully with ID = {_NewLicenseID.ToString()}", "License Issued",
+            MaterialMessageBox.Show($"License Renewed Successfully with ID = {_NewLicenseID.ToString()}", "License Issued",
                             MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
 

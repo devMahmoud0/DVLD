@@ -52,7 +52,6 @@ namespace DVLD.Applications.ReplaceLostOrDamagedLicense
         private void frmReplaceLostOrDamagedLicenseApplication_Load(object sender, EventArgs e)
         {
             lblLRApplicationID.Text = "N/A";
-            lblApplicationFees.Text = "N/A";
             lblApplicationDate.Text = clsFormat.DateToShort(DateTime.Now);
             lblCreatedByUser.Text = clsGlobal.CurrentUser.UserName;
             lblOldLicenseID.Text = "N/A";
@@ -123,7 +122,7 @@ namespace DVLD.Applications.ReplaceLostOrDamagedLicense
 
             if (NewLicense == null)
             {
-                MaterialMessageBox.Show("Failed to issue a replacemnet for this License", "Error",
+                MaterialMessageBox.Show("Failed to issue a replacement for this License", "Error",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
                 return;
