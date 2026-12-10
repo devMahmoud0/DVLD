@@ -202,7 +202,7 @@ namespace DVLDDataAccess
 
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
 
-            string query = @"INSERT INTO dbo.DetainedLicenses
+            string query = @"INSERT INTO DetainedLicenses
                                (LicenseID,
                                DetainDate,
                                FineFees,
@@ -297,11 +297,12 @@ namespace DVLDDataAccess
             int rowsAffected = 0;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
 
-            string query = @"UPDATE dbo.DetainedLicenses
+            string query = @"UPDATE DetainedLicenses
                               SET IsReleased = 1, 
                               ReleaseDate = @ReleaseDate, 
-                              ReleaseApplicationID = @ReleaseApplicationID   
-                              WHERE DetainID=@DetainID;";
+                              ReleaseApplicationID = @ReleaseApplicationID,
+                              ReleasedByUserID = @ReleasedByUserID
+                              WHERE DetainID = @DetainID;";
 
             SqlCommand command = new SqlCommand(query, connection);
 
@@ -309,6 +310,7 @@ namespace DVLDDataAccess
             command.Parameters.AddWithValue("@ReleasedByUserID", ReleasedByUserID);
             command.Parameters.AddWithValue("@ReleaseApplicationID", ReleaseApplicationID);
             command.Parameters.AddWithValue("@ReleaseDate", DateTime.Now);
+
             try
             {
                 connection.Open();
