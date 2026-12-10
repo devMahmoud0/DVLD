@@ -1,25 +1,25 @@
 # 🚗 DVLD – Driving & Vehicle License Department
- 
+
 A desktop application for managing driving license services: from registering people and managing system users, to handling license applications, tests, and licenses.
- 
+
 > ⚠️ **Project status: Work in progress.** Features are being added step by step. See the [Progress](#-progress) section for the latest updates.
- 
+
 ---
- 
+
 ## 🛠️ Tech Stack
- 
+
 > _Edit this list to match your project._
- 
+
 - **Language:** C#
 - **Framework:** .NET (Windows Forms)
 - **Database:** Microsoft SQL Server
 - **Data Access:** ADO.NET
 - **Architecture:** 3-Tier (Presentation → Business Logic → Data Access)
- 
+
 ---
- 
+
 ## ✨ Features
- 
+
 | Module | Description | Status |
 |--------|-------------|--------|
 | Login | Secure login with "Remember me" | ✅ Done |
@@ -37,18 +37,34 @@ A desktop application for managing driving license services: from registering pe
 | International License Applications | List applications, add a new application to issue an international license, and view person/license details and license history | ✅ Done |
 | Renew License | Renew an expired local driving license (the license must be active) | ✅ Done |
 | Replace License | Issue a replacement for a lost or damaged license | ✅ Done |
-| Applications (other screens) | Manage applications, remaining driving license services, detain licenses | 🚧 Menu UI only (screens not built yet) |
+| Manage Applications | Access the local and international license applications lists | ✅ Done |
 | Drivers | Manage drivers and their license history | ⬜ Not started |
-| Detain / Release License | Detain and release licenses with fines | ⬜ Not started |
- 
+| Detained Licenses List | View detained licenses with their release status, and open person details, license details, or license history | ✅ Done |
+| Detain / Release License | Detain a license with fine fees and release a detained license | ✅ Done |
+
 **Legend:** ✅ Done · 🚧 In progress · ⬜ Not started
- 
+
 ---
- 
+
 ## 📈 Progress
- 
+
 ### Latest Update
- 
+
+**Completed:**
+- **Detained Licenses List**
+  - View the detained licenses (detain ID, license ID, detain date, release status, fine fees, release date, national no., full name, release application ID) with a record counter.
+  - Filter the list.
+  - Show person details, license details, or the person's license history.
+- **Detain License Application:** find a license by ID, review its details, and detain it with fine fees.
+- **Release Detained License Application:** find a detained license and release it, with application fees, fine fees, and total fees shown.
+- **Manage Applications:** the screen for the local and international license applications lists. With this, all screens of the **Applications** section are complete.
+
+**In progress / next:**
+- Drivers screen.
+- Improvements to the Applications page.
+
+### Update 5
+
 **Completed:**
 - **Renew Local Driving License Application**
   - Find a license by ID and review its details.
@@ -59,13 +75,9 @@ A desktop application for managing driving license services: from registering pe
   - Find a license by ID and review its details.
   - Issue a replacement for a **damaged** or **lost** license.
   - Show the licenses history and the new license info.
- 
-**In progress / next:**
-- Remaining Applications section screens (Manage Applications, Detain Licenses).
-- Drivers section.
- 
+
 ### Update 4
- 
+
 **Completed:**
 - **International License Applications**
   - View the list of international license applications (international license ID, application ID, driver ID, local license ID, issue/expiration dates, active status) with a record counter.
@@ -73,9 +85,9 @@ A desktop application for managing driving license services: from registering pe
   - Add a new application to issue an international license: find the local license by ID, review its details, then issue. The applicant must hold an **active Class 3** local license.
   - Show the person's details and the license details after it is issued.
   - View a person's license history.
- 
+
 ### Update 3
- 
+
 **Completed:**
 - **Local Driving License Applications**
   - View the list of applications (class, applicant, date, passed tests, status) with a record counter.
@@ -90,9 +102,9 @@ A desktop application for managing driving license services: from registering pe
 - **Issue License (First Time):** once all tests are passed, a local driving license can be issued for the application.
 - **Show License Info:** displays full license details (class, issue/expiration dates, issue reason, active/detained status, driver ID, and more).
 - **Person License History:** view all licenses of a person, in separate local and international tabs, to track the history of issued licenses.
- 
+
 ### Update 2
- 
+
 **Completed:**
 - **Manage Application Types**
   - View the list of application types (ID, title, fees) with a record counter.
@@ -100,9 +112,9 @@ A desktop application for managing driving license services: from registering pe
 - **Manage Test Types**
   - View the list of test types (ID, title, description, fees) with a record counter.
   - **Update Test Type:** edit the title, description, and fees of the selected type.
- 
+
 ### Update 1
- 
+
 **Completed:**
 - **Login screen** for system users, with a "Remember me" option.
 - **Main screen** with a collapsible sidebar (Applications, People, Drivers, Users, Account Settings) and a top menu bar that changes per section.
@@ -122,96 +134,104 @@ A desktop application for managing driving license services: from registering pe
   - **Change Password:** changes the current user's password.
   - **Sign Out:** logs out of the system.
 - **User Menu (Avatar Dropdown):** clicking the current user's picture (top-right) shows a small card with the user's image, name, and username, plus shortcuts to **Account Settings** and **Sign Out**.
- 
+
 ### Changelog
- 
+
 | Update | Changes |
 |--------|---------|
-| Latest Update | Added Renew Local Driving License Application and Replacement License Application |
+| Latest Update | Added Detained Licenses List, Detain License Application, Release Detained License Application, and Manage Applications (Applications section complete) |
+| Update 5 | Added Renew Local Driving License Application and Replacement License Application |
 | Update 4 | Added International License Applications (list, new application, person/license details, and license history) |
 | Update 3 | Added Local Driving License Applications, Test Appointments, Issue License (First Time), Show License Info, and Person License History |
 | Update 2 | Added Manage Application Types, Update Application Type, Manage Test Types, and Update Test Type |
 | Update 1 | Added Login, Main screen, Manage People, Manage Users, Account Settings, and User Menu |
- 
+
 ---
- 
+
 ## 📸 Screenshots
- 
+
 ### Login
 ![Login](screenshots/login.PNG)
- 
+
 ### Main Screen
 | Collapsed sidebar | Expanded sidebar |
 |---|---|
 | ![Main](screenshots/Main.PNG) | ![Main expanded](screenshots/Main2.PNG) |
- 
+
 ### Manage People
 ![Manage People](screenshots/ManagePeople.PNG)
- 
+
 | Add / Update Person | Person Details |
 |---|---|
 | ![Add Person](screenshots/AddUpdatePersonInfo.PNG) | ![Person Info](screenshots/PersonInfo.PNG) |
- 
+
 ### Manage Users
 ![Manage Users](screenshots/ManageUsers.PNG)
- 
+
 | Add New User | User Details | Change Password |
 |---|---|---|
 | ![Add User](screenshots/AddUpdateUser.PNG) | ![User Info](screenshots/UserInfo.PNG) | ![Change Password](screenshots/ChangePassword.PNG) |
- 
+
 ### Account Settings & User Menu
 | Account Settings | Current User Info | Change Password (current user) | User Menu |
 |---|---|---|---|
 | ![Account Settings](screenshots/AccountSettings.PNG) | ![Current User Info](screenshots/CurrentUserInfo.PNG) | ![Current User Change Password](screenshots/CurrentUserChangePassword.PNG) | ![User Menu](screenshots/UserMenu.PNG) |
- 
+
 ### Application Types
 | Application Types List | Update Application Type |
 |---|---|
 | ![Manage Application Types](screenshots/ManageApplicationTypes.PNG) | ![Update Application Type](screenshots/UpdateApplicationType.PNG) |
- 
+
 ### Test Types
 | Test Types List | Update Test Type |
 |---|---|
 | ![Manage Test Types](screenshots/ManageTestTypes.PNG) | ![Update Test Type](screenshots/UpdateTestType.PNG) |
- 
+
 ### Local Driving License Applications
 ![Local Driving License Applications](screenshots/LocalDrivingLicenseApplications.PNG)
- 
+
 | New Application (Personal Info) | New Application (Application Info) |
 |---|---|
 | ![Add New Driving License Application](screenshots/AddNewDrivingLicenseApplication.PNG) | ![Add New Driving License Application 2](screenshots/AddNewDrivingLicenseApplication2.PNG) |
- 
+
 | Update Application | Application Details |
 |---|---|
 | ![Update Driving License Application](screenshots/UpdateDrivingLicenseApplication.PNG) | ![Local Driving License Application Info](screenshots/LocalDrivingLicenseApplicationsInfo.PNG) |
- 
+
 ### Test Appointments
 | Vision Test Appointments | Schedule Test | Take Test |
 |---|---|---|
 | ![Vision Test Appointment](screenshots/VisionTestAppointment.PNG) | ![Schedule Test](screenshots/ScheduleTest.PNG) | ![Take Test](screenshots/TakeTest.PNG) |
- 
+
 ### Licenses
 | Issue License (First Time) | Show License Info |
 |---|---|
 | ![Issue Driver License First Time](screenshots/IssueDriverLicenseFirstTime.PNG) | ![Show License Info](screenshots/ShowLicenseInfo.PNG) |
- 
+
 ### Person License History
 ![Person License History](screenshots/PersonLicenseHistory.PNG)
- 
+
 ### International License Applications
 ![International License Applications](screenshots/InternationalLicenseApplicationsList.PNG)
- 
+
 ![Add International Application](screenshots/AddInternationalApplication.PNG)
- 
+
 ### Renew & Replace License
 | Renew Local Driving License | Replacement License |
 |---|---|
 | ![Renew Local Driving License Application](screenshots/RenewLocalDrivingLicenseApplication.PNG) | ![Replacement License Application](screenshots/ReplacementLicenseApplication.PNG) |
- 
+
+### Detained Licenses
+![Detained Licenses List](screenshots/DetainedLicensesList.PNG)
+
+| Detain License | Release Detained License |
+|---|---|
+| ![Detain License Application](screenshots/DetainLicenseApplication.PNG) | ![Release Detained License Application](screenshots/ReleaseDetainedLicenseApplication.PNG) |
+
 ---
- 
+
 ## 📁 Project Structure
- 
+
 ```
 DVLD/
 ├── DVLDBusinessLayer/         # Business logic layer
@@ -220,18 +240,18 @@ DVLD/
 ├── Database/              # SQL scripts / backup
 └── screenshots/           # README images
 ```
- 
+
 > _Adjust folder names to match your solution._
- 
+
 ---
- 
+
 ## ⚙️ Getting Started
- 
+
 ### Prerequisites
 - Visual Studio 2022 (or later)
 - SQL Server (Express is enough)
 - .NET Framework / .NET SDK matching the project
- 
+
 ### Setup
 1. Clone the repository:
    ```bash
@@ -240,11 +260,11 @@ DVLD/
 2. Restore the database from the `Database` folder (script or `.bak`).
 3. Update the connection string in the Data Access layer.
 4. Open the solution in Visual Studio and run the project.
- 
+
 ---
- 
+
 ## 🗺️ Roadmap
- 
+
 - [x] Login system
 - [x] Main screen and navigation
 - [x] People management
@@ -257,28 +277,28 @@ DVLD/
 - [x] Issue first-time license and license history
 - [x] International license applications
 - [x] Renew and replace licenses
-- [ ] Detain / release licenses
+- [x] Detain / release licenses
 - [ ] Drivers
+- [ ] Improvements to the Applications page
 - [ ] Reports and improved validation
- 
+
 ---
- 
+
 ## 🙏 Credits
- 
+
 - **Icons:** [Flaticon](https://www.flaticon.com) – thanks to the Flaticon authors for the icons used in the application.
 - **UI Controls:**
   - [ReaLTaiizor](https://github.com/Taiizor/ReaLTaiizor)
   - [MaterialSkin](https://github.com/IgnaceMaes/MaterialSkin)
- 
+
 ---
- 
+
 ## 👤 Author
- 
+
 **Mahmoud Abdelhady** – [LinkedIn](https://linkedin.com/in/mahmoud-abdelhady1/) – [GitHub](https://github.com/devMahmoud0)
- 
+
 ---
- 
+
 ## 📄 License
- 
+
 _Specify a license (e.g., MIT) or remove this section._
- 
