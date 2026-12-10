@@ -216,7 +216,7 @@ namespace DVLD.Applications.Local_Driving_License
             ctrlPersonCardWithFilter1.FilterFocus();
         }
 
-        private void btnCLose_Click(object sender, EventArgs e)
+        private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
         }
