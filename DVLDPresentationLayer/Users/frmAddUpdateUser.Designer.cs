@@ -47,7 +47,7 @@
             this.lblUserID = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.btnSave = new ReaLTaiizor.Controls.MaterialButton();
-            this.btnCLose = new ReaLTaiizor.Controls.MaterialButton();
+            this.btnClose = new ReaLTaiizor.Controls.MaterialButton();
             this.tabControl1.SuspendLayout();
             this.tpPersonalInfo.SuspendLayout();
             this.tpLoginInfo.SuspendLayout();
@@ -441,29 +441,29 @@
             this.btnSave.UseVisualStyleBackColor = true;
             this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
             // 
-            // btnCLose
+            // btnClose
             // 
-            this.btnCLose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnCLose.AutoSize = false;
-            this.btnCLose.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btnCLose.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnCLose.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnCLose.Depth = 0;
-            this.btnCLose.HighEmphasis = true;
-            this.btnCLose.Icon = global::DVLD.Properties.Resources.circle_xmark;
-            this.btnCLose.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btnCLose.Location = new System.Drawing.Point(632, 584);
-            this.btnCLose.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.btnCLose.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btnCLose.Name = "btnCLose";
-            this.btnCLose.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnCLose.Size = new System.Drawing.Size(110, 36);
-            this.btnCLose.TabIndex = 14;
-            this.btnCLose.Text = "Close";
-            this.btnCLose.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnCLose.UseAccentColor = false;
-            this.btnCLose.UseVisualStyleBackColor = true;
-            this.btnCLose.Click += new System.EventHandler(this.btnCLose_Click);
+            this.btnClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnClose.AutoSize = false;
+            this.btnClose.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btnClose.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnClose.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnClose.Depth = 0;
+            this.btnClose.HighEmphasis = true;
+            this.btnClose.Icon = global::DVLD.Properties.Resources.circle_xmark;
+            this.btnClose.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btnClose.Location = new System.Drawing.Point(632, 584);
+            this.btnClose.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.btnClose.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btnClose.Name = "btnClose";
+            this.btnClose.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnClose.Size = new System.Drawing.Size(110, 36);
+            this.btnClose.TabIndex = 14;
+            this.btnClose.Text = "Close";
+            this.btnClose.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnClose.UseAccentColor = false;
+            this.btnClose.UseVisualStyleBackColor = true;
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // frmAddUpdateUser
             // 
@@ -471,7 +471,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(900, 636);
             this.Controls.Add(this.btnSave);
-            this.Controls.Add(this.btnCLose);
+            this.Controls.Add(this.btnClose);
             this.Controls.Add(this.tabControl1);
             this.Controls.Add(this.lblTitle);
             this.FormStyle = ReaLTaiizor.Enum.Material.FormStyles.ActionBar_None;
@@ -498,7 +498,7 @@
         private System.Windows.Forms.TabPage tpPersonalInfo;
         private System.Windows.Forms.TabPage tpLoginInfo;
         private People.Controls.ctrlPersonCardWithFilter ctrlPersonCardWithFilter1;
-        private ReaLTaiizor.Controls.MaterialButton btnCLose;
+        private ReaLTaiizor.Controls.MaterialButton btnClose;
         private ReaLTaiizor.Controls.MaterialButton btnSave;
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtPassword;
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtUserName;

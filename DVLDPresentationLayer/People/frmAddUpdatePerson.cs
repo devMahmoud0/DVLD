@@ -352,7 +352,7 @@ namespace DVLD.People
 
             if (!ValidateFields())
             {
-                //Here we dont continue becuase the form is not valid
+                //Here we dont continue because the form is not valid
                 MaterialMessageBox.Show("Some fields are not valid!", "Validation Error",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
