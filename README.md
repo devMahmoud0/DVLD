@@ -37,8 +37,8 @@ A desktop application for managing driving license services: from registering pe
 | International License Applications | List applications, add a new application to issue an international license, and view person/license details and license history | ✅ Done |
 | Renew License | Renew an expired local driving license (the license must be active) | ✅ Done |
 | Replace License | Issue a replacement for a lost or damaged license | ✅ Done |
-| Manage Applications | Access the local and international license applications lists | ✅ Done |
-| Drivers | Manage drivers and their license history | ⬜ Not started |
+| Applications Dashboard | Statistics on the Applications page: totals for people, users, applications, drivers, active and detained licenses, applications by status, and test pass rate | 🚧 In progress (licenses per month and recent activity coming soon) |
+| Manage Drivers | View and filter drivers, show person info, view license history, and issue an international license | ✅ Done |
 | Detained Licenses List | View detained licenses with their release status, and open person details, license details, or license history | ✅ Done |
 | Detain / Release License | Detain a license with fine fees and release a detained license | ✅ Done |
 
@@ -57,11 +57,20 @@ A desktop application for managing driving license services: from registering pe
   - Show person details, license details, or the person's license history.
 - **Detain License Application:** find a license by ID, review its details, and detain it with fine fees.
 - **Release Detained License Application:** find a detained license and release it, with application fees, fine fees, and total fees shown.
-- **Manage Applications:** the screen for the local and international license applications lists. With this, all screens of the **Applications** section are complete.
+- **Manage Drivers**
+  - View the list of drivers (driver ID, person ID, national no., full name, date, active licenses) with a record counter.
+  - Filter the list.
+  - Show a driver's person info and license history.
+  - Issue an international license for a driver.
+- **Applications Dashboard:** the Applications page now opens with a dashboard of statistics:
+  - Totals for people, users, applications, drivers, active licenses, and detained licenses.
+  - Applications by status (new, completed, cancelled).
+  - Test pass rate for the Vision, Written, and Street tests.
+- **UI improvements:** refreshed icons and layout in the top menus (Applications and Account Settings) and the main screen.
+- **Validations:** added input validations across the application.
 
 **In progress / next:**
-- Drivers screen.
-- Improvements to the Applications page.
+- Dashboard: licenses issued per month and recent activity.
 
 ### Update 5
 
@@ -139,7 +148,7 @@ A desktop application for managing driving license services: from registering pe
 
 | Update | Changes |
 |--------|---------|
-| Latest Update | Added Detained Licenses List, Detain License Application, Release Detained License Application, and Manage Applications (Applications section complete) |
+| Latest Update | Added Detained Licenses List, Detain License Application, Release Detained License Application, Manage Drivers, Applications Dashboard, UI improvements, and validations |
 | Update 5 | Added Renew Local Driving License Application and Replacement License Application |
 | Update 4 | Added International License Applications (list, new application, person/license details, and license history) |
 | Update 3 | Added Local Driving License Applications, Test Appointments, Issue License (First Time), Show License Info, and Person License History |
@@ -221,6 +230,9 @@ A desktop application for managing driving license services: from registering pe
 |---|---|
 | ![Renew Local Driving License Application](screenshots/RenewLocalDrivingLicenseApplication.PNG) | ![Replacement License Application](screenshots/ReplacementLicenseApplication.PNG) |
 
+### Manage Drivers
+![Manage Drivers](screenshots/ManageDrivers.PNG)
+
 ### Detained Licenses
 ![Detained Licenses List](screenshots/DetainedLicensesList.PNG)
 
@@ -278,9 +290,10 @@ DVLD/
 - [x] International license applications
 - [x] Renew and replace licenses
 - [x] Detain / release licenses
-- [ ] Drivers
-- [ ] Improvements to the Applications page
-- [ ] Reports and improved validation
+- [x] Drivers
+- [x] Improvements to the Applications page (dashboard, UI, and validations)
+- [ ] Dashboard: licenses issued per month and recent activity
+- [ ] Reports
 
 ---
 
