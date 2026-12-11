@@ -41,6 +41,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="clsDashboardDataAccess.cs" />
     <Compile Include="clsInternationalLicenseDataAccess.cs" />
     <Compile Include="clsApplicationDataAccess.cs" />
     <Compile Include="clsApplicationTypeDataAccess.cs" />
