@@ -6,6 +6,7 @@ using DVLD.Applications.Release_Detained_License;
 using DVLD.Applications.Renew_Local_License;
 using DVLD.Applications.ReplaceLostOrDamagedLicense;
 using DVLD.Controls;
+using DVLD.Drivers;
 using DVLD.Global_Classes;
 using DVLD.Licenses.Detain_Licenses;
 using DVLD.People;
@@ -38,6 +39,7 @@ namespace DVLD
 
         private frmLogin _frmLogin;
 
+        private DataTable _dtDashboardStats;
 
         public frmMain(frmLogin frm)
         {
@@ -52,6 +54,8 @@ namespace DVLD
         {
             materialDrawer1.ShowIconsWhenHidden = true;
             materialDrawer1.Invalidate();
+
+            InitializeAllTabs();
 
             // ------------ [User Menu / Avatar Dropdown] ------------
             if (clsGlobal.CurrentUser.PersonInfo.ImagePath != "")
@@ -114,7 +118,63 @@ namespace DVLD
 
         // ------------------------------- [ Control Tab ] ------------------------------- //
 
+        // ------------------------------------------------------------------------- //
         // ---------- [Applications Tab] ---------- //
+
+        // ---------- [Stats Dashboard] ---------- //
+
+        private void _LoadMainStats()
+        {
+            lblPeopleCount.Text = _dtDashboardStats.Rows[0]["PeopleCount"].ToString();
+            lblUsersCount.Text = _dtDashboardStats.Rows[0]["UsersCount"].ToString();
+            lblApplicationsCount.Text = _dtDashboardStats.Rows[0]["ApplicationsCount"].ToString();
+            lblDriversCount.Text = _dtDashboardStats.Rows[0]["DriversCount"].ToString();
+            lblActiveLicensesCount.Text = _dtDashboardStats.Rows[0]["ActiveLicenses"].ToString();
+            lblDetainedLicensesCount.Text = _dtDashboardStats.Rows[0]["DetainedLicenses"].ToString();
+        }
+
+        private void _LoadTestPassRateStats()
+        {
+            pbarVision.Value = Convert.ToInt32(_dtDashboardStats.Rows[0]["VisionPassPercentage"]);
+            pbarWritten.Value = Convert.ToInt32(_dtDashboardStats.Rows[0]["WrittenPassPercentage"]);
+            pbarStreet.Value = Convert.ToInt32(_dtDashboardStats.Rows[0]["StreetPassPercentage"]);
+
+            lblVisionPassRate.Text = Convert.ToInt32(_dtDashboardStats.Rows[0]["VisionPassPercentage"]).ToString() + "%";
+            lblWrittenPassRate.Text = Convert.ToInt32(_dtDashboardStats.Rows[0]["WrittenPassPercentage"]).ToString() + "%";
+            lblStreetPassRate.Text = Convert.ToInt32(_dtDashboardStats.Rows[0]["StreetPassPercentage"]).ToString() + "%";
+        }
+
+        private void _LoadApplicationsStatsByStatus()
+        {
+            int StatusNewApplicationsCount = Convert.ToInt32(_dtDashboardStats.Rows[0]["StatusNewApplications"]);
+            int StatusCompletedApplicationsCount = Convert.ToInt32(_dtDashboardStats.Rows[0]["StatusCompletedApplications"]);
+            int StatusCancelledApplicationsCount = Convert.ToInt32(_dtDashboardStats.Rows[0]["StatusCancelledApplications"]);
+
+            int TotalValues = StatusNewApplicationsCount + StatusCompletedApplicationsCount + StatusCancelledApplicationsCount;
+
+            pbarStatusNewApplications.Value = (int)(((double)StatusNewApplicationsCount / TotalValues) * 100);
+            pbarStatusCompletedApplications.Value = (int)(((double)StatusCompletedApplicationsCount / TotalValues) * 100);
+            pbarStatusCancelledApplications.Value = (int)(((double)StatusCancelledApplicationsCount / TotalValues) * 100);
+
+            lblStatusNewApplications.Text = Convert.ToInt32(_dtDashboardStats.Rows[0]["StatusNewApplications"]).ToString();
+            lblStatusCompletedApplications.Text = Convert.ToInt32(_dtDashboardStats.Rows[0]["StatusCompletedApplications"]).ToString();
+            lblStatusCancelledApplications.Text = Convert.ToInt32(_dtDashboardStats.Rows[0]["StatusCancelledApplications"]).ToString();
+        }
+
+        private void frmMain_Activated(object sender, EventArgs e)
+        {
+            _dtDashboardStats = clsDashboard.GetDashboardStats();
+
+            _LoadMainStats();
+
+            _LoadTestPassRateStats();
+
+            _LoadApplicationsStatsByStatus();
+
+        }
+
+        // ---------- [Stats Dashboard] ---------- //
+
         // Manage Application Types
         private void tsmiManageApplicationTypes_Click(object sender, EventArgs e)
         {
@@ -172,7 +232,7 @@ namespace DVLD
         }
 
         // Release Detained Driving License
-        private void tmsiReleaseDetainedDrivingLicense_Click(object sender, EventArgs e)
+        private void tsmiReleaseDetainedDrivingLicense_Click(object sender, EventArgs e)
         {
             frmReleaseDetainedLicenseApplication frm = new frmReleaseDetainedLicenseApplication();
             frm.ShowDialog();
@@ -184,43 +244,9 @@ namespace DVLD
             frmLocalDrivingLicesnseApplicationsList frm = new frmLocalDrivingLicesnseApplicationsList();
             frm.ShowDialog();
         }
-        // ---------- [Applications Tab] ---------- //
-
-        // ------------------------------------------------------------------------- //
-
-        // ------- [People And Users Tab] ------- //
-        private void tcMain_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            // ------------ [ People Tab ] ------------ //
-
-            if (tcMain.SelectedTab == PeopleTab && PeopleTab.Controls.Count == 0)
-            {
-                frmListPeople frm = new frmListPeople();
-                frm.TopLevel = false;
-                frm.FormBorderStyle = FormBorderStyle.None;
-                frm.Dock = DockStyle.Fill;
-                PeopleTab.Controls.Add(frm);
-                frm.Show();
-            }
-
-            // ------------ [ Users Tab ] ------------ //
-
-            if (tcMain.SelectedTab == UsersTab && UsersTab.Controls.Count == 0)
-            {
-                frmManageUsers frm = new frmManageUsers();
-                frm.TopLevel = false;
-                frm.FormBorderStyle = FormBorderStyle.None;
-                frm.Dock = DockStyle.Fill;
-                UsersTab.Controls.Add(frm);
-                frm.Show();
-            }
-        }
-        // ------- [People And Users Tab] ------- //
-
-        // ------------------------------------------------------------------------- //
 
         // ------- [Detain Licenses] ------- //
-        
+
         // Manage Detained Licenses
         private void tsmiManageDetainedLicenses_Click(object sender, EventArgs e)
         {
@@ -242,8 +268,47 @@ namespace DVLD
             frm.ShowDialog();
         }
 
-
         // ------- [Detain Licenses] ------- //
+
+        // ---------- [Applications Tab] ---------- //
+        // ------------------------------------------------------------------------- //
+
+
+
+        // ------------------------------------------------------------------------- //
+
+        // ------- [People & Users & Drivers Tab] ------- //
+
+        private void ShowFormInTab(Form ChildForm, System.Windows.Forms.TabPage Tab)
+        {
+            ChildForm.TopLevel = false;
+            ChildForm.FormBorderStyle = FormBorderStyle.None;
+            ChildForm.Dock = DockStyle.Fill;
+
+            Tab.Controls.Add(ChildForm);
+            ChildForm.Show();
+        }
+
+        private void InitializeAllTabs()
+        {
+            // People Tab
+            frmListPeople PeopleForm = new frmListPeople();
+            ShowFormInTab(PeopleForm, PeopleTab) ;
+
+            // Users Tab
+            frmManageUsers UsersForm = new frmManageUsers();
+            ShowFormInTab(UsersForm, UsersTab);
+
+            // Drivers Tab
+            frmManageDrivers DriversForm = new frmManageDrivers();
+            ShowFormInTab(DriversForm, DriversTab);
+        }
+
+        // ------- [People And Users And Drivers Tab] ------- //
+
+        // ------------------------------------------------------------------------- //
+
+
 
         // ------------------------------------------------------------------------- //
 
@@ -301,6 +366,7 @@ namespace DVLD
             _SignOut();
         }
         // ------- [Account Settings Tab] ------- //
+        // ------------------------------------------------------------------------- //
 
         // ------------------------------- [ Control Tab ] ------------------------------- //
 
