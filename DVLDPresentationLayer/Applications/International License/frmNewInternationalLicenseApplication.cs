@@ -1,6 +1,7 @@
 ﻿using DVLD.Global_Classes;
 using DVLD.Licenses;
 using DVLD.Licenses.International_Licenses;
+using DVLD.Licenses.Local_Licenses.Controls;
 using DVLD.Properties;
 using DVLDBusinessLayer;
 using ReaLTaiizor.Colors;
@@ -23,10 +24,16 @@ namespace DVLD.Applications.International_License
     public partial class frmNewInternationalLicenseApplication : MaterialForm
     {
         private int _InternationalLicenseID = -1;
+        private int _LocalLicenseID = -1;
 
         public frmNewInternationalLicenseApplication()
         {
             InitializeComponent();
+        }
+        public frmNewInternationalLicenseApplication(int LicenseID)
+        {
+            InitializeComponent();
+            _LocalLicenseID = LicenseID;
         }
 
         private void ctrlDriverLicenseInfoWithFilter1_OnLicenseSelected(int obj)
@@ -80,6 +87,12 @@ namespace DVLD.Applications.International_License
             lblExpirationDate.Text = clsFormat.DateToShort(DateTime.Now.AddYears(1)); // Add one year.
             lblFees.Text = clsApplicationType.Find((int)clsApplication.enApplicationType.NewInternationalLicense).Fees.ToString();
             lblCreatedByUser.Text = clsGlobal.CurrentUser.UserName;
+        }
+
+        private void frmNewInternationalLicenseApplication_Shown(object sender, EventArgs e)
+        {
+            if (_LocalLicenseID != -1)
+                ctrlDriverLicenseInfoWithFilter1.LoadLicenseInfo(_LocalLicenseID);
         }
 
         private void lblShowLicensesHistory_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
@@ -149,10 +162,11 @@ namespace DVLD.Applications.International_License
             lblShowLicensesInfo.Enabled = true;
         }
 
-        private void btnCLose_Click(object sender, EventArgs e)
+        private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
         }
+
 
     }
 }
