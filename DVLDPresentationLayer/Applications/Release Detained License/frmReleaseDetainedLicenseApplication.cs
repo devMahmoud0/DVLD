@@ -49,12 +49,14 @@ namespace DVLD.Applications.Release_Detained_License
 
             if (_SelectedLicenseID == -1)
             {
+                btnReleaseLicense.Enabled = false;
                 return;
             }
 
             // ToDo: make sure the license is not detained already.
             if (!ctrlDriverLicenseInfoWithFilter1.SelectedLicenseInfo.IsDetained)
             {
+                btnReleaseLicense.Enabled = false;
                 MaterialMessageBox.Show("Selected License is not detained, choose another one.", "Not Allowed",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
@@ -128,7 +130,7 @@ namespace DVLD.Applications.Release_Detained_License
             lblShowLicenseInfo.Enabled = true;
         }
 
-        private void btnCLose_Click(object sender, EventArgs e)
+        private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
         }

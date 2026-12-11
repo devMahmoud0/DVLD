@@ -35,6 +35,13 @@ namespace DVLD.Applications.Release_Detained_License
 
             _dtDetainedLicenses = clsDetainedLicense.GetAllDetainedLicenses();
 
+            if (_dtDetainedLicenses.Rows.Count == 0)
+            {
+                cbFilterBy.Enabled = false;
+                mtxtSearch.Enabled = false;
+            }
+            else { cbFilterBy.Enabled = true; mtxtSearch.Enabled = true; }
+
             dgvDetainedLicenses.DataSource = _dtDetainedLicenses;
             lblNumberOfRecords.Text = dgvDetainedLicenses.Rows.Count.ToString();
 
@@ -64,7 +71,7 @@ namespace DVLD.Applications.Release_Detained_License
                 dgvDetainedLicenses.Columns[7].HeaderText = "Full Name";
                 dgvDetainedLicenses.Columns[7].Width = 330;
 
-                dgvDetainedLicenses.Columns[8].HeaderText = "Rlease App.ID";
+                dgvDetainedLicenses.Columns[8].HeaderText = "Release App.ID";
                 dgvDetainedLicenses.Columns[8].Width = 150;
 
             }
@@ -98,7 +105,7 @@ namespace DVLD.Applications.Release_Detained_License
                     break;
             }
 
-            // Reset the filters in case nothing selected or filter value conains nothing.
+            // Reset the filters in case nothing selected or filter value contains nothing.
             if (mtxtSearch.Text.Trim() == "" || FilterColumn == "None")
             {
                 _dtDetainedLicenses.DefaultView.RowFilter = "";
@@ -272,6 +279,9 @@ namespace DVLD.Applications.Release_Detained_License
 
         private void cmsApplications_Opening(object sender, CancelEventArgs e)
         {
+            if (dgvDetainedLicenses.Rows.Count == 0)
+                return;
+
             tsmiReleaseLicense.Enabled = !(bool)dgvDetainedLicenses.CurrentRow.Cells[3].Value;
         }
 

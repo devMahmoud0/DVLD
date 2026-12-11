@@ -39,6 +39,7 @@ namespace DVLD.Licenses.Detain_Licenses
             txtFineFees.Text = "";
             lblDetainDate.Text = clsFormat.DateToShort(DateTime.Now);
             lblCreatedByUser.Text = clsGlobal.CurrentUser.UserName;
+            btnDetainLicense.Enabled = false;
         }
 
         private void ctrlDriverLicenseInfoWithFilter1_OnLicenseSelected(int obj)
@@ -58,6 +59,7 @@ namespace DVLD.Licenses.Detain_Licenses
             // ToDo: make sure the license is not detained already.
             if (ctrlDriverLicenseInfoWithFilter1.SelectedLicenseInfo.IsDetained)
             {
+                btnDetainLicense.Enabled = false;
                 MaterialMessageBox.Show("Selected License is already detained, choose another one.", "Not Allowed",
                             MessageBoxButtons.OK, MessageBoxIcon.Error, MessageBoxDefaultButton.Button1,
                             UseRichTextBox: false, buttonsPosition: MaterialFlexibleForm.ButtonsPosition.Center);
@@ -158,7 +160,7 @@ namespace DVLD.Licenses.Detain_Licenses
             }
         }
 
-        private void btnCLose_Click(object sender, EventArgs e)
+        private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
         }
