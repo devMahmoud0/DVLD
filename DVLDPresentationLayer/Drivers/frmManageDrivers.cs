@@ -117,7 +117,7 @@ namespace DVLD.Drivers
             else
                 _dtAllDrivers.DefaultView.RowFilter = string.Format("[{0}] LIKE '{1}%'", FilterColumn, mtxtSearch.Text.Trim());
 
-            lblNumberOfRecords.Text = _dtAllDrivers.Rows.Count.ToString();
+            lblNumberOfRecords.Text = dgvDrivers.Rows.Count.ToString();
         }
 
         private void mtxtSearch_KeyPress(object sender, KeyPressEventArgs e)
