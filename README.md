@@ -249,7 +249,7 @@ DVLD/
 ├── DVLDBusinessLayer/         # Business logic layer
 ├── DVLDDataAccess/       # Database access layer
 ├── DVLDPresentationLayer/     # Windows Forms UI
-├── Database/              # SQL scripts / backup
+├── Database/              # DVLD_Database.sql (database script)
 └── screenshots/           # README images
 ```
 
@@ -269,9 +269,20 @@ DVLD/
    ```bash
    git clone https://github.com/devMahmoud0/DVLD.git
    ```
-2. Restore the database from the `Database` folder (script or `.bak`).
-3. Update the connection string in the Data Access layer.
-4. Open the solution in Visual Studio and run the project.
+2. Set up the database using the SQL script `DVLD_Database.sql` in the `Database` folder:
+   1. Open **SQL Server Management Studio (SSMS)** and connect to your SQL Server instance.
+   2. Open the script: **File → Open → File…** and select `Database/DVLD_Database.sql`.
+   3. Click **Execute** (or press `F5`) to run the script and create the database with its data.
+3. Update the connection string in the Data Access layer (`DVLDDataAccess`) to match your SQL Server instance name.
+4. Open the solution in Visual Studio, set `DVLDPresentationLayer` as the startup project, and run it.
+
+### Default Login
+
+Use the following credentials to sign in to the system:
+
+| Username | Password |
+|----------|----------|
+| `admin` | `admin` |
 
 ---
 
