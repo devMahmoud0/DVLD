@@ -11,7 +11,7 @@ A desktop application for managing driving license services: from registering pe
 > _Edit this list to match your project._
 
 - **Language:** C#
-- **Framework:** .NET (Windows Forms)
+- **Framework:** .NET Framework 4.8 (Windows Forms)
 - **Database:** Microsoft SQL Server
 - **Data Access:** ADO.NET
 - **Architecture:** 3-Tier (Presentation → Business Logic → Data Access)
@@ -253,16 +253,28 @@ DVLD/
 └── screenshots/           # README images
 ```
 
-> _Adjust folder names to match your solution._
+
+---
+
+## 📋 Requirements
+
+Make sure the following are installed before running the project:
+
+| Requirement | Details |
+|-------------|---------|
+| **Operating System** | Windows 10 or later (Windows Forms application) |
+| **IDE** | Visual Studio 2022 (version 17.13 or later) or newer, with the **.NET desktop development** workload |
+| **Framework** | .NET Framework 4.8 |
+| **Database** | SQL Server 2012 or later (Express edition is enough) |
+| **Database Tool** | SQL Server Management Studio (SSMS) |
+| **UI Library** | [ReaLTaiizor](https://www.nuget.org/packages/ReaLTaiizor) 3.8.2.1, restored automatically from NuGet on the first build |
+
+> **Note:** An internet connection is required on the first build so that Visual Studio can restore the NuGet packages.
+> The solution file uses the `.slnx` format, which is not supported by older versions of Visual Studio.
 
 ---
 
 ## ⚙️ Getting Started
-
-### Prerequisites
-- Visual Studio 2022 (or later)
-- SQL Server (Express is enough)
-- .NET Framework / .NET SDK matching the project
 
 ### Setup
 1. Clone the repository:
