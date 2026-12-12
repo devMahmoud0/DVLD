@@ -152,6 +152,9 @@ namespace DVLD
 
             int TotalValues = StatusNewApplicationsCount + StatusCompletedApplicationsCount + StatusCancelledApplicationsCount;
 
+            if (TotalValues == 0)
+                return;
+
             pbarStatusNewApplications.Value = (int)(((double)StatusNewApplicationsCount / TotalValues) * 100);
             pbarStatusCompletedApplications.Value = (int)(((double)StatusCompletedApplicationsCount / TotalValues) * 100);
             pbarStatusCancelledApplications.Value = (int)(((double)StatusCancelledApplicationsCount / TotalValues) * 100);
@@ -164,6 +167,9 @@ namespace DVLD
         private void frmMain_Activated(object sender, EventArgs e)
         {
             _dtDashboardStats = clsDashboard.GetDashboardStats();
+
+            if (_dtDashboardStats == null)
+                return;
 
             _LoadMainStats();
 

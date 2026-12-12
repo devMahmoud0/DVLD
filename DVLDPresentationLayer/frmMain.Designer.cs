@@ -33,6 +33,17 @@
             this.materialDrawer1 = new ReaLTaiizor.Controls.MaterialDrawer();
             this.tcMain = new ReaLTaiizor.Controls.MaterialTabControl();
             this.ApplicationsTab = new System.Windows.Forms.TabPage();
+            this.lostBorderPanel11 = new ReaLTaiizor.Controls.LostBorderPanel();
+            this.lblStatusCancelledApplications = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.pbarStatusCancelledApplications = new ReaLTaiizor.Controls.AloneProgressBar();
+            this.lblStatusCompletedApplications = new System.Windows.Forms.Label();
+            this.label17 = new System.Windows.Forms.Label();
+            this.pbarStatusCompletedApplications = new ReaLTaiizor.Controls.AloneProgressBar();
+            this.lblStatusNewApplications = new System.Windows.Forms.Label();
+            this.label19 = new System.Windows.Forms.Label();
+            this.pbarStatusNewApplications = new ReaLTaiizor.Controls.AloneProgressBar();
+            this.label20 = new System.Windows.Forms.Label();
             this.parrotFlatMenuStrip2 = new ReaLTaiizor.Controls.ParrotFlatMenuStrip();
             this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
             this.newDrivingLicenceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -54,10 +65,21 @@
             this.manageApplicationTypesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.manageTestTypesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lostBorderPanel9 = new ReaLTaiizor.Controls.LostBorderPanel();
+            this.label4 = new System.Windows.Forms.Label();
             this.label16 = new System.Windows.Forms.Label();
             this.lostBorderPanel10 = new ReaLTaiizor.Controls.LostBorderPanel();
+            this.label10 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
             this.lostBorderPanel8 = new ReaLTaiizor.Controls.LostBorderPanel();
+            this.lblStreetPassRate = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.pbarStreet = new ReaLTaiizor.Controls.AloneProgressBar();
+            this.lblWrittenPassRate = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.pbarWritten = new ReaLTaiizor.Controls.AloneProgressBar();
+            this.lblVisionPassRate = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.pbarVision = new ReaLTaiizor.Controls.AloneProgressBar();
             this.label14 = new System.Windows.Forms.Label();
             this.lostBorderPanel4 = new ReaLTaiizor.Controls.LostBorderPanel();
             this.pictureBox5 = new System.Windows.Forms.PictureBox();
@@ -106,30 +128,9 @@
             this.lblNameOfUser = new System.Windows.Forms.Label();
             this.pbPersonPicture = new ReaLTaiizor.Controls.ParrotPictureBox();
             this.pbLoggedInUser = new ReaLTaiizor.Controls.ParrotPictureBox();
-            this.pbarVision = new ReaLTaiizor.Controls.AloneProgressBar();
-            this.label1 = new System.Windows.Forms.Label();
-            this.lblVisionPassRate = new System.Windows.Forms.Label();
-            this.lblWrittenPassRate = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.pbarWritten = new ReaLTaiizor.Controls.AloneProgressBar();
-            this.lblStreetPassRate = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            this.pbarStreet = new ReaLTaiizor.Controls.AloneProgressBar();
-            this.lostBorderPanel11 = new ReaLTaiizor.Controls.LostBorderPanel();
-            this.lblStatusCancelledApplications = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.pbarStatusCancelledApplications = new ReaLTaiizor.Controls.AloneProgressBar();
-            this.lblStatusCompletedApplications = new System.Windows.Forms.Label();
-            this.label17 = new System.Windows.Forms.Label();
-            this.pbarStatusCompletedApplications = new ReaLTaiizor.Controls.AloneProgressBar();
-            this.lblStatusNewApplications = new System.Windows.Forms.Label();
-            this.label19 = new System.Windows.Forms.Label();
-            this.pbarStatusNewApplications = new ReaLTaiizor.Controls.AloneProgressBar();
-            this.label20 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
             this.tcMain.SuspendLayout();
             this.ApplicationsTab.SuspendLayout();
+            this.lostBorderPanel11.SuspendLayout();
             this.parrotFlatMenuStrip2.SuspendLayout();
             this.lostBorderPanel9.SuspendLayout();
             this.lostBorderPanel10.SuspendLayout();
@@ -149,7 +150,6 @@
             this.AccountSettingsTab.SuspendLayout();
             this.parrotFlatMenuStrip1.SuspendLayout();
             this.pUserMenu.SuspendLayout();
-            this.lostBorderPanel11.SuspendLayout();
             this.SuspendLayout();
             // 
             // materialDrawer1
@@ -218,6 +218,155 @@
             this.ApplicationsTab.Size = new System.Drawing.Size(1443, 763);
             this.ApplicationsTab.TabIndex = 0;
             this.ApplicationsTab.Text = "Applications";
+            // 
+            // lostBorderPanel11
+            // 
+            this.lostBorderPanel11.BackColor = System.Drawing.Color.White;
+            this.lostBorderPanel11.BorderColor = System.Drawing.Color.DodgerBlue;
+            this.lostBorderPanel11.Controls.Add(this.lblStatusCancelledApplications);
+            this.lostBorderPanel11.Controls.Add(this.label6);
+            this.lostBorderPanel11.Controls.Add(this.pbarStatusCancelledApplications);
+            this.lostBorderPanel11.Controls.Add(this.lblStatusCompletedApplications);
+            this.lostBorderPanel11.Controls.Add(this.label17);
+            this.lostBorderPanel11.Controls.Add(this.pbarStatusCompletedApplications);
+            this.lostBorderPanel11.Controls.Add(this.lblStatusNewApplications);
+            this.lostBorderPanel11.Controls.Add(this.label19);
+            this.lostBorderPanel11.Controls.Add(this.pbarStatusNewApplications);
+            this.lostBorderPanel11.Controls.Add(this.label20);
+            this.lostBorderPanel11.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.lostBorderPanel11.ForeColor = System.Drawing.Color.White;
+            this.lostBorderPanel11.Location = new System.Drawing.Point(32, 344);
+            this.lostBorderPanel11.Name = "lostBorderPanel11";
+            this.lostBorderPanel11.Padding = new System.Windows.Forms.Padding(5);
+            this.lostBorderPanel11.ShowText = true;
+            this.lostBorderPanel11.Size = new System.Drawing.Size(432, 160);
+            this.lostBorderPanel11.TabIndex = 37;
+            // 
+            // lblStatusCancelledApplications
+            // 
+            this.lblStatusCancelledApplications.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
+            this.lblStatusCancelledApplications.ForeColor = System.Drawing.Color.Black;
+            this.lblStatusCancelledApplications.Location = new System.Drawing.Point(376, 116);
+            this.lblStatusCancelledApplications.Name = "lblStatusCancelledApplications";
+            this.lblStatusCancelledApplications.Size = new System.Drawing.Size(45, 24);
+            this.lblStatusCancelledApplications.TabIndex = 34;
+            this.lblStatusCancelledApplications.Text = "0";
+            this.lblStatusCancelledApplications.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 11.25F);
+            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label6.Location = new System.Drawing.Point(16, 118);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(74, 20);
+            this.label6.TabIndex = 35;
+            this.label6.Text = "Cancelled";
+            // 
+            // pbarStatusCancelledApplications
+            // 
+            this.pbarStatusCancelledApplications.BackColor = System.Drawing.Color.Transparent;
+            this.pbarStatusCancelledApplications.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusCancelledApplications.BaseColor = System.Drawing.Color.WhiteSmoke;
+            this.pbarStatusCancelledApplications.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusCancelledApplications.Location = new System.Drawing.Point(120, 121);
+            this.pbarStatusCancelledApplications.Maximum = 100;
+            this.pbarStatusCancelledApplications.Minimum = 0;
+            this.pbarStatusCancelledApplications.Name = "pbarStatusCancelledApplications";
+            this.pbarStatusCancelledApplications.Size = new System.Drawing.Size(248, 16);
+            this.pbarStatusCancelledApplications.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusCancelledApplications.TabIndex = 36;
+            this.pbarStatusCancelledApplications.Text = "aloneProgressBar3";
+            this.pbarStatusCancelledApplications.Value = 0;
+            // 
+            // lblStatusCompletedApplications
+            // 
+            this.lblStatusCompletedApplications.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
+            this.lblStatusCompletedApplications.ForeColor = System.Drawing.Color.Black;
+            this.lblStatusCompletedApplications.Location = new System.Drawing.Point(376, 84);
+            this.lblStatusCompletedApplications.Name = "lblStatusCompletedApplications";
+            this.lblStatusCompletedApplications.Size = new System.Drawing.Size(45, 24);
+            this.lblStatusCompletedApplications.TabIndex = 31;
+            this.lblStatusCompletedApplications.Text = "0";
+            this.lblStatusCompletedApplications.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label17
+            // 
+            this.label17.AutoSize = true;
+            this.label17.Font = new System.Drawing.Font("Segoe UI", 11.25F);
+            this.label17.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label17.Location = new System.Drawing.Point(16, 86);
+            this.label17.Name = "label17";
+            this.label17.Size = new System.Drawing.Size(83, 20);
+            this.label17.TabIndex = 32;
+            this.label17.Text = "Completed";
+            // 
+            // pbarStatusCompletedApplications
+            // 
+            this.pbarStatusCompletedApplications.BackColor = System.Drawing.Color.Transparent;
+            this.pbarStatusCompletedApplications.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusCompletedApplications.BaseColor = System.Drawing.Color.WhiteSmoke;
+            this.pbarStatusCompletedApplications.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusCompletedApplications.Location = new System.Drawing.Point(120, 89);
+            this.pbarStatusCompletedApplications.Maximum = 100;
+            this.pbarStatusCompletedApplications.Minimum = 0;
+            this.pbarStatusCompletedApplications.Name = "pbarStatusCompletedApplications";
+            this.pbarStatusCompletedApplications.Size = new System.Drawing.Size(248, 16);
+            this.pbarStatusCompletedApplications.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusCompletedApplications.TabIndex = 33;
+            this.pbarStatusCompletedApplications.Text = "aloneProgressBar2";
+            this.pbarStatusCompletedApplications.Value = 0;
+            // 
+            // lblStatusNewApplications
+            // 
+            this.lblStatusNewApplications.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
+            this.lblStatusNewApplications.ForeColor = System.Drawing.Color.Black;
+            this.lblStatusNewApplications.Location = new System.Drawing.Point(376, 49);
+            this.lblStatusNewApplications.Name = "lblStatusNewApplications";
+            this.lblStatusNewApplications.Size = new System.Drawing.Size(45, 24);
+            this.lblStatusNewApplications.TabIndex = 16;
+            this.lblStatusNewApplications.Text = "0";
+            this.lblStatusNewApplications.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label19
+            // 
+            this.label19.AutoSize = true;
+            this.label19.Font = new System.Drawing.Font("Segoe UI", 11.25F);
+            this.label19.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label19.Location = new System.Drawing.Point(16, 51);
+            this.label19.Name = "label19";
+            this.label19.Size = new System.Drawing.Size(39, 20);
+            this.label19.TabIndex = 16;
+            this.label19.Text = "New";
+            // 
+            // pbarStatusNewApplications
+            // 
+            this.pbarStatusNewApplications.BackColor = System.Drawing.Color.Transparent;
+            this.pbarStatusNewApplications.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusNewApplications.BaseColor = System.Drawing.Color.WhiteSmoke;
+            this.pbarStatusNewApplications.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusNewApplications.Location = new System.Drawing.Point(120, 54);
+            this.pbarStatusNewApplications.Maximum = 100;
+            this.pbarStatusNewApplications.Minimum = 0;
+            this.pbarStatusNewApplications.Name = "pbarStatusNewApplications";
+            this.pbarStatusNewApplications.Size = new System.Drawing.Size(248, 16);
+            this.pbarStatusNewApplications.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStatusNewApplications.TabIndex = 30;
+            this.pbarStatusNewApplications.Text = "aloneProgressBar1";
+            this.pbarStatusNewApplications.Value = 0;
+            // 
+            // label20
+            // 
+            this.label20.AutoSize = true;
+            this.label20.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label20.ForeColor = System.Drawing.Color.Black;
+            this.label20.Location = new System.Drawing.Point(16, 20);
+            this.label20.Name = "label20";
+            this.label20.Size = new System.Drawing.Size(157, 20);
+            this.label20.TabIndex = 16;
+            this.label20.Text = "Applications by status";
+            this.label20.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // parrotFlatMenuStrip2
             // 
@@ -426,6 +575,17 @@
             this.lostBorderPanel9.Size = new System.Drawing.Size(432, 200);
             this.lostBorderPanel9.TabIndex = 28;
             // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 11.25F);
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label4.Location = new System.Drawing.Point(193, 90);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(47, 20);
+            this.label4.TabIndex = 37;
+            this.label4.Text = "Soon!";
+            // 
             // label16
             // 
             this.label16.AutoSize = true;
@@ -452,6 +612,17 @@
             this.lostBorderPanel10.ShowText = true;
             this.lostBorderPanel10.Size = new System.Drawing.Size(432, 200);
             this.lostBorderPanel10.TabIndex = 27;
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Font = new System.Drawing.Font("Segoe UI", 11.25F);
+            this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label10.Location = new System.Drawing.Point(193, 90);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(47, 20);
+            this.label10.TabIndex = 38;
+            this.label10.Text = "Soon!";
             // 
             // label15
             // 
@@ -487,6 +658,120 @@
             this.lostBorderPanel8.ShowText = true;
             this.lostBorderPanel8.Size = new System.Drawing.Size(432, 160);
             this.lostBorderPanel8.TabIndex = 25;
+            // 
+            // lblStreetPassRate
+            // 
+            this.lblStreetPassRate.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
+            this.lblStreetPassRate.ForeColor = System.Drawing.Color.Black;
+            this.lblStreetPassRate.Location = new System.Drawing.Point(376, 116);
+            this.lblStreetPassRate.Name = "lblStreetPassRate";
+            this.lblStreetPassRate.Size = new System.Drawing.Size(45, 24);
+            this.lblStreetPassRate.TabIndex = 34;
+            this.lblStreetPassRate.Text = "0%";
+            this.lblStreetPassRate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Font = new System.Drawing.Font("Segoe UI", 11.25F);
+            this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label12.Location = new System.Drawing.Point(16, 118);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(48, 20);
+            this.label12.TabIndex = 35;
+            this.label12.Text = "Street";
+            // 
+            // pbarStreet
+            // 
+            this.pbarStreet.BackColor = System.Drawing.Color.Transparent;
+            this.pbarStreet.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStreet.BaseColor = System.Drawing.Color.WhiteSmoke;
+            this.pbarStreet.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStreet.Location = new System.Drawing.Point(120, 121);
+            this.pbarStreet.Maximum = 100;
+            this.pbarStreet.Minimum = 0;
+            this.pbarStreet.Name = "pbarStreet";
+            this.pbarStreet.Size = new System.Drawing.Size(248, 16);
+            this.pbarStreet.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarStreet.TabIndex = 36;
+            this.pbarStreet.Text = "aloneProgressBar3";
+            this.pbarStreet.Value = 0;
+            // 
+            // lblWrittenPassRate
+            // 
+            this.lblWrittenPassRate.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
+            this.lblWrittenPassRate.ForeColor = System.Drawing.Color.Black;
+            this.lblWrittenPassRate.Location = new System.Drawing.Point(376, 84);
+            this.lblWrittenPassRate.Name = "lblWrittenPassRate";
+            this.lblWrittenPassRate.Size = new System.Drawing.Size(45, 24);
+            this.lblWrittenPassRate.TabIndex = 31;
+            this.lblWrittenPassRate.Text = "0%";
+            this.lblWrittenPassRate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Segoe UI", 11.25F);
+            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label8.Location = new System.Drawing.Point(16, 86);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(58, 20);
+            this.label8.TabIndex = 32;
+            this.label8.Text = "Written";
+            // 
+            // pbarWritten
+            // 
+            this.pbarWritten.BackColor = System.Drawing.Color.Transparent;
+            this.pbarWritten.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarWritten.BaseColor = System.Drawing.Color.WhiteSmoke;
+            this.pbarWritten.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarWritten.Location = new System.Drawing.Point(120, 89);
+            this.pbarWritten.Maximum = 100;
+            this.pbarWritten.Minimum = 0;
+            this.pbarWritten.Name = "pbarWritten";
+            this.pbarWritten.Size = new System.Drawing.Size(248, 16);
+            this.pbarWritten.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarWritten.TabIndex = 33;
+            this.pbarWritten.Text = "aloneProgressBar2";
+            this.pbarWritten.Value = 0;
+            // 
+            // lblVisionPassRate
+            // 
+            this.lblVisionPassRate.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
+            this.lblVisionPassRate.ForeColor = System.Drawing.Color.Black;
+            this.lblVisionPassRate.Location = new System.Drawing.Point(376, 49);
+            this.lblVisionPassRate.Name = "lblVisionPassRate";
+            this.lblVisionPassRate.Size = new System.Drawing.Size(45, 24);
+            this.lblVisionPassRate.TabIndex = 16;
+            this.lblVisionPassRate.Text = "0%";
+            this.lblVisionPassRate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 11.25F);
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label1.Location = new System.Drawing.Point(16, 51);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(49, 20);
+            this.label1.TabIndex = 16;
+            this.label1.Text = "Vision";
+            // 
+            // pbarVision
+            // 
+            this.pbarVision.BackColor = System.Drawing.Color.Transparent;
+            this.pbarVision.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarVision.BaseColor = System.Drawing.Color.WhiteSmoke;
+            this.pbarVision.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarVision.Location = new System.Drawing.Point(120, 54);
+            this.pbarVision.Maximum = 100;
+            this.pbarVision.Minimum = 0;
+            this.pbarVision.Name = "pbarVision";
+            this.pbarVision.Size = new System.Drawing.Size(248, 16);
+            this.pbarVision.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.pbarVision.TabIndex = 30;
+            this.pbarVision.Text = "aloneProgressBar1";
+            this.pbarVision.Value = 0;
             // 
             // label14
             // 
@@ -548,9 +833,9 @@
             this.lblDetainedLicensesCount.ForeColor = System.Drawing.Color.Black;
             this.lblDetainedLicensesCount.Location = new System.Drawing.Point(72, 11);
             this.lblDetainedLicensesCount.Name = "lblDetainedLicensesCount";
-            this.lblDetainedLicensesCount.Size = new System.Drawing.Size(37, 30);
+            this.lblDetainedLicensesCount.Size = new System.Drawing.Size(25, 30);
             this.lblDetainedLicensesCount.TabIndex = 10;
-            this.lblDetainedLicensesCount.Text = "23";
+            this.lblDetainedLicensesCount.Text = "0";
             // 
             // lostBorderPanel5
             // 
@@ -600,9 +885,9 @@
             this.lblActiveLicensesCount.ForeColor = System.Drawing.Color.Black;
             this.lblActiveLicensesCount.Location = new System.Drawing.Point(72, 11);
             this.lblActiveLicensesCount.Name = "lblActiveLicensesCount";
-            this.lblActiveLicensesCount.Size = new System.Drawing.Size(60, 30);
+            this.lblActiveLicensesCount.Size = new System.Drawing.Size(25, 30);
             this.lblActiveLicensesCount.TabIndex = 10;
-            this.lblActiveLicensesCount.Text = "1,019";
+            this.lblActiveLicensesCount.Text = "0";
             // 
             // lostBorderPanel6
             // 
@@ -652,9 +937,9 @@
             this.lblDriversCount.ForeColor = System.Drawing.Color.Black;
             this.lblDriversCount.Location = new System.Drawing.Point(72, 11);
             this.lblDriversCount.Name = "lblDriversCount";
-            this.lblDriversCount.Size = new System.Drawing.Size(46, 30);
+            this.lblDriversCount.Size = new System.Drawing.Size(25, 30);
             this.lblDriversCount.TabIndex = 10;
-            this.lblDriversCount.Text = "871";
+            this.lblDriversCount.Text = "0";
             // 
             // lostBorderPanel3
             // 
@@ -704,9 +989,9 @@
             this.lblApplicationsCount.ForeColor = System.Drawing.Color.Black;
             this.lblApplicationsCount.Location = new System.Drawing.Point(72, 11);
             this.lblApplicationsCount.Name = "lblApplicationsCount";
-            this.lblApplicationsCount.Size = new System.Drawing.Size(67, 30);
+            this.lblApplicationsCount.Size = new System.Drawing.Size(25, 30);
             this.lblApplicationsCount.TabIndex = 10;
-            this.lblApplicationsCount.Text = "3,406";
+            this.lblApplicationsCount.Text = "0";
             // 
             // lostBorderPanel2
             // 
@@ -756,9 +1041,9 @@
             this.lblUsersCount.ForeColor = System.Drawing.Color.Black;
             this.lblUsersCount.Location = new System.Drawing.Point(72, 11);
             this.lblUsersCount.Name = "lblUsersCount";
-            this.lblUsersCount.Size = new System.Drawing.Size(34, 30);
+            this.lblUsersCount.Size = new System.Drawing.Size(25, 30);
             this.lblUsersCount.TabIndex = 10;
-            this.lblUsersCount.Text = "12";
+            this.lblUsersCount.Text = "0";
             // 
             // lostBorderPanel1
             // 
@@ -808,9 +1093,9 @@
             this.lblPeopleCount.ForeColor = System.Drawing.Color.Black;
             this.lblPeopleCount.Location = new System.Drawing.Point(72, 11);
             this.lblPeopleCount.Name = "lblPeopleCount";
-            this.lblPeopleCount.Size = new System.Drawing.Size(64, 30);
+            this.lblPeopleCount.Size = new System.Drawing.Size(25, 30);
             this.lblPeopleCount.TabIndex = 10;
-            this.lblPeopleCount.Text = "1,248";
+            this.lblPeopleCount.Text = "0";
             // 
             // PeopleTab
             // 
@@ -1138,291 +1423,6 @@
             this.pbLoggedInUser.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
             this.pbLoggedInUser.Click += new System.EventHandler(this.pbLoggedInUser_Click);
             // 
-            // pbarVision
-            // 
-            this.pbarVision.BackColor = System.Drawing.Color.Transparent;
-            this.pbarVision.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarVision.BaseColor = System.Drawing.Color.WhiteSmoke;
-            this.pbarVision.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarVision.Location = new System.Drawing.Point(120, 54);
-            this.pbarVision.Maximum = 100;
-            this.pbarVision.Minimum = 0;
-            this.pbarVision.Name = "pbarVision";
-            this.pbarVision.Size = new System.Drawing.Size(248, 16);
-            this.pbarVision.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarVision.TabIndex = 30;
-            this.pbarVision.Text = "aloneProgressBar1";
-            this.pbarVision.Value = 30;
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 11.25F);
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label1.Location = new System.Drawing.Point(16, 51);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(49, 20);
-            this.label1.TabIndex = 16;
-            this.label1.Text = "Vision";
-            // 
-            // lblVisionPassRate
-            // 
-            this.lblVisionPassRate.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
-            this.lblVisionPassRate.ForeColor = System.Drawing.Color.Black;
-            this.lblVisionPassRate.Location = new System.Drawing.Point(376, 49);
-            this.lblVisionPassRate.Name = "lblVisionPassRate";
-            this.lblVisionPassRate.Size = new System.Drawing.Size(45, 24);
-            this.lblVisionPassRate.TabIndex = 16;
-            this.lblVisionPassRate.Text = "80%";
-            this.lblVisionPassRate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // lblWrittenPassRate
-            // 
-            this.lblWrittenPassRate.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
-            this.lblWrittenPassRate.ForeColor = System.Drawing.Color.Black;
-            this.lblWrittenPassRate.Location = new System.Drawing.Point(376, 84);
-            this.lblWrittenPassRate.Name = "lblWrittenPassRate";
-            this.lblWrittenPassRate.Size = new System.Drawing.Size(45, 24);
-            this.lblWrittenPassRate.TabIndex = 31;
-            this.lblWrittenPassRate.Text = "80%";
-            this.lblWrittenPassRate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Segoe UI", 11.25F);
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label8.Location = new System.Drawing.Point(16, 86);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(58, 20);
-            this.label8.TabIndex = 32;
-            this.label8.Text = "Written";
-            // 
-            // pbarWritten
-            // 
-            this.pbarWritten.BackColor = System.Drawing.Color.Transparent;
-            this.pbarWritten.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarWritten.BaseColor = System.Drawing.Color.WhiteSmoke;
-            this.pbarWritten.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarWritten.Location = new System.Drawing.Point(120, 89);
-            this.pbarWritten.Maximum = 100;
-            this.pbarWritten.Minimum = 0;
-            this.pbarWritten.Name = "pbarWritten";
-            this.pbarWritten.Size = new System.Drawing.Size(248, 16);
-            this.pbarWritten.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarWritten.TabIndex = 33;
-            this.pbarWritten.Text = "aloneProgressBar2";
-            this.pbarWritten.Value = 30;
-            // 
-            // lblStreetPassRate
-            // 
-            this.lblStreetPassRate.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
-            this.lblStreetPassRate.ForeColor = System.Drawing.Color.Black;
-            this.lblStreetPassRate.Location = new System.Drawing.Point(376, 116);
-            this.lblStreetPassRate.Name = "lblStreetPassRate";
-            this.lblStreetPassRate.Size = new System.Drawing.Size(45, 24);
-            this.lblStreetPassRate.TabIndex = 34;
-            this.lblStreetPassRate.Text = "80%";
-            this.lblStreetPassRate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label12
-            // 
-            this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("Segoe UI", 11.25F);
-            this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label12.Location = new System.Drawing.Point(16, 118);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(48, 20);
-            this.label12.TabIndex = 35;
-            this.label12.Text = "Street";
-            // 
-            // pbarStreet
-            // 
-            this.pbarStreet.BackColor = System.Drawing.Color.Transparent;
-            this.pbarStreet.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStreet.BaseColor = System.Drawing.Color.WhiteSmoke;
-            this.pbarStreet.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStreet.Location = new System.Drawing.Point(120, 121);
-            this.pbarStreet.Maximum = 100;
-            this.pbarStreet.Minimum = 0;
-            this.pbarStreet.Name = "pbarStreet";
-            this.pbarStreet.Size = new System.Drawing.Size(248, 16);
-            this.pbarStreet.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStreet.TabIndex = 36;
-            this.pbarStreet.Text = "aloneProgressBar3";
-            this.pbarStreet.Value = 30;
-            // 
-            // lostBorderPanel11
-            // 
-            this.lostBorderPanel11.BackColor = System.Drawing.Color.White;
-            this.lostBorderPanel11.BorderColor = System.Drawing.Color.DodgerBlue;
-            this.lostBorderPanel11.Controls.Add(this.lblStatusCancelledApplications);
-            this.lostBorderPanel11.Controls.Add(this.label6);
-            this.lostBorderPanel11.Controls.Add(this.pbarStatusCancelledApplications);
-            this.lostBorderPanel11.Controls.Add(this.lblStatusCompletedApplications);
-            this.lostBorderPanel11.Controls.Add(this.label17);
-            this.lostBorderPanel11.Controls.Add(this.pbarStatusCompletedApplications);
-            this.lostBorderPanel11.Controls.Add(this.lblStatusNewApplications);
-            this.lostBorderPanel11.Controls.Add(this.label19);
-            this.lostBorderPanel11.Controls.Add(this.pbarStatusNewApplications);
-            this.lostBorderPanel11.Controls.Add(this.label20);
-            this.lostBorderPanel11.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.lostBorderPanel11.ForeColor = System.Drawing.Color.White;
-            this.lostBorderPanel11.Location = new System.Drawing.Point(32, 344);
-            this.lostBorderPanel11.Name = "lostBorderPanel11";
-            this.lostBorderPanel11.Padding = new System.Windows.Forms.Padding(5);
-            this.lostBorderPanel11.ShowText = true;
-            this.lostBorderPanel11.Size = new System.Drawing.Size(432, 160);
-            this.lostBorderPanel11.TabIndex = 37;
-            // 
-            // lblStatusCancelledApplications
-            // 
-            this.lblStatusCancelledApplications.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
-            this.lblStatusCancelledApplications.ForeColor = System.Drawing.Color.Black;
-            this.lblStatusCancelledApplications.Location = new System.Drawing.Point(376, 116);
-            this.lblStatusCancelledApplications.Name = "lblStatusCancelledApplications";
-            this.lblStatusCancelledApplications.Size = new System.Drawing.Size(45, 24);
-            this.lblStatusCancelledApplications.TabIndex = 34;
-            this.lblStatusCancelledApplications.Text = "80%";
-            this.lblStatusCancelledApplications.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Segoe UI", 11.25F);
-            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label6.Location = new System.Drawing.Point(16, 118);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(74, 20);
-            this.label6.TabIndex = 35;
-            this.label6.Text = "Cancelled";
-            // 
-            // pbarStatusCancelledApplications
-            // 
-            this.pbarStatusCancelledApplications.BackColor = System.Drawing.Color.Transparent;
-            this.pbarStatusCancelledApplications.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusCancelledApplications.BaseColor = System.Drawing.Color.WhiteSmoke;
-            this.pbarStatusCancelledApplications.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusCancelledApplications.Location = new System.Drawing.Point(120, 121);
-            this.pbarStatusCancelledApplications.Maximum = 100;
-            this.pbarStatusCancelledApplications.Minimum = 0;
-            this.pbarStatusCancelledApplications.Name = "pbarStatusCancelledApplications";
-            this.pbarStatusCancelledApplications.Size = new System.Drawing.Size(248, 16);
-            this.pbarStatusCancelledApplications.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusCancelledApplications.TabIndex = 36;
-            this.pbarStatusCancelledApplications.Text = "aloneProgressBar3";
-            this.pbarStatusCancelledApplications.Value = 30;
-            // 
-            // lblStatusCompletedApplications
-            // 
-            this.lblStatusCompletedApplications.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
-            this.lblStatusCompletedApplications.ForeColor = System.Drawing.Color.Black;
-            this.lblStatusCompletedApplications.Location = new System.Drawing.Point(376, 84);
-            this.lblStatusCompletedApplications.Name = "lblStatusCompletedApplications";
-            this.lblStatusCompletedApplications.Size = new System.Drawing.Size(45, 24);
-            this.lblStatusCompletedApplications.TabIndex = 31;
-            this.lblStatusCompletedApplications.Text = "80%";
-            this.lblStatusCompletedApplications.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label17
-            // 
-            this.label17.AutoSize = true;
-            this.label17.Font = new System.Drawing.Font("Segoe UI", 11.25F);
-            this.label17.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label17.Location = new System.Drawing.Point(16, 86);
-            this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(83, 20);
-            this.label17.TabIndex = 32;
-            this.label17.Text = "Completed";
-            // 
-            // pbarStatusCompletedApplications
-            // 
-            this.pbarStatusCompletedApplications.BackColor = System.Drawing.Color.Transparent;
-            this.pbarStatusCompletedApplications.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusCompletedApplications.BaseColor = System.Drawing.Color.WhiteSmoke;
-            this.pbarStatusCompletedApplications.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusCompletedApplications.Location = new System.Drawing.Point(120, 89);
-            this.pbarStatusCompletedApplications.Maximum = 100;
-            this.pbarStatusCompletedApplications.Minimum = 0;
-            this.pbarStatusCompletedApplications.Name = "pbarStatusCompletedApplications";
-            this.pbarStatusCompletedApplications.Size = new System.Drawing.Size(248, 16);
-            this.pbarStatusCompletedApplications.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusCompletedApplications.TabIndex = 33;
-            this.pbarStatusCompletedApplications.Text = "aloneProgressBar2";
-            this.pbarStatusCompletedApplications.Value = 30;
-            // 
-            // lblStatusNewApplications
-            // 
-            this.lblStatusNewApplications.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
-            this.lblStatusNewApplications.ForeColor = System.Drawing.Color.Black;
-            this.lblStatusNewApplications.Location = new System.Drawing.Point(376, 49);
-            this.lblStatusNewApplications.Name = "lblStatusNewApplications";
-            this.lblStatusNewApplications.Size = new System.Drawing.Size(45, 24);
-            this.lblStatusNewApplications.TabIndex = 16;
-            this.lblStatusNewApplications.Text = "80%";
-            this.lblStatusNewApplications.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label19
-            // 
-            this.label19.AutoSize = true;
-            this.label19.Font = new System.Drawing.Font("Segoe UI", 11.25F);
-            this.label19.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label19.Location = new System.Drawing.Point(16, 51);
-            this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(39, 20);
-            this.label19.TabIndex = 16;
-            this.label19.Text = "New";
-            // 
-            // pbarStatusNewApplications
-            // 
-            this.pbarStatusNewApplications.BackColor = System.Drawing.Color.Transparent;
-            this.pbarStatusNewApplications.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusNewApplications.BaseColor = System.Drawing.Color.WhiteSmoke;
-            this.pbarStatusNewApplications.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusNewApplications.Location = new System.Drawing.Point(120, 54);
-            this.pbarStatusNewApplications.Maximum = 100;
-            this.pbarStatusNewApplications.Minimum = 0;
-            this.pbarStatusNewApplications.Name = "pbarStatusNewApplications";
-            this.pbarStatusNewApplications.Size = new System.Drawing.Size(248, 16);
-            this.pbarStatusNewApplications.Stripes = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.pbarStatusNewApplications.TabIndex = 30;
-            this.pbarStatusNewApplications.Text = "aloneProgressBar1";
-            this.pbarStatusNewApplications.Value = 30;
-            // 
-            // label20
-            // 
-            this.label20.AutoSize = true;
-            this.label20.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label20.ForeColor = System.Drawing.Color.Black;
-            this.label20.Location = new System.Drawing.Point(16, 20);
-            this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(157, 20);
-            this.label20.TabIndex = 16;
-            this.label20.Text = "Applications by status";
-            this.label20.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Segoe UI", 11.25F);
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label4.Location = new System.Drawing.Point(193, 90);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(47, 20);
-            this.label4.TabIndex = 37;
-            this.label4.Text = "Soon!";
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Segoe UI", 11.25F);
-            this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label10.Location = new System.Drawing.Point(193, 90);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(47, 20);
-            this.label10.TabIndex = 38;
-            this.label10.Text = "Soon!";
-            // 
             // frmMain
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -1448,6 +1448,8 @@
             this.Shown += new System.EventHandler(this.frmMain_Shown);
             this.tcMain.ResumeLayout(false);
             this.ApplicationsTab.ResumeLayout(false);
+            this.lostBorderPanel11.ResumeLayout(false);
+            this.lostBorderPanel11.PerformLayout();
             this.parrotFlatMenuStrip2.ResumeLayout(false);
             this.parrotFlatMenuStrip2.PerformLayout();
             this.lostBorderPanel9.ResumeLayout(false);
@@ -1479,8 +1481,6 @@
             this.parrotFlatMenuStrip1.PerformLayout();
             this.pUserMenu.ResumeLayout(false);
             this.pUserMenu.PerformLayout();
-            this.lostBorderPanel11.ResumeLayout(false);
-            this.lostBorderPanel11.PerformLayout();
             this.ResumeLayout(false);
 
         }
