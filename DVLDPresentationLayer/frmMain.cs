@@ -168,7 +168,7 @@ namespace DVLD
         {
             _dtDashboardStats = clsDashboard.GetDashboardStats();
 
-            if (_dtDashboardStats == null)
+            if (_dtDashboardStats == null || _dtDashboardStats.Rows.Count == 0)
                 return;
 
             _LoadMainStats();
